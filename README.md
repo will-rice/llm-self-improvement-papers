@@ -9,11 +9,15 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2382 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2390 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                             | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-11-30T00:00:00+00:00 | arxiv:2611.40408   | [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](papers/arxiv-2611-40408--e3b8cd13e803.md)                  | huggingface |
+| 2026-11-29T00:00:00+00:00 | arxiv:2611.39968   | [Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop](papers/arxiv-2611-39968--7a298c9bc626.md)                                                    | huggingface |
+| 2026-11-29T00:00:00+00:00 | arxiv:2611.39434   | [SE-JEPA: Self-Evolving Latent World Models](papers/arxiv-2611-39434--07741a8698fc.md)                                                                                            | huggingface |
 | 2026-11-28T04:21:04+00:00 | arxiv:2611.38501v1 | [From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects](papers/arxiv-2611-38501v1--6f1ca82de035.md) | arxiv       |
+| 2026-11-28T00:00:00+00:00 | arxiv:2611.38731   | [Metacognitive Unison Self-Evolution](papers/arxiv-2611-38731--2a9cdef25d28.md)                                                                                                   | huggingface |
 | 2026-11-27T14:29:39+00:00 | arxiv:2611.37528v1 | [Coding Agents Are Zero-Shot Coordinators](papers/arxiv-2611-37528v1--da5be23e5c7b.md)                                                                                            | arxiv       |
 | 2026-11-27T10:04:57+00:00 | arxiv:2611.37168v1 | [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](papers/arxiv-2611-37168v1--a9f6d436770d.md)                                                 | arxiv       |
 | 2026-11-26T22:43:57+00:00 | arxiv:2611.36706v1 | [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](papers/arxiv-2611-36706v1--bfe829ad8a7d.md)                                                | arxiv       |
@@ -39,10 +43,6 @@ The 30 most recent of 2382 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-21T00:00:00+00:00 | arxiv:2611.28833   | [Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?](papers/arxiv-2611-28833--945bd6067087.md)                                                    | huggingface |
 | 2026-11-20T00:00:00+00:00 | arxiv:2611.28244   | [Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents](papers/arxiv-2611-28244--1c41427e0431.md)                                              | huggingface |
 | 2026-11-19T16:29:16+00:00 | arxiv:2611.26361v1 | [How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents](papers/arxiv-2611-26361v1--3d6d74bb62fd.md)                                     | arxiv       |
-| 2026-11-19T13:52:46+00:00 | arxiv:2611.26132v1 | [Sage-Evolve-Preview:Adaptive Observation for Post-Training Self-Improvement](papers/arxiv-2611-26132v1--e288a42085b5.md)                                                         | arxiv       |
-| 2026-11-19T05:32:18+00:00 | arxiv:2611.25534v1 | [How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study](papers/arxiv-2611-25534v1--2721beef405a.md)                                                          | arxiv       |
-| 2026-11-19T03:11:24+00:00 | arxiv:2611.25429v1 | [Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills](papers/arxiv-2611-25429v1--996588bbf14c.md)                                                             | arxiv       |
-| 2026-11-19T00:00:00+00:00 | arxiv:2611.26863   | [LLMs Memorize Their Own Hallucinations During Post-Training](papers/arxiv-2611-26863--68c7c71a5161.md)                                                                           | huggingface |
 
 <!-- papers-index:end -->
 
