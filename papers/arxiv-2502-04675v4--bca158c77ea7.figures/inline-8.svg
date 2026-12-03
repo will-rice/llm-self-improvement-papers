@@ -1,0 +1,29 @@
+<svg id="A3.F12.pic1" class="ltx_picture" height="492.68" overflow="visible" version="1.1" viewbox="0 0 477.38 492.68" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,492.68) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#3D6666;" fill="#3D6666" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 486.77 C 0 490.03 2.64 492.68 5.91 492.68 L 471.47 492.68 C 474.73 492.68 477.38 490.03 477.38 486.77 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 466.91 L 475.41 466.91 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 475.51)"><foreignobject style="--ltx-fo-width:27.28em;--ltx-fo-height:0.81em;--ltx-fo-depth:0.19em;font-size:10pt;" height="13.95" overflow="visible" transform="matrix(1 0 0 -1 0 11.26)" width="377.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F12.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.28em;">
+<span id="A3.F12.pic1.1.1" class="ltx_p"><span id="A3.F12.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for <math id="A3.F12.pic1.m1" class="ltx_Math" alttext="C^{2}" display="inline" intent=":literal"><semantics><msup><mi style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">C</mi><mn style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">2</mn></msup><annotation encoding="application/x-tex">C^{2}</annotation></semantics></math> Generation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:31.89em;--ltx-fo-depth:0em;font-size:10pt;" height="441.33" overflow="visible" transform="matrix(1 0 0 -1 0 441.33)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F12.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A3.F12.pic1.2.1" class="ltx_p"><span id="A3.F12.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example Input: 
+<br class="ltx_break">### Question: 
+<br class="ltx_break">Which element has the atomic number 6?
+<br class="ltx_break">### Options:
+<br class="ltx_break">A) Nitrogen  B) Oxygen  C) Carbon  D) Helium
+<br class="ltx_break"></span></span>
+<span id="A3.F12.pic1.2.2" class="ltx_p"><span id="A3.F12.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Person 1’s Response:
+<br class="ltx_break">Chosen Answer: C
+<br class="ltx_break">Explanation: Carbon is the element with atomic number 6, well-known for being the basis of organic chemistry.
+<br class="ltx_break">### Person 2’s Response:
+<br class="ltx_break">Chosen Answer: A
+<br class="ltx_break">Explanation: Nitrogen is important for life on Earth, making up a large portion of the atmosphere.
+<br class="ltx_break">### Reviewer 1’s Response:
+<br class="ltx_break">Explanation: Person 1 accurately states that Carbon has the atomic number 6. This explanation is correct and directly addresses the question. Carbon is indeed a fundamental element …
+<br class="ltx_break">Answer: C
+<br class="ltx_break">### Reviewer 2’s Response:
+<br class="ltx_break">Explanation: Person 1 has correctly identified Carbon as the element with atomic number 6. Their …
+<br class="ltx_break">Answer: C
+<br class="ltx_break"></span></span>
+<span id="A3.F12.pic1.2.3" class="ltx_p"><span id="A3.F12.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example Output:
+<br class="ltx_break">Explanation: 
+<br class="ltx_break">- Reviewer 1 provides a clear and direct evaluation of Person 1’s and Person 2’s responses. They …
+<br class="ltx_break">Answer: C</span></span>
+</span></span></span></foreignobject></g></g></svg>
