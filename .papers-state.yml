@@ -1,13 +1,13 @@
 backfill:
   arxiv:
     continuation:
-      cursor: eyJjb25zdW1lZCI6MTQ3LCJwYWdlIjoxLCJzdGFydCI6MTQ3fQ
-      window_end: '2024-02-22T12:32:19.877532Z'
-      window_start: '2023-11-24T12:32:19.877532Z'
-    covered_from: '2024-02-22T12:32:19.877532Z'
+      cursor: eyJjb25zdW1lZCI6ODIsInBhZ2UiOjEsInN0YXJ0Ijo4Mn0
+      window_end: '2022-11-29T12:32:19.877532Z'
+      window_start: '2022-08-31T12:32:19.877532Z'
+    covered_from: '2022-11-29T12:32:19.877532Z'
   huggingface:
     continuation:
-      cursor: eyJkYXRlIjoiMjAyMy0wNy0wNCIsInBhZ2UiOjAsInNvdXJjZV9jb25zdW1lZCI6NjYzfQ
+      cursor: eyJkYXRlIjoiMjAyMy0wNS0wOSIsInBhZ2UiOjEsInNvdXJjZV9jb25zdW1lZCI6MTE2Nn0
       window_end: '2023-11-09T12:32:19.877532Z'
       window_start: '2023-05-04T00:00:00Z'
     covered_from: '2023-11-09T12:32:19.877532Z'
