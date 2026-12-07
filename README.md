@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2488 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2496 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                           | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-04T03:05:10+00:00 | arxiv:2612.06756v1 | [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers/arxiv-2612-06756v1--a5c00f60ebfc.md)                                    | arxiv       |
 | 2026-12-03T17:55:15+00:00 | arxiv:2612.06167v1 | [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers/arxiv-2612-06167v1--493a145387f3.md)                                                                 | arxiv       |
 | 2026-12-03T17:36:07+00:00 | arxiv:2612.06134v1 | [StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery](papers/arxiv-2612-06134v1--a501438922aa.md) | arxiv       |
 | 2026-12-03T13:07:41+00:00 | arxiv:2612.05645v1 | [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](papers/arxiv-2612-05645v1--ff7a12f9487d.md)                                     | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 2488 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-29T05:05:19+00:00 | arxiv:2611.39342v1 | [Recursive Self-Models for Efficient and Long-Horizon JEPA Planning](papers/arxiv-2611-39342v1--e796df835bb1.md)                                                                | arxiv       |
 | 2026-11-28T22:05:34+00:00 | arxiv:2611.39123v1 | [Recursively Self-Improving LLM Agents with Causality-Driven Exploration](papers/arxiv-2611-39123v1--855e6595d6bb.md)                                                           | arxiv       |
 | 2026-11-28T17:06:58+00:00 | arxiv:2611.38977v1 | [Success Can Still Fail: Objective Choice in Recursive Self-Training](papers/arxiv-2611-38977v1--77a16c64ee46.md)                                                               | arxiv       |
-| 2026-11-28T10:47:52+00:00 | arxiv:2611.38731v1 | [Metacognitive Unison Self-Evolution](papers/arxiv-2611-38731v1--4b05a30948a8.md)                                                                                               | arxiv       |
 
 <!-- papers-index:end -->
 
