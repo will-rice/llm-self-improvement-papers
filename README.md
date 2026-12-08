@@ -9,10 +9,19 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2496 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2505 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                           | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-05T04:09:23+00:00 | arxiv:2612.08539v1 | [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](papers/arxiv-2612-08539v1--b4fb4f906932.md)                         | arxiv       |
+| 2026-12-05T00:16:47+00:00 | arxiv:2612.08441v1 | [A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](papers/arxiv-2612-08441v1--95e97881af1e.md)                                                               | arxiv       |
+| 2026-12-04T23:49:00+00:00 | arxiv:2612.08430v1 | [Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning](papers/arxiv-2612-08430v1--d2499d66bfd3.md)                                              | arxiv       |
+| 2026-12-04T18:59:39+00:00 | arxiv:2612.07980v1 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](papers/arxiv-2612-07980v1--821e0d954bed.md)                                                                | arxiv       |
+| 2026-12-04T17:36:43+00:00 | arxiv:2612.07857v1 | [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](papers/arxiv-2612-07857v1--03f5939e84e4.md)                       | arxiv       |
+| 2026-12-04T15:57:00+00:00 | arxiv:2612.07712v1 | [When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation](papers/arxiv-2612-07712v1--5ac3a7695819.md)                                                     | arxiv       |
+| 2026-12-04T15:41:47+00:00 | arxiv:2612.07676v1 | [Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](papers/arxiv-2612-07676v1--31b8e9c5e081.md)                                     | arxiv       |
+| 2026-12-04T13:23:52+00:00 | arxiv:2612.07455v1 | [Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](papers/arxiv-2612-07455v1--085173cb83fa.md)                                               | arxiv       |
+| 2026-12-04T07:51:52+00:00 | arxiv:2612.07023v1 | [Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation](papers/arxiv-2612-07023v1--1917fea75bf6.md)                                               | arxiv       |
 | 2026-12-04T03:05:10+00:00 | arxiv:2612.06756v1 | [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](papers/arxiv-2612-06756v1--a5c00f60ebfc.md)                                    | arxiv       |
 | 2026-12-03T17:55:15+00:00 | arxiv:2612.06167v1 | [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](papers/arxiv-2612-06167v1--493a145387f3.md)                                                                 | arxiv       |
 | 2026-12-03T17:36:07+00:00 | arxiv:2612.06134v1 | [StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery](papers/arxiv-2612-06134v1--a501438922aa.md) | arxiv       |
@@ -34,15 +43,6 @@ The 30 most recent of 2496 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-30T23:01:24+00:00 | arxiv:2612.00510v1 | [Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study](papers/arxiv-2612-00510v1--0a704efe9d90.md)                            | arxiv       |
 | 2026-11-30T13:03:20+00:00 | arxiv:2611.41123v1 | [PRISM: A Personalized Dual-Memory Self-Evolving Framework](papers/arxiv-2611-41123v1--dc7d886aabb9.md)                                                                         | arxiv       |
 | 2026-11-30T04:32:21+00:00 | arxiv:2611.40416v1 | [TAME: A Unified Acceptance Model for Self-Improvement Loops with Statistical Guarantees](papers/arxiv-2611-40416v1--20b9f151efff.md)                                           | arxiv       |
-| 2026-11-30T04:23:32+00:00 | arxiv:2611.40408v1 | [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](papers/arxiv-2611-40408v1--7806af553053.md)              | arxiv       |
-| 2026-11-30T02:34:49+00:00 | arxiv:2611.40291v1 | [Alpha-Kitten: League Self-Play Beats Open-Source LLMs at a Stochastic Imperfect-Information Card Game](papers/arxiv-2611-40291v1--aceacb831a7f.md)                             | arxiv       |
-| 2026-11-30T02:33:49+00:00 | arxiv:2611.40290v1 | [RECAST: Training-Based Recursive Self-Improvement in VideoLLM](papers/arxiv-2611-40290v1--8ccfe7c8313f.md)                                                                     | arxiv       |
-| 2026-11-29T18:45:57+00:00 | arxiv:2611.39968v1 | [Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop](papers/arxiv-2611-39968v1--54ab9fca7787.md)                                                | arxiv       |
-| 2026-11-29T16:38:04+00:00 | arxiv:2611.39847v1 | [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](papers/arxiv-2611-39847v1--8bd80feed6e0.md)                                          | arxiv       |
-| 2026-11-29T07:56:00+00:00 | arxiv:2611.39434v1 | [SE-JEPA: Self-Evolving Latent World Models](papers/arxiv-2611-39434v1--2290f88f779c.md)                                                                                        | arxiv       |
-| 2026-11-29T05:05:19+00:00 | arxiv:2611.39342v1 | [Recursive Self-Models for Efficient and Long-Horizon JEPA Planning](papers/arxiv-2611-39342v1--e796df835bb1.md)                                                                | arxiv       |
-| 2026-11-28T22:05:34+00:00 | arxiv:2611.39123v1 | [Recursively Self-Improving LLM Agents with Causality-Driven Exploration](papers/arxiv-2611-39123v1--855e6595d6bb.md)                                                           | arxiv       |
-| 2026-11-28T17:06:58+00:00 | arxiv:2611.38977v1 | [Success Can Still Fail: Objective Choice in Recursive Self-Training](papers/arxiv-2611-38977v1--77a16c64ee46.md)                                                               | arxiv       |
 
 <!-- papers-index:end -->
 
