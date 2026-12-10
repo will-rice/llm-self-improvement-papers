@@ -76,6 +76,57 @@ def test_keyword_decision_applies_self_improvement_rule(
     assert keyword_decision(candidate) == decision
 
 
+@pytest.mark.parametrize(
+    ("title", "decision"),
+    [
+        (
+            "World to Code: Multi-modal Data Generation via Self-Instructed"
+            " Compositional Captioning and Filtering",
+            TopicDecision(False, "title matched excluded term: multi-modal"),
+        ),
+        (
+            "First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM"
+            " Reasoning via Unsupervised Post-Training",
+            TopicDecision(False, "title matched excluded term: multi-modal"),
+        ),
+        (
+            "Evolving Contextual Safety in Multi-Modal Large Language Models via"
+            " Inference-Time Self-Reflective Memory",
+            TopicDecision(False, "title matched excluded term: multi-modal"),
+        ),
+        (
+            "SVR-R1: Bootstrapping Multi-modal Reasoning with Self-verification in"
+            " Reinforcement Learning",
+            TopicDecision(False, "title matched excluded term: multi-modal"),
+        ),
+        (
+            "EvolvingBrain: An Adaptive Skill System for Multi-modal Agents"
+            " Self-Evolution in Open Worlds",
+            TopicDecision(False, "title matched excluded term: multi-modal"),
+        ),
+        (
+            "Reels-RSI: Program-Level Self-Improvement for Code-Rendered Explainer"
+            " Videos",
+            TopicDecision(False, "title matched excluded term: videos"),
+        ),
+        (
+            "PrivMeSA: Privacy-Aware Self-Evolving Multi-Agent System for Medicine"
+            " via Local-Remote LLM Collaboration",
+            TopicDecision(False, "applied agent for one domain"),
+        ),
+    ],
+)
+def test_keyword_decision_rejects_stored_off_topic_titles(
+    paper: Paper, title: str, decision: TopicDecision
+) -> None:
+    """Titles of stored rows that the docstring's exclusions should have rejected."""
+    candidate = paper.model_copy(
+        update={"title": title, "abstract": "Self-improving language models."}
+    )
+
+    assert keyword_decision(candidate) == decision
+
+
 def test_every_core_paper_passes_the_keyword_rule(paper: Paper) -> None:
     core = json.loads(CORE_PAPERS.read_text(encoding="utf-8"))
 
