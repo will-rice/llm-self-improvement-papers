@@ -1821,6 +1821,8 @@ constant 1 degree pitch offset is further added to the measured pelvis
 IMU orientation to account for the calibration bias of the robot’s own
 IMU.
 
+![](arxiv-2610-06850--ebd35ec4dcff.figures/figure-16.svg)
+
 Figure 16: Body-motion variation around shared seeds. Each reference is
 embedded by the DCT coefficients of its body joint angles, taken
 relative to its seed and projected with PCA, so all seeds sit at the
