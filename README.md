@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2520 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2521 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                        | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-08T00:00:00+00:00 | arxiv:2612.12838   | [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](papers/arxiv-2612-12838--ca6f766772b5.md)                                                                | huggingface |
 | 2026-12-07T17:48:31+00:00 | arxiv:2612.11567v1 | [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](papers/arxiv-2612-11567v1--48f41de5ae61.md)                                                                              | arxiv       |
 | 2026-12-07T13:16:02+00:00 | arxiv:2612.11029v1 | [DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing](papers/arxiv-2612-11029v1--ee8d60a2315f.md) | arxiv       |
 | 2026-12-07T12:43:37+00:00 | arxiv:2612.10980v1 | [Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts](papers/arxiv-2612-10980v1--f95c031567b8.md)                                                               | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 2520 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-03T17:36:07+00:00 | arxiv:2612.06134v1 | [StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery](papers/arxiv-2612-06134v1--a501438922aa.md)              | arxiv       |
 | 2026-12-03T13:07:41+00:00 | arxiv:2612.05645v1 | [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](papers/arxiv-2612-05645v1--ff7a12f9487d.md)                                                  | arxiv       |
 | 2026-12-03T11:40:01+00:00 | arxiv:2612.05516v1 | [SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design](papers/arxiv-2612-05516v1--45ff95b9706b.md)                                                                         | arxiv       |
-| 2026-12-03T03:48:33+00:00 | arxiv:2612.04920v1 | [Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation](papers/arxiv-2612-04920v1--ada0dc006ef6.md)                             | arxiv       |
 
 <!-- papers-index:end -->
 
