@@ -63,13 +63,13 @@ LANGUAGE_MODEL = re.compile(
 )
 
 TITLE_EXCLUSION = re.compile(
-    r"\b(image|images|video|audio|speech|vision|visual|diffusion|robot\w*|embodied|gui"
-    r"|3d|multimodal|mllms?|vlms?|lvlms?|vision-language|text-to-(image|video))\b"
+    r"\b(image|video|audio|speech|vision|visual|diffusion|robot\w*|embodied|gui|3d"
+    r"|multi[- ]?modal|mllm|vlm|lvlm|vision-language|text-to-(image|video))s?\b"
 )
 
 AGENT = re.compile(r"\bagents?\b|\bagentic\b")
 APPLICATION_DOMAIN = re.compile(
-    r"\b(financ\w*|trading|stock|medical|clinical|health\w*|legal|law|chemistr\w*"
+    r"\b(financ\w*|trading|stock|medic\w*|clinical|health\w*|legal|law|chemistr\w*"
     r"|chemical|materials?|biomedical|molecul\w*|protein|drug|patent|education\w*"
     r"|cyber\w*|security|recommend\w*|e-commerce|customer|port|vehicle|traffic"
     r"|manufactur\w*|supply chain|energy|power grid|geospatial|weather|agricultur\w*"
