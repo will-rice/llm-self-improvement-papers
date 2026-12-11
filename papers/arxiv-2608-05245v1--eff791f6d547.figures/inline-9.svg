@@ -1,0 +1,70 @@
+<svg id="A7.SS1.p2.pic1" class="ltx_picture" height="788.79" overflow="visible" version="1.1" viewbox="0 0 700 788.79" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,788.79) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp6"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 10.27 L 0 778.52 C 0 784.19 4.6 788.79 10.27 788.79 L 689.73 788.79 C 695.4 788.79 700 784.19 700 778.52 L 700 10.27 C 700 4.6 695.4 0 689.73 0 L 10.27 0 C 4.6 0 0 4.6 0 10.27 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 10.27 L 0 778.52 C 0 784.19 4.6 788.79 10.27 788.79 L 689.73 788.79 C 695.4 788.79 700 784.19 700 778.52 L 700 10.27 C 700 4.6 695.4 0 689.73 0 L 10.27 0 C 4.6 0 0 4.6 0 10.27 Z M 1.97 10.27 L 1.97 764.79 L 698.03 764.79 L 698.03 10.27 C 698.03 5.69 694.31 1.97 689.73 1.97 L 10.27 1.97 C 5.69 1.97 1.97 5.69 1.97 10.27 Z M 1.97 766.76 L 1.97 778.52 C 1.97 783.1 5.69 786.82 10.27 786.82 L 689.73 786.82 C 694.31 786.82 698.03 783.1 698.03 778.52 L 698.03 766.76 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 10.27 L 1.97 764.79 L 698.03 764.79 L 698.03 10.27 C 698.03 5.69 694.31 1.97 689.73 1.97 L 10.27 1.97 C 5.69 1.97 1.97 5.69 1.97 10.27 Z" /></g><g style="--ltx-fill-color:#E6E6E6;" fill="#E6E6E6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 766.76 L 1.97 778.52 C 1.97 783.1 5.69 786.82 10.27 786.82 L 689.73 786.82 C 694.31 786.82 698.03 783.1 698.03 778.52 L 698.03 766.76 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 773.39)"><foreignobject style="--ltx-fo-width:41.27em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.18" overflow="visible" transform="matrix(1 0 0 -1 0 9.49)" width="571.06"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.27em;">
+<span id="A7.SS1.p2.pic1.1.1" class="ltx_p"><span id="A7.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt 1</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 228.79)"><foreignobject style="--ltx-fo-width:47.46em;--ltx-fo-height:37.88em;--ltx-fo-depth:15.54em;font-size:10pt;" height="739.21" overflow="visible" transform="matrix(1 0 0 -1 0 524.2)" width="656.71"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.46em;">
+<span id="A7.SS1.p2.pic1.2.1" class="ltx_p"><span id="A7.SS1.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an intelligent assistant solving problems in multiple rounds.</span></span>
+<span id="A7.SS1.p2.pic1.2.2" class="ltx_p"><span id="A7.SS1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Available Skills:<span id="A7.SS1.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> <span id="A7.SS1.p2.pic1.2.2.1.1.1" class="ltx_text ltx_font_typewriter">{formatted_skills}</span></span></span></span>
+<span id="A7.SS1.p2.pic1.2.3" class="ltx_p"><span id="A7.SS1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:<span id="A7.SS1.p2.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> <span id="A7.SS1.p2.pic1.2.3.1.1.1" class="ltx_text ltx_font_typewriter">{question}</span></span></span></span>
+<span id="A7.SS1.p2.pic1.2.4" class="ltx_p"><span id="A7.SS1.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Rules<span id="A7.SS1.p2.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A7.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A7.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i1.p1" class="ltx_para">
+<span id="A7.I1.i1.p1.1" class="ltx_p"><span id="A7.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Think step-by-step in plain text, then output exactly one action tag at the end.</span></span>
+</span></span>
+<span id="A7.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i2.p1" class="ltx_para">
+<span id="A7.I1.i2.p1.1" class="ltx_p"><span id="A7.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You will receive feedback after each action.</span></span>
+</span></span>
+<span id="A7.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i3.p1" class="ltx_para">
+<span id="A7.I1.i3.p1.1" class="ltx_p"><span id="A7.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Never output raw code directly; always use </span><span id="A7.I1.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;CODE&gt;</span><span id="A7.I1.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> to run Python code.</span></span>
+</span></span>
+<span id="A7.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I1.i4.p1" class="ltx_para">
+<span id="A7.I1.i4.p1.1" class="ltx_p"><span id="A7.I1.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Critical:</span><span id="A7.I1.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> do not guess when uncertain. If you are not highly confident (</span><math id="A7.I1.i4.p1.m1" class="ltx_Math" alttext="&gt;" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math><span id="A7.I1.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">90%) in your answer, you must use </span><span id="A7.I1.i4.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;EXPLORE&gt;</span><span id="A7.I1.i4.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> to search for evidence first. Getting the answer wrong is worse than spending an extra round exploring.</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.p2.pic1.2.5" class="ltx_p"><span id="A7.SS1.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Uncertainty signals (any of these means you must explore).<span id="A7.SS1.p2.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A7.I2" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A7.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I2.i1.p1" class="ltx_para">
+<span id="A7.I2.i1.p1.1" class="ltx_p"><span id="A7.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The question asks about specific facts, names, dates, numbers, or formulas you are not 100% sure about.</span></span>
+</span></span>
+<span id="A7.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I2.i2.p1" class="ltx_para">
+<span id="A7.I2.i2.p1.1" class="ltx_p"><span id="A7.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You do not know or are not fully sure about a concept, knowledge point, procedure, workflow, API, library usage, command, syntax, or implementation detail needed to solve the task.</span></span>
+</span></span>
+<span id="A7.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I2.i3.p1" class="ltx_para">
+<span id="A7.I2.i3.p1.1" class="ltx_p"><span id="A7.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You find yourself torn between two or more options.</span></span>
+</span></span>
+<span id="A7.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I2.i4.p1" class="ltx_para">
+<span id="A7.I2.i4.p1.1" class="ltx_p"><span id="A7.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are relying on vague memory rather than solid knowledge.</span></span>
+</span></span>
+<span id="A7.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I2.i5.p1" class="ltx_para">
+<span id="A7.I2.i5.p1.1" class="ltx_p"><span id="A7.I2.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The problem requires a specific algorithm, technique, or mathematical method that you are not fully confident you can implement correctly (e.g., a DP variant, number-theoretic formula, geometric algorithm, or specialized data structure).</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.p2.pic1.2.6" class="ltx_p"><span id="A7.SS1.p2.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Actions (choose exactly one).<span id="A7.SS1.p2.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A7.I3" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A7.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A7.I3.i1.p1" class="ltx_para">
+<span id="A7.I3.i1.p1.1" class="ltx_p"><span id="A7.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Activate a skill: </span><span id="A7.I3.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;ACTIVATE_SKILL&gt;skill_name&lt;/ACTIVATE_SKILL&gt;</span><span id="A7.I3.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">. Once you have activated a skill, you can view the knowledge contained within it, or directly utilize the functions included in the skill within </span><span id="A7.I3.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;CODE&gt;</span><span id="A7.I3.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A7.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A7.I3.i2.p1" class="ltx_para">
+<span id="A7.I3.i2.p1.1" class="ltx_p"><span id="A7.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Run Python code: </span><span id="A7.I3.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;CODE&gt;your python code here&lt;/CODE&gt;</span><span id="A7.I3.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A7.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A7.I3.i3.p1" class="ltx_para">
+<span id="A7.I3.i3.p1.1" class="ltx_p"><span id="A7.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Explore – use this when uncertain or missing knowledge: </span><span id="A7.I3.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;EXPLORE&gt;what specific information, knowledge, method, example, workflow, or implementation detail you need to verify&lt;/EXPLORE&gt;</span><span id="A7.I3.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A7.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A7.I3.i4.p1" class="ltx_para">
+<span id="A7.I3.i4.p1.1" class="ltx_p"><span id="A7.I3.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer – only when confident: </span><span id="A7.I3.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;ANSWER&gt;final answer (or option letter like B for multiple choice)&lt;/ANSWER&gt;</span><span id="A7.I3.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></g></svg>

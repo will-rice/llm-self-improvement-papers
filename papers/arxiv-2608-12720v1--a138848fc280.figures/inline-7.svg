@@ -1,0 +1,87 @@
+<svg id="A4.SS4.SSS2.p2.pic1" class="ltx_picture" height="441.4" overflow="visible" version="1.1" viewbox="0 0 477.38 441.4" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,441.4) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000059;" fill="#000059" fill-opacity="1.0"><path style="stroke:none" d="M 0 9.53 L 0 431.87 C 0 437.13 4.27 441.4 9.53 441.4 L 467.84 441.4 C 473.11 441.4 477.38 437.13 477.38 431.87 L 477.38 9.53 C 477.38 4.27 473.11 0 467.84 0 L 9.53 0 C 4.27 0 0 4.27 0 9.53 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.66 9.53 L 1.66 417.91 L 475.72 417.91 L 475.72 9.53 C 475.72 5.19 472.19 1.66 467.84 1.66 L 9.53 1.66 C 5.19 1.66 1.66 5.19 1.66 9.53 Z" /></g><g style="--ltx-fill-color:#D9D9FF;" fill="#D9D9FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.66 419.57 L 1.66 431.87 C 1.66 436.22 5.19 439.74 9.53 439.74 L 467.84 439.74 C 472.19 439.74 475.72 436.22 475.72 431.87 L 475.72 419.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.47 426.2)"><foreignobject style="--ltx-fo-width:28.3em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="391.59"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS4.SSS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:28.3em;">
+<span id="A4.SS4.SSS2.p2.pic1.1.1" class="ltx_p"><span id="A4.SS4.SSS2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">LoCoMo Judge Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.47 16.58)"><foreignobject style="--ltx-fo-width:34.45em;--ltx-fo-height:28.15em;--ltx-fo-depth:0.23em;font-size:10pt;" height="392.63" overflow="visible" transform="matrix(1 0 0 -1 0 389.52)" width="476.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS4.SSS2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.45em;">
+<span id="A4.SS4.SSS2.p2.pic1.2.1" class="ltx_p"><span id="A4.SS4.SSS2.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.1.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p1.1" class="ltx_p">Your task is to judge whether a generated answer to a question is correct or wrong. You will be given the following data:</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.2" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p2.1" class="ltx_p">    (1) a question (posed by one user to another user),</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.3" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p3.1" class="ltx_p">    (2) a ’gold’ (ground truth) answer,</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.4" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p4.1" class="ltx_p">    (3) a generated answer</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.5" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p5.1" class="ltx_p">which you will score as correct or wrong.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.6" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:325.5pt;"></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.7" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.7.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.7.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p7.1" class="ltx_p">The point of the question is to ask about something one user should know about the other user based on their prior conversations.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.8" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.8.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p8.1" class="ltx_p">The gold answer will usually be a concise and short answer that includes the referenced topic, for example:</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.9" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p9.1" class="ltx_p">Question: Do you remember what I got the last time I went to Hawaii?</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.10" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p10.1" class="ltx_p">Gold answer: A shell necklace</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.11" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.11.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.11.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.11.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p11.1" class="ltx_p">The generated answer might be much longer, but you should be generous with your grading - as long as it touches on the same topic as the gold answer, it should be counted as CORRECT.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.12" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:325.5pt;"></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.13" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.13.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p13.1" class="ltx_p">For time related questions, the gold answer will be a specific date, month, year, etc. The generated answer might be much longer or use relative time references (like &quot;last Tuesday&quot; or &quot;next month&quot;), but you should be generous with your grading - as long as it refers to the same date or time period as the gold answer, it should be counted as CORRECT. Even if the format differs (e.g., &quot;May 7th&quot; vs &quot;7 May&quot;), consider it CORRECT if it’s the same date.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.14" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:325.5pt;"></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.15" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p15.1" class="ltx_p">Now it’s time for the real question:</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.16" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p16.1" class="ltx_p">Question: &lt;question&gt;</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.17" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p17.1" class="ltx_p">Gold answer: &lt;gold_answer&gt;</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.18" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p18.1" class="ltx_p">Generated answer: &lt;generated_answer&gt;</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.19" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:325.5pt;"></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.20" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.20.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.20.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.20.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p20.1" class="ltx_p">First, provide a short (one sentence) explanation of your reasoning, then finish with CORRECT or WRONG.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.21" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.21.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.21.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS4.SSS2.p2.pic1.2.21.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p21.1" class="ltx_p">Do NOT include both CORRECT and WRONG in your response, or it will break the evaluation script.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.22" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:325.5pt;"></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.23" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p23.1" class="ltx_p">Just return the score in json format with the key as &quot;score&quot;.</span>
+</span></span></span></span>
+<span id="A4.SS4.SSS2.p2.pic1.2.24" class="ltx_p" style="width:325.5pt;"><span id="A4.SS4.SSS2.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:325.5pt;--ltx-fg-color:#000000;"><span id="A4.SS4.SSS2.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:325.5pt;">
+<span id="A4.SS4.SSS2.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A4.SS4.SSS2.p2.pic1.p24.1" class="ltx_p">Use {{&quot;score&quot;: 1}} for CORRECT and {{&quot;score&quot;: 0}} for WRONG.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
