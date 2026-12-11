@@ -1,0 +1,75 @@
+<svg id="A4.F15.pic1" class="ltx_picture" height="827.6" overflow="visible" version="1.1" viewbox="0 0 653.15 827.6" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,827.6) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#994D00;" fill="#994D00" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 819.03 C 0 823.76 3.84 827.6 8.57 827.6 L 644.58 827.6 C 649.31 827.6 653.15 823.76 653.15 819.03 L 653.15 8.57 C 653.15 3.84 649.31 0 644.58 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#FFF9F2;" fill="#FFF9F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 806.04 L 652.46 806.04 L 652.46 8.57 C 652.46 4.22 648.93 0.69 644.58 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 813.36)"><foreignobject style="--ltx-fo-width:39.77em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F15.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.77em;">
+<span id="A4.F15.pic1.1.1" class="ltx_p"><span id="A4.F15.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">RTC Evaluation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.16 789.72)"><foreignobject style="--ltx-fo-width:45.73em;--ltx-fo-height:0.69em;--ltx-fo-depth:56.54em;font-size:10pt;" height="791.95" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="632.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F15.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.73em;">
+<span id="A4.F15.pic1.2.1" class="ltx_p"><span id="A4.F15.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a professional reasoning transferability expert. Your task is to evaluate whether game reasoning is transferable (i.e., applicable to other domains like mathematics and coding).</span></span>
+<span id="A4.F15.pic1.2.2" class="ltx_p"><span id="A4.F15.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Background Knowledge<span id="A4.F15.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A4.F15.pic1.2.3" class="ltx_p"><span id="A4.F15.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Transferable reasoning<span id="A4.F15.pic1.2.3.1.1" class="ltx_text ltx_font_medium">: Uses abstract concepts, structured frameworks, and general principles applicable to other domains.</span></span></span>
+<span id="A4.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i1.p1" class="ltx_para">
+<span id="A4.I1.i1.p1.1" class="ltx_p"><span id="A4.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: “Enumerate all cases </span><math id="A4.I1.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A4.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> compute expected payoff for each </span><math id="A4.I1.i1.p1.m2" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A4.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> select optimal” (applicable to any decision problem)</span></span>
+</span></span>
+</span>
+<span id="A4.F15.pic1.2.4" class="ltx_p"><span id="A4.F15.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Non-transferable reasoning<span id="A4.F15.pic1.2.4.1.1" class="ltx_text ltx_font_medium">: Relies on game-specific terminology, experiential memory, or concrete patterns only valid in the current game.</span></span></span>
+<span id="A4.I2" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A4.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I2.i1.p1" class="ltx_para">
+<span id="A4.I2.i1.p1.1" class="ltx_p"><span id="A4.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: “King usually wins, so bet” (only valid in Poker)</span></span>
+</span></span>
+</span>
+<span id="A4.F15.pic1.2.5" class="ltx_p"><span id="A4.F15.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Game Trajectory<span id="A4.F15.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A4.F15.pic1.2.6" class="ltx_p"><span id="A4.F15.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Game: <span id="A4.F15.pic1.2.6.1.1" class="ltx_text ltx_font_typewriter">{game_name}</span></span></span>
+<span id="A4.F15.pic1.2.7" class="ltx_p"><span id="A4.F15.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{trajectory_text}<span id="A4.F15.pic1.2.7.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A4.F15.pic1.2.8" class="ltx_p"><span id="A4.F15.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Scoring Criteria<span id="A4.F15.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A4.F15.pic1.2.9" class="ltx_p"><span id="A4.F15.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dimension 1: Abstraction Level.<span id="A4.F15.pic1.2.9.1.1" class="ltx_text ltx_font_medium"> Does reasoning use abstract concepts or game-specific terms?</span></span></span>
+<span id="A4.I3" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A4.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i1.p1" class="ltx_para">
+<span id="A4.I3.i1.p1.1" class="ltx_p"><span id="A4.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1.0 (High)</span><span id="A4.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Domain-agnostic concepts (“expected value,” “enumerate possibilities,” “probability distribution”)</span></span>
+</span></span>
+<span id="A4.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i2.p1" class="ltx_para">
+<span id="A4.I3.i2.p1.1" class="ltx_p"><span id="A4.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">0.5 (Medium)</span><span id="A4.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Mix of abstract and game-specific (“King’s probability is 1/2, so expected payoff…”)</span></span>
+</span></span>
+<span id="A4.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i3.p1" class="ltx_para">
+<span id="A4.I3.i3.p1.1" class="ltx_p"><span id="A4.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">0.0 (Low)</span><span id="A4.I3.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Entirely game-specific (“King beats Queen,” “center position is important”)</span></span>
+</span></span>
+</span>
+<span id="A4.F15.pic1.2.10" class="ltx_p"><span id="A4.F15.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dimension 2: Structural Clarity.<span id="A4.F15.pic1.2.10.1.1" class="ltx_text ltx_font_medium"> Does reasoning use clear, reusable frameworks?</span></span></span>
+<span id="A4.I4" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A4.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I4.i1.p1" class="ltx_para">
+<span id="A4.I4.i1.p1.1" class="ltx_p"><span id="A4.I4.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1.0 (High)</span><span id="A4.I4.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Clear frameworks (case-by-case analysis, EV calculation, if-then chains)</span></span>
+</span></span>
+<span id="A4.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I4.i2.p1" class="ltx_para">
+<span id="A4.I4.i2.p1.1" class="ltx_p"><span id="A4.I4.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">0.5 (Medium)</span><span id="A4.I4.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Some structure but incomplete (“I considered several cases…”)</span></span>
+</span></span>
+<span id="A4.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I4.i3.p1" class="ltx_para">
+<span id="A4.I4.i3.p1.1" class="ltx_p"><span id="A4.I4.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">0.0 (Low)</span><span id="A4.I4.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Unstructured, arbitrary statements (“I think this is good,” “Based on experience…”)</span></span>
+</span></span>
+</span>
+<span id="A4.F15.pic1.2.11" class="ltx_p"><span id="A4.F15.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dimension 3: Principle Orientation.<span id="A4.F15.pic1.2.11.1.1" class="ltx_text ltx_font_medium"> Is reasoning based on general principles or game-specific experience?</span></span></span>
+<span id="A4.I5" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A4.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I5.i1.p1" class="ltx_para">
+<span id="A4.I5.i1.p1.1" class="ltx_p"><span id="A4.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1.0 (High)</span><span id="A4.I5.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Explicit principles (“by Bayes’ theorem,” “to maximize expected utility”)</span></span>
+</span></span>
+<span id="A4.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I5.i2.p1" class="ltx_para">
+<span id="A4.I5.i2.p1.1" class="ltx_p"><span id="A4.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">0.5 (Medium)</span><span id="A4.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Implicit principles (“I need to balance risk and reward”)</span></span>
+</span></span>
+<span id="A4.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I5.i3.p1" class="ltx_para">
+<span id="A4.I5.i3.p1.1" class="ltx_p"><span id="A4.I5.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">0.0 (Low)</span><span id="A4.I5.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Experience-based (“I’ve seen this position before,” “Opponents usually…”)</span></span>
+</span></span>
+</span>
+<span id="A4.F15.pic1.2.12" class="ltx_p"><span id="A4.F15.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Key Judgment<span id="A4.F15.pic1.2.12.1.1" class="ltx_text ltx_font_medium">: If game terms are replaced with variables (e.g., “King” <math id="A4.F15.pic1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math> “Option A”), does the reasoning logic remain valid and meaningful? If yes <math id="A4.F15.pic1.m2" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math> high score; if no <math id="A4.F15.pic1.m3" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math> low score.</span></span></span>
+<span id="A4.F15.pic1.2.13" class="ltx_p"><span id="A4.F15.pic1.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output JSON:<span id="A4.F15.pic1.2.13.1.1" class="ltx_text ltx_font_medium">
+<span id="A4.F15.pic1.2.13.1.1.1" class="ltx_text ltx_font_typewriter">{&quot;abstraction_level&quot;: &lt;0-1&gt;, &quot;structural_clarity&quot;: &lt;0-1&gt;, &quot;principle_based&quot;: &lt;0-1&gt;, &quot;explanation&quot;: &quot;&lt;50-100 words&gt;&quot;, &quot;key_transferable_patterns&quot;: [&quot;&lt;pattern1&gt;&quot;, &quot;&lt;pattern2&gt;&quot;]}</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
