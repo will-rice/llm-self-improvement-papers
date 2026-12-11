@@ -1,0 +1,210 @@
+<svg id="A4.SS2.p11.pic1" class="ltx_picture" height="1174.66" overflow="visible" version="1.1" viewbox="0 0 700 1174.66" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1174.66) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1174.66 L 700 1174.66 L 700 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 0.55 L 0.55 1174.11 L 699.45 1174.11 L 699.45 0.55 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.24 12.36)"><foreignobject style="--ltx-fo-width:47.66em;--ltx-fo-height:83.11em;--ltx-fo-depth:0em;font-size:10pt;" height="1149.95" overflow="visible" transform="matrix(1 0 0 -1 0 1149.95)" width="659.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS2.p11.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.66em;">
+<span id="A4.SS2.p11.pic1.1.1" class="ltx_p"><span id="A4.SS2.p11.pic1.1.1.1" class="ltx_text ltx_font_bold ltx_font_smallcaps" style="--ltx-fg-color:#000000;">AMTFV<span id="A4.SS2.p11.pic1.1.1.1.1" class="ltx_text ltx_font_upright">.<span id="A4.SS2.p11.pic1.1.1.1.1.1" class="ltx_text"></span></span></span></span>
+<span id="A4.SS2.p11.pic1.1.2" class="ltx_p"><span id="A4.SS2.p11.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Final extracted answer.<span id="A4.SS2.p11.pic1.1.2.1.1" class="ltx_text"></span></span></span>
+<span id="A4.Ex45" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex45.m1" class="ltx_Math" alttext="4529." display="block" intent=":literal"><semantics><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">4529.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.3" class="ltx_p"><span id="A4.SS2.p11.pic1.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Initial candidate.<span id="A4.SS2.p11.pic1.1.3.1.1" class="ltx_text ltx_font_medium">
+<span id="A4.SS2.p11.pic1.1.3.1.1.1" class="ltx_text ltx_font_smallcaps">AMTFV</span> starts from the same initial candidate answer:</span></span></span>
+<span id="A4.Ex46" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex46.m1" class="ltx_Math" alttext="4608." display="block" intent=":literal"><semantics><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4608</mn><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">4608.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.4" class="ltx_p"><span id="A4.SS2.p11.pic1.1.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">MTF verification target.<span id="A4.SS2.p11.pic1.1.4.1.1" class="ltx_text ltx_font_medium">
+Rather than asking the model to judge the plausibility of <math id="A4.SS2.p11.pic1.m1" class="ltx_Math" alttext="4608" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4608</mn><annotation encoding="application/x-tex">4608</annotation></semantics></math> directly or relying on the group-theoretic assumption in the original solution, the verification agent expresses the problem requirement as an exact mathematical computation target:</span></span></span>
+<span id="A4.Ex47" class="ltx_equationgroup ltx_eqn_table">
+
+<span id="A4.Ex47X"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex47X.m2" class="ltx_Math" alttext="\displaystyle S" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><annotation encoding="application/x-tex">\displaystyle S</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex47X.m3" class="ltx_Math" alttext="\displaystyle=\sum_{a=1}^{96}\sum_{n=1}^{96}(a^{n}\bmod 97)," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mstyle displaystyle="true"><munderover><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" movablelimits="false">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn></munderover></mstyle><mrow><mstyle displaystyle="true"><munderover><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" movablelimits="false">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn></munderover></mstyle><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mrow><msup><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi></msup><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">mod</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\sum_{a=1}^{96}\sum_{n=1}^{96}(a^{n}\bmod 97),</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex47Xa"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex47Xa.m2" class="ltx_Math" alttext="\displaystyle A" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><annotation encoding="application/x-tex">\displaystyle A</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex47Xa.m3" class="ltx_Math" alttext="\displaystyle=\frac{S}{97}," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mstyle displaystyle="true"><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac></mstyle></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\frac{S}{97},</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex47Xb"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex47Xb.m2" class="ltx_Math" alttext="\displaystyle R" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><annotation encoding="application/x-tex">\displaystyle R</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex47Xb.m3" class="ltx_Math" alttext="\displaystyle=\operatorname{round}(A)." display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">round</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\operatorname{round}(A).</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.5" class="ltx_p"><span id="A4.SS2.p11.pic1.1.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">The candidate passes verification if and only if</span></span>
+<span id="A4.Ex48" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex48.m1" class="ltx_Math" alttext="R=4608." display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4608</mn></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">R=4608.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.6" class="ltx_p"><span id="A4.SS2.p11.pic1.1.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">The corresponding MTF request can be summarized as follows:</span></span>
+<span id="A4.SS2.p11.pic1.1.7" class="ltx_p ltx_align_left"><span id="A4.SS2.p11.pic1.1.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;tool_flow&gt;
+<br class="ltx_break"> Let p = 97.
+<br class="ltx_break"> Compute S = sum_{a=1}</span><span id="A4.SS2.p11.pic1.1.7.2" class="ltx_text">ˆ</span><span id="A4.SS2.p11.pic1.1.7.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">96 sum_{n=1}</span><span id="A4.SS2.p11.pic1.1.7.4" class="ltx_text">ˆ</span><span id="A4.SS2.p11.pic1.1.7.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">96 (a</span><span id="A4.SS2.p11.pic1.1.7.6" class="ltx_text">ˆ</span><span id="A4.SS2.p11.pic1.1.7.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">n mod p).
+<br class="ltx_break"> Compute A = S / p.
+<br class="ltx_break"> Compute R = round(A).
+<br class="ltx_break"> Return S, A, R, and whether R == 4608.
+<br class="ltx_break">&lt;/tool_flow&gt;
+</span></span>
+<span id="A4.SS2.p11.pic1.1.8" class="ltx_p"><span id="A4.SS2.p11.pic1.1.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Compiled tool call and structured return.<span id="A4.SS2.p11.pic1.1.8.1.1" class="ltx_text ltx_font_medium">
+The mathematical toolbox agent translates this MTF request into exact integer and rational arithmetic rather than direct computation with huge floating-point values. The mathematical toolbox backend accumulates integer residues using modular exponentiation:</span></span></span>
+<span id="A4.Ex49" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex49.m1" class="ltx_Math" alttext="S=\sum_{a=1}^{96}\sum_{n=1}^{96}\operatorname{pow}(a,n,97)," display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" rspace="0.111em">=</mo><mrow><munderover><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" movablelimits="false" rspace="0em">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn></munderover><mrow><munderover><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" movablelimits="false">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn></munderover><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">pow</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">S=\sum_{a=1}^{96}\sum_{n=1}^{96}\operatorname{pow}(a,n,97),</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.9" class="ltx_p"><span id="A4.SS2.p11.pic1.1.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">It then computes, in exact rational form,</span></span>
+<span id="A4.Ex50" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex50.m1" class="ltx_Math" alttext="A=\frac{S}{97}." display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">A=\frac{S}{97}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.10" class="ltx_p"><span id="A4.SS2.p11.pic1.1.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">The tool returns the following structured result:</span></span>
+<span id="A4.Ex51" class="ltx_equationgroup ltx_eqn_table">
+
+<span id="A4.Ex51X"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex51X.m2" class="ltx_Math" alttext="\displaystyle S" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><annotation encoding="application/x-tex">\displaystyle S</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex51X.m3" class="ltx_Math" alttext="\displaystyle=439312," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">439312</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=439312,</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex51Xa"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex51Xa.m2" class="ltx_Math" alttext="\displaystyle A" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><annotation encoding="application/x-tex">\displaystyle A</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex51Xa.m3" class="ltx_Math" alttext="\displaystyle=\operatorname{Fraction}(439312,97)," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">Fraction</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">439312</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\operatorname{Fraction}(439312,97),</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex51Xb"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex51Xb.m2" class="ltx_Math" alttext="\displaystyle R" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><annotation encoding="application/x-tex">\displaystyle R</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex51Xb.m3" class="ltx_Math" alttext="\displaystyle=4529," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=4529,</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex51Xc"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex51Xc.m2" class="ltx_Math" alttext="\displaystyle(R=4608)" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4608</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\displaystyle(R=4608)</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex51Xc.m3" class="ltx_Math" alttext="\displaystyle=\texttt{False}." display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_monospace" mathcolor="#000000">False</mtext></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\texttt{False}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.11" class="ltx_p"><span id="A4.SS2.p11.pic1.1.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Tool execution result.<span id="A4.SS2.p11.pic1.1.11.1.1" class="ltx_text ltx_font_medium">
+The tool result gives</span></span></span>
+<span id="A4.Ex52" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex52.m1" class="ltx_Math" alttext="A=\frac{439312}{97}=4528+\frac{96}{97}," display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">439312</mn><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4528</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">+</mo><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">A=\frac{439312}{97}=4528+\frac{96}{97},</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.12" class="ltx_p"><span id="A4.SS2.p11.pic1.1.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">and hence</span></span>
+<span id="A4.Ex53" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex53.m1" class="ltx_Math" alttext="R=\operatorname{round}(A)=4529." display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">round</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">R=\operatorname{round}(A)=4529.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.13" class="ltx_p"><span id="A4.SS2.p11.pic1.1.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">The result also reports</span></span>
+<span id="A4.Ex54" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex54.m1" class="ltx_Math" alttext="R=4529\neq 4608." display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">≠</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4608</mn></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">R=4529\neq 4608.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.14" class="ltx_p"><span id="A4.SS2.p11.pic1.1.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Therefore, the candidate answer <math id="A4.SS2.p11.pic1.m2" class="ltx_Math" alttext="4608" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4608</mn><annotation encoding="application/x-tex">4608</annotation></semantics></math> fails verification:</span></span>
+<span id="A4.Ex55" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex55.m1" class="ltx_Math" alttext="\texttt{False}." display="block" intent=":literal"><semantics><mrow><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_monospace" mathcolor="#000000">False</mtext><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">\texttt{False}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.15" class="ltx_p"><span id="A4.SS2.p11.pic1.1.15.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Feedback and answer revision.<span id="A4.SS2.p11.pic1.1.15.1.1" class="ltx_text ltx_font_medium">
+Based on the tool result, the feedback identifies Initial’s key error: it assumes that for every fixed <math id="A4.SS2.p11.pic1.m3" class="ltx_Math" alttext="n" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>, the map</span></span></span>
+<span id="A4.Ex56" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex56.m1" class="ltx_Math" alttext="a\mapsto a^{n}\pmod{97}" display="block" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">↦</mo><mrow><msup><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi></msup><mspace style="width:0.949em;" width="0.949em"></mspace><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000" movablelimits="false" rspace="0.167em">mod</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">a\mapsto a^{n}\pmod{97}</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.16" class="ltx_p"><span id="A4.SS2.p11.pic1.1.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">covers all nonzero residue classes. In fact, this map is a permutation only when <math id="A4.SS2.p11.pic1.m4" class="ltx_Math" alttext="\gcd(n,96)=1" display="inline" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">gcd</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><annotation encoding="application/x-tex">\gcd(n,96)=1</annotation></semantics></math>; when <math id="A4.SS2.p11.pic1.m5" class="ltx_Math" alttext="\gcd(n,96)&gt;1" display="inline" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">gcd</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&gt;</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><annotation encoding="application/x-tex">\gcd(n,96)&gt;1</annotation></semantics></math>, its image is a proper subgroup and the inner sum need not equal <math id="A4.SS2.p11.pic1.m6" class="ltx_Math" alttext="4656" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4656</mn><annotation encoding="application/x-tex">4656</annotation></semantics></math>.</span></span>
+<span id="A4.SS2.p11.pic1.1.17" class="ltx_p"><span id="A4.SS2.p11.pic1.1.17.1" class="ltx_text" style="--ltx-fg-color:#000000;">Using this feedback, the answer-revision stage recomputes the double sum and obtains</span></span>
+<span id="A4.Ex57" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex57.m1" class="ltx_Math" alttext="A=\frac{439312}{97}=4528+\frac{96}{97}." display="block" intent=":literal"><semantics><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">439312</mn><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4528</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">+</mo><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac></mrow></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">A=\frac{439312}{97}=4528+\frac{96}{97}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.18" class="ltx_p"><span id="A4.SS2.p11.pic1.1.18.1" class="ltx_text" style="--ltx-fg-color:#000000;">The rounded result is therefore</span></span>
+<span id="A4.Ex58" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex58.m1" class="ltx_Math" alttext="4529." display="block" intent=":literal"><semantics><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">4529.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.19" class="ltx_p"><span id="A4.SS2.p11.pic1.1.19.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Final verification.<span id="A4.SS2.p11.pic1.1.19.1.1" class="ltx_text ltx_font_medium">
+Final verification uses</span></span></span>
+<span id="A4.Ex59" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex59.m1" class="ltx_Math" alttext="4529" display="block" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn><annotation encoding="application/x-tex">4529</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.20" class="ltx_p"><span id="A4.SS2.p11.pic1.1.20.1" class="ltx_text" style="--ltx-fg-color:#000000;">as the candidate answer and invokes the same exact-summation verification target again:</span></span>
+<span id="A4.Ex60" class="ltx_equationgroup ltx_eqn_table">
+
+<span id="A4.Ex60X"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex60X.m2" class="ltx_Math" alttext="\displaystyle S" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><annotation encoding="application/x-tex">\displaystyle S</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex60X.m3" class="ltx_Math" alttext="\displaystyle=\sum_{a=1}^{96}\sum_{n=1}^{96}(a^{n}\bmod 97)," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mstyle displaystyle="true"><munderover><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" movablelimits="false">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn></munderover></mstyle><mrow><mstyle displaystyle="true"><munderover><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" movablelimits="false">∑</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1</mn></mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">96</mn></munderover></mstyle><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mrow><msup><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi></msup><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">mod</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\sum_{a=1}^{96}\sum_{n=1}^{96}(a^{n}\bmod 97),</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex60Xa"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex60Xa.m2" class="ltx_Math" alttext="\displaystyle A" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><annotation encoding="application/x-tex">\displaystyle A</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex60Xa.m3" class="ltx_Math" alttext="\displaystyle=\frac{S}{97}," display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mstyle displaystyle="true"><mfrac style="--ltx-fg-color:#000000;" mathcolor="#000000"><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">97</mn></mfrac></mstyle></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\frac{S}{97},</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+<span id="A4.Ex60Xb"><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_td ltx_align_right ltx_eqn_cell"><math id="A4.Ex60Xb.m2" class="ltx_Math" alttext="\displaystyle R" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><annotation encoding="application/x-tex">\displaystyle R</annotation></semantics></math></span>
+<span class="ltx_td ltx_align_left ltx_eqn_cell"><math id="A4.Ex60Xb.m3" class="ltx_Math" alttext="\displaystyle=\operatorname{round}(A)." display="inline" intent=":literal"><semantics><mrow><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">round</mi><mo>⁡</mo><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">A</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow></mrow></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">\displaystyle=\operatorname{round}(A).</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.21" class="ltx_p"><span id="A4.SS2.p11.pic1.1.21.1" class="ltx_text" style="--ltx-fg-color:#000000;">The tool again returns</span></span>
+<span id="A4.Ex61" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex61.m1" class="ltx_Math" alttext="S=439312,\qquad R=4529." display="block" intent=":literal"><semantics><mrow><mrow><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">S</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">439312</mn></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" rspace="2.167em">,</mo><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">R</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn></mrow></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">S=439312,\qquad R=4529.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.22" class="ltx_p"><span id="A4.SS2.p11.pic1.1.22.1" class="ltx_text" style="--ltx-fg-color:#000000;">Final verification therefore succeeds:</span></span>
+<span id="A4.Ex62" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex62.m1" class="ltx_Math" alttext="\texttt{True},\qquad\texttt{verify passed}." display="block" intent=":literal"><semantics><mrow><mrow><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_monospace" mathcolor="#000000">True</mtext><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" rspace="2.167em">,</mo><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_monospace" mathcolor="#000000">verify passed</mtext></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">\texttt{True},\qquad\texttt{verify passed}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="A4.SS2.p11.pic1.1.23" class="ltx_p"><span id="A4.SS2.p11.pic1.1.23.1" class="ltx_text ltx_font_smallcaps" style="--ltx-fg-color:#000000;">AMTFV<span id="A4.SS2.p11.pic1.1.23.1.1" class="ltx_text ltx_font_upright"> ultimately returns</span></span></span>
+<span id="A4.Ex63" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="A4.Ex63.m1" class="ltx_Math" alttext="\boxed{4529}." display="block" intent=":literal"><semantics><mrow><menclose notation="box"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">4529</mn></menclose><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">\boxed{4529}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
