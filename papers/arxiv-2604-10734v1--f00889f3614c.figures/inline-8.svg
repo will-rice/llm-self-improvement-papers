@@ -1,0 +1,58 @@
+<svg id="A7.F8.p1.pic1" class="ltx_picture" height="924.63" overflow="visible" version="1.1" viewbox="0 0 233.92 924.63" width="233.92"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,924.63) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FA6464;" fill="#FA6464" fill-opacity="1.0"><path style="stroke:none" d="M 0 7.01 L 0 917.62 C 0 921.49 3.14 924.63 7.01 924.63 L 226.9 924.63 C 230.78 924.63 233.92 921.49 233.92 917.62 L 233.92 7.01 C 233.92 3.14 230.78 0 226.9 0 L 7.01 0 C 3.14 0 0 3.14 0 7.01 Z" /></g><g style="--ltx-fill-color:#FFEBEB;" fill="#FFEBEB" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 7.01 L 1.11 884.87 L 232.81 884.87 L 232.81 7.01 C 232.81 3.75 230.17 1.11 226.9 1.11 L 7.01 1.11 C 3.75 1.11 1.11 3.75 1.11 7.01 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.95 909.98)"><foreignobject style="--ltx-fo-width:13.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:1.45em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="184.31"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.F8.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:13.32em;">
+<span id="A7.F8.p1.pic1.1.1" class="ltx_inline-block fas fa-search" aria-hidden="true">
+</span>
+<span id="A7.F8.p1.pic1.1.2" class="ltx_p"><span id="A7.F8.p1.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Baseline: Standard RAG (Failure Trace)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.95 10.95)"><foreignobject style="--ltx-fo-width:15.32em;--ltx-fo-height:62.45em;--ltx-fo-depth:0em;font-size:10pt;" height="864.09" overflow="visible" transform="matrix(1 0 0 -1 0 864.09)" width="211.99"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A7.F8.p1.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:15.32em;">
+<span id="A7.F8.p1.pic1.p3" class="ltx_para">
+<span id="A7.F8.p1.pic1.p3.1" class="ltx_p"><span id="A7.F8.p1.pic1.p3.1.1" class="ltx_text ltx_font_bold ltx_font_smallcaps" style="--ltx-fg-color:#000000;">Step 1: Dense Retrieval (Top-K)</span><span id="A7.F8.p1.pic1.p3.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break"><span id="A7.F8.p1.pic1.p3.1.2.1" class="ltx_text ltx_font_italic">Retriever matches query embedding to chunks. Limit: <math id="A7.F8.p1.pic1.m1" class="ltx_Math" alttext="K=3" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">K</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3</mn></mrow><annotation encoding="application/x-tex">K=3</annotation></semantics></math>.</span></span></span>
+<span id="A7.I3" class="ltx_itemize">
+<span id="A7.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I3.i1.p1" class="ltx_para">
+<span id="A7.I3.i1.p1.1" class="ltx_p"><span id="A7.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Rank 1] Doc A:</span><span id="A7.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &quot;TAC is a bi-monthly journal… founded in </span><span id="A7.I3.i1.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2002</span><span id="A7.I3.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> by Pat Buchanan…&quot; </span>
+<br class="ltx_break"><math id="A7.I3.i1.p1.m1" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#808080;" mathcolor="#808080" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A7.I3.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#808080;"> Sim: 0.89 (High relevance to ’TAC’)</span></span>
+</span></span>
+<span id="A7.I3.i2" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I3.i2.p1" class="ltx_para">
+<span id="A7.I3.i2.p1.1" class="ltx_p"><span id="A7.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Rank 2] Doc B:</span><span id="A7.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &quot;TAC (Website) offers opinion pieces… launched in 2002…&quot; </span>
+<br class="ltx_break"><math id="A7.I3.i2.p1.m1" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#808080;" mathcolor="#808080" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A7.I3.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#808080;"> Sim: 0.88 (Redundant Semantic Cluster)</span></span>
+</span></span>
+<span id="A7.I3.i3" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I3.i3.p1" class="ltx_para">
+<span id="A7.I3.i3.p1.1" class="ltx_p"><span id="A7.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">[Rank 3] Doc C:</span><span id="A7.I3.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &quot;Pat Buchanan co-founded TAC to promote anti-war views…&quot; </span>
+<br class="ltx_break"><math id="A7.I3.i3.p1.m1" class="ltx_Math" alttext="\to" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#808080;" mathcolor="#808080" stretchy="false">→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math><span id="A7.I3.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#808080;"> Sim: 0.86 (Redundant Semantic Cluster)</span></span>
+</span></span>
+</span>
+<span id="A7.F8.p1.pic1.p3.2" class="ltx_p"><span id="A7.F8.p1.pic1.p3.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FF0000;">CRITICAL ERROR:</span><span id="A7.F8.p1.pic1.p3.2.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A7.F8.p1.pic1.p3.2.2.1" class="ltx_text ltx_font_italic">Context window full. The document containing &quot;The Weekly Standard (1995)&quot; (Rank 4, Sim 0.84) is <span id="A7.F8.p1.pic1.p3.2.2.1.1" class="ltx_text ltx_font_bold">truncated</span>.</span></span></span>
+</span>
+<span id="A7.F8.p1.pic1.p1" class="ltx_para ltx_noindent"><span class="ltx_rule" style="width:153.2pt;height:0.4pt;--ltx-bg-color:black;display:inline-block;"> </span>
+</span>
+<span id="A7.F8.p1.pic1.p4" class="ltx_para">
+<span id="A7.F8.p1.pic1.p4.1" class="ltx_p"><span id="A7.F8.p1.pic1.p4.1.1" class="ltx_text ltx_font_bold ltx_font_smallcaps" style="--ltx-fg-color:#000000;">Step 2: CoT Reasoning (Hallucination)</span><span id="A7.F8.p1.pic1.p4.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break"><span id="A7.F8.p1.pic1.p4.1.2.1" class="ltx_text ltx_font_italic">LLM Input: Doc A, Doc B, Doc C.</span></span></span>
+<span id="A7.I4" class="ltx_itemize">
+<span id="A7.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I4.i1.p1" class="ltx_para">
+<span id="A7.I4.i1.p1.1" class="ltx_p"><span id="A7.I4.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Thought 1:</span><span id="A7.I4.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &quot;Founding date of TAC is 2002 (from Doc A).&quot;</span></span>
+</span></span>
+<span id="A7.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I4.i2.p1" class="ltx_para">
+<span id="A7.I4.i2.p1.1" class="ltx_p"><span id="A7.I4.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Thought 2:</span><span id="A7.I4.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &quot;Searching for TWS date… Not in context.&quot;</span></span>
+</span></span>
+<span id="A7.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I4.i3.p1" class="ltx_para">
+<span id="A7.I4.i3.p1.1" class="ltx_p"><span id="A7.I4.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Thought 3 (Parametric Memory):</span><span id="A7.I4.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> &quot;TWS is a famous neo-con magazine. It feels older, associated with the 90s or Cold War. Let’s assume </span><span id="A7.I4.i3.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1950s</span><span id="A7.I4.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">.&quot;</span></span>
+</span></span>
+<span id="A7.I4.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I4.i4.p1" class="ltx_para">
+<span id="A7.I4.i4.p1.1" class="ltx_p"><span id="A7.I4.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Comparsion:</span><span id="A7.I4.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A7.I4.i4.p1.m1" class="ltx_Math" alttext="1950s&lt;2002" display="inline" intent=":literal"><semantics><mrow><mrow><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1950</mn><mo lspace="0em" rspace="0em">​</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">s</mi></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">&lt;</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2002</mn></mrow><annotation encoding="application/x-tex">1950s&lt;2002</annotation></semantics></math><span id="A7.I4.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+</span>
+<span id="A7.F8.p1.pic1.p2" class="ltx_para ltx_noindent"><span class="ltx_inline-block"><svg id="A7.F8.p1.pic1.p2.pic1" class="ltx_picture" color="#000000" height="104.2" overflow="visible" version="1.1" viewbox="0 0 212.02 104.2" width="212.02"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,104.2) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FA6464;" fill="#FA6464" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 104.2 L 212.02 104.2 L 212.02 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 102.23 L 210.05 102.23 L 210.05 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:12.19em;--ltx-fo-height:5.34em;--ltx-fo-depth:0.19em;font-size:10pt;" height="76.64" overflow="visible" transform="matrix(1 0 0 -1 0 73.95)" width="168.68"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.F8.p1.pic1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:12.19em;">
+<span id="A7.F8.p1.pic1.p2.pic1.1.1" class="ltx_p ltx_align_center"><span id="A7.F8.p1.pic1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold">Final Prediction:</span></span>
+<span id="A7.F8.p1.pic1.p2.pic1.1.2" class="ltx_p ltx_align_center"><span id="A7.F8.p1.pic1.p2.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FA6464;">The Weekly Standard (approx. 1950s)</span></span>
+<span id="A7.F8.p1.pic1.p2.pic1.1.3" class="ltx_p ltx_align_center">✗ <span id="A7.F8.p1.pic1.p2.pic1.1.3.1" class="ltx_text ltx_font_italic">Factually Incorrect Reason</span></span>
+</span></span></span></foreignobject></g></g></svg>

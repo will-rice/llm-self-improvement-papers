@@ -1,0 +1,32 @@
+<svg id="A4.SS1.p2.pic1" class="ltx_picture" height="523.86" overflow="visible" version="1.1" viewbox="0 0 653.15 523.86" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,523.86) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.99 L 0 514.87 C 0 519.84 4.03 523.86 8.99 523.86 L 644.16 523.86 C 649.12 523.86 653.15 519.84 653.15 514.87 L 653.15 8.99 C 653.15 4.03 649.12 0 644.16 0 L 8.99 0 C 4.03 0 0 4.03 0 8.99 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.99 L 0.69 502.31 L 652.46 502.31 L 652.46 8.99 C 652.46 4.41 648.74 0.69 644.16 0.69 L 8.99 0.69 C 4.41 0.69 0.69 4.41 0.69 8.99 Z" /></g><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 503 L 0.69 514.87 C 0.69 519.45 4.41 523.17 8.99 523.17 L 644.16 523.17 C 648.74 523.17 652.46 519.45 652.46 514.87 L 652.46 503 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 509.62)"><foreignobject style="--ltx-fo-width:38.49em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="532.59"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.49em;">
+<span id="A4.SS1.p2.pic1.1.1" class="ltx_p"><span id="A4.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt Template.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 15.96)"><foreignobject style="--ltx-fo-width:44.26em;--ltx-fo-height:34.29em;--ltx-fo-depth:0.25em;font-size:10pt;" height="478" overflow="visible" transform="matrix(1 0 0 -1 0 474.54)" width="612.43"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.26em;">
+<span id="A4.SS1.p2.pic1.2.1" class="ltx_p"><span id="A4.SS1.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Initially, consider factors such as practicality, relevance, accuracy, comprehensiveness, originality, and detail richness. Include 2 to 4 criteria for high-quality responses within the &lt;Criterion &gt;and &lt;/Criterion &gt;. Subsequently, based on the &lt;Criterion&gt;, provide a thorough evaluation of each response within the &lt;Analysis&gt;and &lt;/Analysis&gt;. Avoid any positional biases and ensure that the sequence in which the responses were presented does not affect your judgement. The length of the responses should not sway your evaluation. Lastly, after completing your evaluation, deliver your final judgement strictly adhering to this format: &quot;Response 1 is better than Response 2&quot; OR &quot;Response 2 is better than Response 1&quot; within the &lt;Result&gt;and &lt;/Result&gt;.</span></span>
+<span id="A4.SS1.p2.pic1.2.2" class="ltx_p"><span id="A4.SS1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format Requirements<span id="A4.SS1.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">The special placeholders must be included. 
+<br class="ltx_break">&lt;Criterion&gt;
+<br class="ltx_break">2 to 4 criteria for high-quality responses 
+<br class="ltx_break">&lt;/Criterion&gt;
+<br class="ltx_break">&lt;Analysis&gt;
+<br class="ltx_break">Response 1:
+<br class="ltx_break">Evaluation of Response 1 based on the given Criterion 
+<br class="ltx_break">Response 2:
+<br class="ltx_break">Evaluation of Response 2 based on the given Criterion 
+<br class="ltx_break">&lt;/Analysis&gt;
+<br class="ltx_break">&lt;Result&gt;
+<br class="ltx_break">Based on the output results from Criteria and Analysis, only print the following: &quot;Response 1 is better than Response 2&quot; OR &quot;Response 2 is better than Response 1&quot;. 
+<br class="ltx_break">&lt;/Result&gt;</span></span></span>
+<span id="A4.SS1.p2.pic1.2.3" class="ltx_p"><span id="A4.SS1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Conversation Context &amp; Query
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p2.pic1.2.4" class="ltx_p"><span id="A4.SS1.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Responses to be Compared
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p2.pic1.2.5" class="ltx_p"><span id="A4.SS1.p2.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">[The Begin of Response 1] 
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p2.pic1.2.6" class="ltx_p"><span id="A4.SS1.p2.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">[The End of Response 1] 
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p2.pic1.2.7" class="ltx_p"><span id="A4.SS1.p2.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">[The Begin of Response 2] 
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p2.pic1.2.8" class="ltx_p"><span id="A4.SS1.p2.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">[The End of Response 2]</span></span>
+</span></span></span></foreignobject></g></g></svg>
