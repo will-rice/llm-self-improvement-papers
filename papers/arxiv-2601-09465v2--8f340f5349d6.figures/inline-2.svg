@@ -1,0 +1,48 @@
+<svg id="A1.p2.pic1" class="ltx_picture" height="574.85" overflow="visible" version="1.1" viewbox="0 0 653.15 574.85" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,574.85) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#008080;" fill="#008080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 568.95 C 0 572.21 2.64 574.85 5.91 574.85 L 647.24 574.85 C 650.51 574.85 653.15 572.21 653.15 568.95 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFF0;" fill="#FFFFF0" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 534.06 L 651.18 534.06 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 559.34)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:1.4em;font-size:10pt;" height="28.98" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A1.p2.pic1.1.1" class="ltx_p"><span id="A1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Case 2: Instruction Evolution via <span id="A1.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">REVISE_INSTRUCTION</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 81.5)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:31.85em;--ltx-fo-depth:4.89em;font-size:10pt;" height="508.48" overflow="visible" transform="matrix(1 0 0 -1 0 440.75)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.p2.pic1.2.1" class="ltx_p"><span id="A1.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Query:<span id="A1.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> &quot;Compare the battery energy density of the latest EV models from Tesla, BYD, and Nio launched in Q4 2023.&quot;</span></span></span>
+<span id="A1.p2.pic1.2.2" class="ltx_p"><span id="A1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Initial FSM Execution (Suboptimal):<span id="A1.p2.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I4" class="ltx_itemize">
+<span id="A1.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I4.i1.p1" class="ltx_para">
+<span id="A1.I4.i1.p1.1" class="ltx_p"><span id="A1.I4.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[Search Agent]</span><span id="A1.I4.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A1.I4.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A1.I4.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Finds comparison articles.</span></span>
+</span></span>
+<span id="A1.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I4.i2.p1" class="ltx_para">
+<span id="A1.I4.i2.p1.1" class="ltx_p"><span id="A1.I4.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[Browse Agent]</span><span id="A1.I4.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A1.I4.i2.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A1.I4.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Summarizes content: &quot;Tesla has high density, BYD uses Blade battery…&quot;</span></span>
+</span></span>
+<span id="A1.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I4.i3.p1" class="ltx_para">
+<span id="A1.I4.i3.p1.1" class="ltx_p"><span id="A1.I4.i3.p1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Outcome:</span><span id="A1.I4.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The answer is vague and qualitative, missing the specific &quot;Wh/kg&quot; numerical values required for a rigorous comparison.</span></span>
+</span></span>
+</span>
+<span id="A1.p2.pic1.2.3" class="ltx_p"><span id="A1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evolution (Instruction Dimension):<span id="A1.p2.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I5" class="ltx_itemize">
+<span id="A1.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I5.i1.p1" class="ltx_para">
+<span id="A1.I5.i1.p1.1" class="ltx_p"><span id="A1.I5.i1.p1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Diagnosis:</span><span id="A1.I5.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The </span><span id="A1.I5.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Browse Agent</span><span id="A1.I5.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> is summarizing too aggressively, losing critical quantitative details.</span></span>
+</span></span>
+<span id="A1.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I5.i2.p1" class="ltx_para">
+<span id="A1.I5.i2.p1.1" class="ltx_p"><span id="A1.I5.i2.p1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Atomic Operation:</span><span id="A1.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><span id="A1.I5.i2.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">REVISE_INSTRUCTION(Browse Agent)</span><span id="A1.I5.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A1.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I5.i3.p1" class="ltx_para">
+<span id="A1.I5.i3.p1.1" class="ltx_p"><span id="A1.I5.i3.p1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Modification:</span><span id="A1.I5.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Append constraint: &quot;Do not summarize numerical data. Extract exact values with units (e.g., Wh/kg) verbatim from the text.&quot;</span></span>
+</span></span>
+</span>
+<span id="A1.p2.pic1.2.4" class="ltx_p"><span id="A1.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evolved FSM Execution (Success):<span id="A1.p2.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I6" class="ltx_itemize">
+<span id="A1.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i1.p1" class="ltx_para">
+<span id="A1.I6.i1.p1.1" class="ltx_p"><span id="A1.I6.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[Browse Agent] (Evolved)</span><span id="A1.I6.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><math id="A1.I6.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="A1.I6.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Extracts: &quot;Tesla Model 3 Highland: 260 Wh/kg; BYD Seal: 150 Wh/kg…&quot;</span></span>
+</span></span>
+<span id="A1.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i2.p1" class="ltx_para">
+<span id="A1.I6.i2.p1.1" class="ltx_p"><span id="A1.I6.i2.p1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Outcome:</span><span id="A1.I6.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> A precise, data-driven comparison table is generated.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
