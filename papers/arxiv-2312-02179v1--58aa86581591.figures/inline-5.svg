@@ -1,0 +1,53 @@
+<svg id="A6.F7.pic1" class="ltx_picture" height="1071.22" overflow="visible" version="1.1" viewbox="0 0 477.38 1071.22" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1071.22) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BF0000;" fill="#BF0000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1065.31 C 0 1068.57 2.64 1071.22 5.91 1071.22 L 471.47 1071.22 C 474.73 1071.22 477.38 1068.57 477.38 1065.31 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF2F2;" fill="#FFF2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1047.11 L 475.41 1047.11 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1055.7)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F7.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A6.F7.pic1.1.1" class="ltx_p"><span id="A6.F7.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Bootstrapped 5-shot CoT prompt for GSM8K</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1027.69)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:0.55em;--ltx-fo-depth:73.28em;font-size:10pt;" height="1021.53" overflow="visible" transform="matrix(1 0 0 -1 0 7.61)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F7.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A6.F7.pic1.2.1" class="ltx_p"><span id="A6.F7.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Question: There are 3 meatballs on each spaghetti plate. If Theresa’s 3 sons each eat two-thirds of the meatballs on their respective plates, how many meatballs are still left on their plates altogether?
+<br class="ltx_break">Answer: Let’s think step by step.
+<br class="ltx_break">There are 3x3 meat balls on each of the 3 plates.
+<br class="ltx_break">3 sons each eat 2/3 of the meatballs on their respected plates. 
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">3
+<br class="ltx_break">&lt;/answer&gt;
+<br class="ltx_break">
+<br class="ltx_break">Question: Joyce, Michael, Nikki, and Ryn have a favorite movie. Joyce’s favorite movie is 2 hours longer than Michael’s movie. Nikki’s movie is three times as long as Michael’s movie, and Ryn’s favorite movie is 4/5 times as long as Nikki’s favorite movie. If Nikki’s favorite movie is 30 hours long, calculate the total number of hours of their favorite movies together.
+<br class="ltx_break">Answer: Let’s think step by step.
+<br class="ltx_break">Nikki’s movie = 30 hours
+<br class="ltx_break">Ryn’s movie = Nikki’s * 4/5 = 4/5 * 30 = 24
+<br class="ltx_break">Michael’s movie = Nikki’s / 3 = 10
+<br class="ltx_break">Joyce’s movie = Michael’s + 2 = 10 + 2 = 12
+<br class="ltx_break">Total Hours = Michael’s + Nikki’s + Ryn’s + Joyce’s = 10 + 30 + 24 + 12
+<br class="ltx_break">= 76
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">76
+<br class="ltx_break">&lt;/answer&gt;
+<br class="ltx_break">
+<br class="ltx_break">Question: Susan had a bouquet of 3 dozen roses. She gave half to her daughter, and then placed the rest in a vase. The next day, one-third of the flowers in the vase were wilted. After removing the wilted flowers, how many flowers remained in the vase?
+<br class="ltx_break">Answer: Let’s think step by step.
+<br class="ltx_break">Answer STEP 1: 3 dozen is 36
+<br class="ltx_break">Answer STEP 2: 1/2 of 36 is 18
+<br class="ltx_break">Answer STEP 3: 18-6 = 12
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">12
+<br class="ltx_break">&lt;/answer&gt;
+<br class="ltx_break">
+<br class="ltx_break">Question: Jessie won 3 times as many athletic awards as his buddy Scott, who won 4 awards. The best athlete at the rival high school won twice as many awards as Jessie. How many awards did the rival win?
+<br class="ltx_break">Answer: Let’s think step by step.
+<br class="ltx_break">1. Jessie won 3 times as many awards as Scott, so Jessie won 3 x 4 = 12 awards while Scott won 4.&lt;sentence&gt;
+<br class="ltx_break">2. The best athlete at the rival school won twice as many as Jessie. So he won 2 x 12 = 24 awards, 12 more than Jessie, while Scott won 4. &lt;sentence&gt;
+<br class="ltx_break">3. The best athlete at the rival school won 24 awards. &lt;answer&gt;
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">24
+<br class="ltx_break">&lt;/answer&gt;
+<br class="ltx_break">
+<br class="ltx_break">Question: James buys 5 packs of sodas that are 12 sodas each. He had 10 sodas already. He finishes all the sodas in 1 week. How many sodas does he drink a day?
+<br class="ltx_break">Answer: Let’s think step by step.
+<br class="ltx_break">There are 5 packs with 12 sodas each and he has 10 left over.
+<br class="ltx_break">5 x 12 = 60 + 10 = 70 (number of total sodas)
+<br class="ltx_break">70 / (7 day week) = 10 drinks per day
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">10
+<br class="ltx_break">&lt;/answer&gt;
+</span><span id="A6.F7.pic1.2.1.2" class="ltx_text"></span></span>
+</span></span></span></foreignobject></g></g></svg>

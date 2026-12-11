@@ -1,0 +1,49 @@
+<svg id="A5.F4.pic1" class="ltx_picture" height="958.71" overflow="visible" version="1.1" viewbox="0 0 477.38 958.71" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,958.71) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BF0000;" fill="#BF0000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 952.81 C 0 956.07 2.64 958.71 5.91 958.71 L 471.47 958.71 C 474.73 958.71 477.38 956.07 477.38 952.81 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFF2F2;" fill="#FFF2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 934.6 L 475.41 934.6 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 943.2)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A5.F4.pic1.1.1" class="ltx_p"><span id="A5.F4.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Example Rationales for GSM8K</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 164.37)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:54.81em;--ltx-fo-depth:10.88em;font-size:10pt;" height="909.02" overflow="visible" transform="matrix(1 0 0 -1 0 758.43)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A5.F4.pic1.2.1" class="ltx_p"><span id="A5.F4.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">An example where TRICE gets the answer right with a good rationale:<span id="A5.F4.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break"></span></span></span>
+<span id="A5.F4.pic1.2.2" class="ltx_p"><em id="A5.F4.pic1.2.2.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Question:</em><span id="A5.F4.pic1.2.2.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A5.F4.pic1.2.2.2.1" class="ltx_text ltx_font_typewriter">Gabrielle sells eggs. On Monday she sells 5 crates of eggs. On Tuesday she sells 2 times as many crates of eggs as Monday. On Wednesday she sells 2 fewer crates than Tuesday. On Thursday she sells half as many crates of eggs as she sells on Tuesday. How many total crates of eggs does she sell for the 4 days?</span>
+
+<br class="ltx_break"></span></span>
+<span id="A5.F4.pic1.2.3" class="ltx_p"><em id="A5.F4.pic1.2.3.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">TRICE answer:</em><span id="A5.F4.pic1.2.3.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A5.F4.pic1.2.3.2.1" class="ltx_text ltx_font_typewriter">Monday = 5 crates
+<br class="ltx_break">Tuesday = 2 x 5 = 10 crates
+<br class="ltx_break">Wednesday = 10 - 2 = 8 crates
+<br class="ltx_break">Thursday = 1/2 x 10 = 5 crates
+<br class="ltx_break">Total = 5 + 10 + 8 + 5= 28 crates
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">28
+<br class="ltx_break">&lt;/answer&gt;
+</span>
+
+<br class="ltx_break"></span></span>
+<span id="A5.F4.pic1.2.4" class="ltx_p"><span id="A5.F4.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">An example where TRICE gets the answer right with a bad rationale:<span id="A5.F4.pic1.2.4.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break"></span></span></span>
+<span id="A5.F4.pic1.2.5" class="ltx_p"><em id="A5.F4.pic1.2.5.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Question:</em><span id="A5.F4.pic1.2.5.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A5.F4.pic1.2.5.2.1" class="ltx_text ltx_font_typewriter">Samantha’s last name has three fewer letters than Bobbie’s last name. If Bobbie took two letters off her last name, she would have a last name twice the length of Jamie’s. Jamie’s full name is Jamie Grey. How many letters are in Samantha’s last name?
+
+<br class="ltx_break"></span></span></span>
+<span id="A5.F4.pic1.2.6" class="ltx_p"><em id="A5.F4.pic1.2.6.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">TRICE answer:</em><span id="A5.F4.pic1.2.6.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A5.F4.pic1.2.6.2.1" class="ltx_text ltx_font_typewriter">Jamie’s full name consists of 5 letters.
+<br class="ltx_break">If Bobbie took 2 letters off her last name, she would have a last name twice the length of Jamie’s, which is 10 letters.
+<br class="ltx_break">So, Bobbie’s last name has 10 letters.
+<br class="ltx_break">If Bobbie’s last name has 10 letters, and Samantha’s last name has three fewer letters than Bobbie’s, Samantha’s last name has 10-3 = 7 letters.
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">7
+<br class="ltx_break">&lt;/answer&gt;
+</span>
+
+<br class="ltx_break"></span></span>
+<span id="A5.F4.pic1.2.7" class="ltx_p"><span id="A5.F4.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">An example where TRICE gets the answer wrong:<span id="A5.F4.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="A5.F4.pic1.2.8" class="ltx_p"><em id="A5.F4.pic1.2.8.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">Question:</em><span id="A5.F4.pic1.2.8.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A5.F4.pic1.2.8.2.1" class="ltx_text ltx_font_typewriter">John drives for 3 hours at a speed of 60 mph and then turns around because he realizes he forgot something very important at home. He tries to get home in 4 hours but spends the first 2 hours in standstill traffic. He spends the next half-hour driving at a speed of 30mph, before being able to drive the remaining time of the 4 hours going at 80 mph. How far is he from home at the end of those 4 hours?
+
+<br class="ltx_break"></span></span></span>
+<span id="A5.F4.pic1.2.9" class="ltx_p"><em id="A5.F4.pic1.2.9.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">TRICE answer:</em><span id="A5.F4.pic1.2.9.2" class="ltx_text" style="--ltx-fg-color:#000000;"> <span id="A5.F4.pic1.2.9.2.1" class="ltx_text ltx_font_typewriter">First, he drives 3 hours * 60 mph = 180 miles away from home.
+<br class="ltx_break">Then, he turns around and spends 2 hours in traffic (0 mph)
+<br class="ltx_break">Then, he spends 0.5 hours at 30 mph = 15 miles
+<br class="ltx_break">Then, he spends 1.5 hours at 80 mph = 120 miles
+<br class="ltx_break">So, at the end of the 4 hours, he is 180 - 15 + 120 = 285 miles away from home
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">285
+<br class="ltx_break">&lt;/answer&gt;</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
