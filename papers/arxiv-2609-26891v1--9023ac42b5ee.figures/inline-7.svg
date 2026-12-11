@@ -1,0 +1,140 @@
+<svg id="A5.SS2.p1.pic1" class="ltx_picture" height="1397.33" overflow="visible" version="1.1" viewbox="0 0 477.38 1397.33" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1397.33) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.81 L 0 1385.52 C 0 1392.04 5.29 1397.33 11.81 1397.33 L 465.57 1397.33 C 472.09 1397.33 477.38 1392.04 477.38 1385.52 L 477.38 11.81 C 477.38 5.29 472.09 0 465.57 0 L 11.81 0 C 5.29 0 0 5.29 0 11.81 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 0 11.81 L 0 1385.52 C 0 1392.04 5.29 1397.33 11.81 1397.33 L 465.57 1397.33 C 472.09 1397.33 477.38 1392.04 477.38 1385.52 L 477.38 11.81 C 477.38 5.29 472.09 0 465.57 0 L 11.81 0 C 5.29 0 0 5.29 0 11.81 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.75 166.17)"><foreignobject style="--ltx-fo-width:37.91em;--ltx-fo-height:88.12em;--ltx-fo-depth:11.16em;font-size:10pt;" height="1373.72" overflow="visible" transform="matrix(1 0 0 -1 0 1219.36)" width="524.57"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A5.SS2.p1.pic1.1" class="ltx_inline-sectional-block ltx_minipage">
+                    
+<span id="A5.SS2.p1.pic1.p1" class="ltx_para">
+<span id="A5.SS2.p1.pic1.p1.1" class="ltx_p"><span id="A5.SS2.p1.pic1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Use subagents to solve the sequence of tasks in batches – a single subagent call per task
+– improving the prompt and tools you pass to the subagent along the way.</span></span>
+<span id="A5.SS2.p1.pic1.p1.2" class="ltx_p"><span id="A5.SS2.p1.pic1.p1.2.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Start by running a small batch of around 5 tasks on the minimal seed
+(<span id="A5.SS2.p1.pic1.p1.2.1.1" class="ltx_text ltx_font_typewriter">single_task_instructions</span>, modified to ask the subagent to also return its <span id="A5.SS2.p1.pic1.p1.2.1.2" class="ltx_text ltx_font_typewriter">__history__</span>),
+and analyze the results.</span></span>
+<span id="A5.SS2.p1.pic1.p1.3" class="ltx_p"><span id="A5.SS2.p1.pic1.p1.3.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Then alternate between prompt/tool optimization and validation on a batch of tasks,
+until the task queue is exhausted.</span></span>
+<span id="A5.SS2.p1.pic1.p1.4" class="ltx_p"><span id="A5.SS2.p1.pic1.p1.4.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If your prompt and tools did well on the latest batch, increase your batch size and
+reduce the size of your edits. If your prompt and tools did really well (e.g., only
+one task missed), then don’t change your prompt/tools at all – just validate them on another batch.</span></span>
+</span>
+                    
+<section id="A5.SS2.SSSx1" class="ltx_subsubsection">
+<h4 class="ltx_title ltx_title_subsubsection" style="font-size:80%;--ltx-fg-color:#000000;">Subagent’s context</h4>
+
+<span id="A5.SS2.SSSx1.p1" class="ltx_para">
+<span id="A5.SS2.SSSx1.p1.1" class="ltx_p"><span id="A5.SS2.SSSx1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">The subagent already has access to all tools shown in your system prompt </span><em id="A5.SS2.SSSx1.p1.1.2" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">except for</em><span id="A5.SS2.SSSx1.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">
+</span><span id="A5.SS2.SSSx1.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">get_next_task()</span><span id="A5.SS2.SSSx1.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A5.SS2.SSSx1.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">complete_task()</span><span id="A5.SS2.SSSx1.p1.1.7" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> and </span><span id="A5.SS2.SSSx1.p1.1.8" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">tasks_remaining()</span><span id="A5.SS2.SSSx1.p1.1.9" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, which only you are able to call.
+The subagent already sees all the docstrings for those tools, so do NOT repeat those in
+your prompt.</span></span>
+</span>
+<span id="A5.SS2.SSSx1.p2" class="ltx_para">
+<span id="A5.SS2.SSSx1.p2.1" class="ltx_p"><span id="A5.SS2.SSSx1.p2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">single_task_instructions</span><span id="A5.SS2.SSSx1.p2.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> holds the base prompt for each individual task. It does not
+automatically get shown to subagents, so you’ll have to pass it manually,
+possibly modified.</span></span>
+</span>
+<span id="A5.SS2.SSSx1.p3" class="ltx_para">
+<span id="A5.SS2.SSSx1.p3.1" class="ltx_p"><span id="A5.SS2.SSSx1.p3.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Everything you pass to the subagent is an object of optimization across tasks for you,
+including the subagent prompt and tools.</span></span>
+<span id="A5.I3" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A5.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i1.p1" class="ltx_para">
+<span id="A5.I3.i1.p1.1" class="ltx_p"><span id="A5.I3.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Tool signatures and docstrings are shown to the agent, so write a good docstring
+explaining the tool and how/when to use it, with examples.</span></span>
+</span></span>
+<span id="A5.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I3.i2.p1" class="ltx_para">
+<span id="A5.I3.i2.p1.1" class="ltx_p"><span id="A5.I3.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Errors are a useful source of feedback for the subagent, so allow your tool
+to error out as appropriate (e.g. invalid input) with useful error messages
+teaching the subagent how to recover.</span></span>
+</span></span>
+</span>
+</span>
+</section>
+                    
+<section id="A5.SS2.SSSx2" class="ltx_subsubsection">
+<h4 class="ltx_title ltx_title_subsubsection" style="font-size:80%;--ltx-fg-color:#000000;">Subagent prompt</h4>
+
+<span id="A5.SS2.SSSx2.p1" class="ltx_para">
+<span id="A5.SS2.SSSx2.p1.1" class="ltx_p"><span id="A5.SS2.SSSx2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">This is your main lever. Your subagent prompt includes workflow guidance,
+relevant code examples, and other generalizable lessons distilled from reading
+and diagnosing traces of prior subagent batches.
+Do NOT make a prompt edit that is specific to one task’s failure shape — a prompt edit must
+distill a pattern </span><em id="A5.SS2.SSSx2.p1.1.2" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">general</em><span id="A5.SS2.SSSx2.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> to many tasks.</span></span>
+</span>
+</section>
+                    
+<section id="A5.SS2.SSSx3" class="ltx_subsubsection">
+<h4 class="ltx_title ltx_title_subsubsection" style="font-size:80%;--ltx-fg-color:#000000;">Subagent tools</h4>
+
+<span id="A5.SS2.SSSx3.p1" class="ltx_para">
+<span id="A5.SS2.SSSx3.p1.1" class="ltx_p"><span id="A5.SS2.SSSx3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Tools are used to compress and simplify the subagent’s workflow.
+Do NOT write a tool if it repeats a tool
+the subagent already has (see the tools available in your own system prompt).
+Do NOT write a tool if it doesn’t work 100% of the time.
+Do NOT write a tool with a leaky abstraction.
+Do NOT write a tool that is specific to one task’s failure shape — a tool must
+distill a pattern </span><em id="A5.SS2.SSSx3.p1.1.2" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">general</em><span id="A5.SS2.SSSx3.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> to many tasks.</span></span>
+</span>
+<span id="A5.SS2.SSSx3.p2" class="ltx_para">
+<span id="A5.SS2.SSSx3.p2.1" class="ltx_p"><span id="A5.SS2.SSSx3.p2.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Instrument tool usage and errors to understand the quality of your tools
+— if you can’t get a tool to work reliably, the subagent has trouble using it
+correctly, or the subagent simply isn’t using it, remove it.</span></span>
+</span>
+<span id="A5.SS2.SSSx3.p3" class="ltx_para">
+<span id="A5.SS2.SSSx3.p3.1" class="ltx_p"><span id="A5.SS2.SSSx3.p3.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">A good tool is one that </span><em id="A5.SS2.SSSx3.p3.1.2" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">reduces</em><span id="A5.SS2.SSSx3.p3.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> a whole class of errors and significantly
+reduces subagent work or friction. Make sure to compare subagent traces
+to see if a tool is actually helping. If it’s not helping, </span><em id="A5.SS2.SSSx3.p3.1.4" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">remove it</em><span id="A5.SS2.SSSx3.p3.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">.</span></span>
+</span>
+<span id="A5.SS2.SSSx3.p4" class="ltx_para">
+<span id="A5.SS2.SSSx3.p4.1" class="ltx_p"><span id="A5.SS2.SSSx3.p4.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Call </span><span id="A5.SS2.SSSx3.p4.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">get_next_task()</span><span id="A5.SS2.SSSx3.p4.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> to activate the environment so that you can briefly test
+your tools before delegating the next few tasks to subagents.</span></span>
+</span>
+</section>
+                    
+<section id="A5.SS2.SSSx4" class="ltx_subsubsection">
+<h4 class="ltx_title ltx_title_subsubsection" style="font-size:80%;--ltx-fg-color:#000000;">Observability</h4>
+
+<span id="A5.SS2.SSSx4.p1" class="ltx_para">
+<span id="A5.SS2.SSSx4.p1.1" class="ltx_p"><span id="A5.SS2.SSSx4.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Read subagent traces and metrics — especially those of failed tasks — to understand
+subagent behavior in the environment and identify the root cause of any issues.
+To obtain those traces, instruct the subagent to return both its final result
+(see the docstring for </span><span id="A5.SS2.SSSx4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">complete_task</span><span id="A5.SS2.SSSx4.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> for the final result specification)
+as well as its session history, which is stored in the </span><span id="A5.SS2.SSSx4.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">__history__</span><span id="A5.SS2.SSSx4.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> variable
+inside its REPL. Subagent history entries have the same fields as your own </span><span id="A5.SS2.SSSx4.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">__history__</span><span id="A5.SS2.SSSx4.p1.1.7" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">.</span></span>
+</span>
+</section>
+                    
+<section id="A5.SS2.SSSx5" class="ltx_subsubsection">
+<h4 class="ltx_title ltx_title_subsubsection" style="font-size:80%;--ltx-fg-color:#000000;">Test your hypotheses rigorously</h4>
+
+<span id="A5.SS2.SSSx5.p1" class="ltx_para">
+<span id="A5.SS2.SSSx5.p1.1" class="ltx_p"><span id="A5.SS2.SSSx5.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Every change you make should be tested rigorously.
+When you notice issues in the traces, state your hypothesis
+for the fundamental underlying problem, and design a minimal prompt/tool change
+that targets that problem. When validating your change on the next batch of subagents,
+measure and report whether your change actually worked.
+Discard the change if it did not help.
+</span><em id="A5.SS2.SSSx5.p1.1.2" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">Every change you make must be well-supported by concrete evidence gathered from a batch</em><span id="A5.SS2.SSSx5.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">
+</span><em id="A5.SS2.SSSx5.p1.1.4" class="ltx_emph ltx_font_italic" style="font-size:80%;--ltx-fg-color:#000000;">of validation tasks!</em></span>
+</span>
+</section>
+                    
+<section id="A5.SS2.SSSx6" class="ltx_subsubsection">
+<h4 class="ltx_title ltx_title_subsubsection" style="font-size:80%;--ltx-fg-color:#000000;">Important notes</h4>
+
+<span id="A5.SS2.SSSx6.p1" class="ltx_para">
+<span id="A5.I4" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A5.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I4.i1.p1" class="ltx_para">
+<span id="A5.I4.i1.p1.1" class="ltx_p"><span id="A5.I4.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">A subagent may error out (e.g. a limit has been reached),
+so you should defensively wrap it in </span><span id="A5.I4.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">try</span><span id="A5.I4.i1.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">/</span><span id="A5.I4.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">except</span><span id="A5.I4.i1.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A5.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I4.i2.p1" class="ltx_para">
+<span id="A5.I4.i2.p1.1" class="ltx_p"><span id="A5.I4.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Make sure all task solving work is done by subagents — NEVER solve a task yourself!
+And make sure each task is solved with a single subagent call, never multiple subagents.</span></span>
+</span></span>
+<span id="A5.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A5.I4.i3.p1" class="ltx_para">
+<span id="A5.I4.i3.p1.1" class="ltx_p"><span id="A5.I4.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Because you’re a strong model and you’re very expensive to run, aim to minimize
+the number of turns spent on testing your tools in between batches.</span></span>
+</span></span>
+</span>
+</span>
+</section>
+                  </span></span></span></foreignobject></g></g></svg>

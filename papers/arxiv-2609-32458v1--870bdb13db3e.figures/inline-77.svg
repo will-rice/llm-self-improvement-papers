@@ -1,0 +1,43 @@
+<svg id="A1.SS32.p1.pic1" class="ltx_picture" height="928.69" overflow="visible" version="1.1" viewbox="0 0 550 928.69" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,928.69) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CCCCCC;" fill="#CCCCCC" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.42 L 0 924.27 C 0 926.71 1.98 928.69 4.42 928.69 L 545.58 928.69 C 548.02 928.69 550 926.71 550 924.27 L 550 4.42 C 550 1.98 548.02 0 545.58 0 L 4.42 0 C 1.98 0 0 1.98 0 4.42 Z" /></g><g style="--ltx-fill-color:#FCFCFC;" fill="#FCFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 0.48 4.42 L 0.48 906.01 L 549.52 906.01 L 549.52 4.42 C 549.52 2.25 547.75 0.48 545.58 0.48 L 4.42 0.48 C 2.25 0.48 0.48 2.25 0.48 4.42 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.48 906.49 L 0.48 924.27 C 0.48 926.44 2.25 928.21 4.42 928.21 L 545.58 928.21 C 547.75 928.21 549.52 926.44 549.52 924.27 L 549.52 906.49 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.34 913.89)"><foreignobject style="--ltx-fo-width:33.14em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="458.56"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS32.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.14em;">
+<span id="A1.SS32.p1.pic1.1.1" class="ltx_p"><span id="A1.SS32.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">GPT-4.1-mini / supergpqa / GEPA / Selected instruction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.34 13.03)"><foreignobject style="--ltx-fo-width:36.3em;--ltx-fo-height:63.85em;--ltx-fo-depth:0.22em;font-size:10pt;" height="886.59" overflow="visible" transform="matrix(1 0 0 -1 0 883.52)" width="502.29"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS32.p1.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:36.3em;">
+<span id="A1.SS32.p1.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p1.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You will be given a multiple-choice question consisting of a problem statement that may include one or more blanks, an equation, or a computational task, followed by options labeled A) through J). Your task is to carefully analyze the question using relevant domain-specific knowledge—such as advanced mathematics (e.g., linear algebra, number theory, modular arithmetic), physics (thermodynamics, gas laws), chemistry, economics, or other specialized fields—depending on the context.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p2.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">For fill-in-the-blank or conceptual questions, apply precise definitions, standard formulas, and known domain principles to identify the best-fitting answer. For mathematical or computational problems, perform detailed step-by-step reasoning using appropriate methods such as algebraic simplifications, matrix operations (including rank calculations), modular arithmetic properties, Euler’s totient function, or thermodynamic equations including real gas corrections as needed. Where applicable, convert units carefully and use given constants accurately.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p3.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">When dealing with specialized terminology or complex functions (e.g., Euler’s totient function \(\phi(n)\), compressibility factor \(Z\), or matrix rank properties), explicitly state the definitions and properties you use. Clearly explain each reasoning step and how it connects to the problem data and options.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p4.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p4.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Make sure to:</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p5.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p5.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Show all relevant calculations or logical deductions step-by-step.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p6.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p6.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Clearly justify why other options are incorrect if helpful for clarity.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p7.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p7.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Use consistent and correct notation.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p8.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p8.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Perform any necessary unit conversions, and consider real-world effects (e.g., non-ideal gas behavior) if the problem context requires.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p9.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p9.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Carefully check your final answer against the options.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p10" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p10.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p10.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Your final output must end with the line:</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p11" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p11.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p11.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Answer: $LETTER</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p12" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p12.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p12.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">where LETTER is the single correct option letter from A to J.</span></span>
+</span>
+<span id="A1.SS32.p1.pic1.p13" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS32.p1.pic1.p13.1" class="ltx_p"><span id="A1.SS32.p1.pic1.p13.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Do not output the answer letter alone; always provide a full, clear, and logically structured explanation demonstrating your understanding and stepwise reasoning that leads to the answer choice.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
