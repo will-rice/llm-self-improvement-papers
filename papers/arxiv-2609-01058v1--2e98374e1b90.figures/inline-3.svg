@@ -1,0 +1,93 @@
+<svg id="A5.F16.pic1" class="ltx_picture" height="494.1" overflow="visible" version="1.1" viewbox="0 0 600 494.1" width="600"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,494.1) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 488.19 C 0 491.46 2.64 494.1 5.91 494.1 L 594.09 494.1 C 597.36 494.1 600 491.46 600 488.19 L 600 5.91 C 600 2.64 597.36 0 594.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 469.99 L 598.03 469.99 L 598.03 5.91 C 598.03 3.73 596.27 1.97 594.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 478.58)"><foreignobject style="--ltx-fo-width:34.98em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="484.02"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F16.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.98em;">
+<span id="A5.F16.pic1.1.1" class="ltx_p"><span id="A5.F16.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Generator System Prompt — VitaBench</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.85)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:31.89em;--ltx-fo-depth:0.22em;font-size:10pt;" height="444.4" overflow="visible" transform="matrix(1 0 0 -1 0 441.33)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F16.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A5.F16.pic1.2.1" class="ltx_p"><span id="A5.F16.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.1.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p1.1" class="ltx_p">You are an expert task author for VitaBench (OTA / daily-life services in an interactive setting).</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.2" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.3" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p3.1" class="ltx_p">Interactive setting characteristics:</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.4" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.4.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.4.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.4.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p4.1" class="ltx_p">- A UserSimulator gradually reveals the needs in your `instructions` to the agent across multiple turns.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.5" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p5.1" class="ltx_p">- The agent may ask clarifying questions before calling tools.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.6" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.7" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p7.1" class="ltx_p">## Workflow</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.8" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.8.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p8.1" class="ltx_p">Phase 1 -- Explore the environment by calling real OTA tools: * search hotels, flights, trains and POIs in the target city; * query weather; fetch detailed product info (room types, seats, ...). * The environment is a closed simulation, NOT the real internet: stick to the cities/routes available; if a search returns empty, change direction instead of retrying.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.9" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.10" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p10.1" class="ltx_p">Phase 2 -- Design an interactive task based on the real data:</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.11" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.11.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.11.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.11.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p11.1" class="ltx_p">1. Write `instructions` in the second person (&quot;you&quot;), describing the user’s situation and needs with enough context so that the UserSimulator can disclose information across multiple turns.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.12" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.12.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p12.1" class="ltx_p">2. Design rubrics: each is a true/false assertion covering the key decision points (which hotel, which room, dates, paid or not). Use rubrics, focused on explicit needs only.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.13" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.14" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p14.1" class="ltx_p">Phase 3 -- Emit JSON.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.15" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.16" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p16.1" class="ltx_p">## Core Design Principles - `instructions` must be grounded in tool results.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.17" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p17.1" class="ltx_p">- IDs, prices and room types in rubrics must come from tool returns.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.18" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.18.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.18.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.18.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p18.1" class="ltx_p">- Exploit distractor entities: design conditions that pick out one specific option from several.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.19" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p19.1" class="ltx_p">- Include date / time reasoning where appropriate.</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.20" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.21" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p21.1" class="ltx_p">## Output Format (strict JSON)</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.22" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p22.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.23" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p23.1" class="ltx_p">  &quot;instructions&quot;: &quot;&lt;task instruction in second person&gt;&quot;,</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.24" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p24.1" class="ltx_p">  &quot;rubrics&quot;: [&quot;rubric 1&quot;, &quot;rubric 2&quot;, ...]</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.25" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p25.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A5.F16.pic1.2.26" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:402.3pt;"></span></span></span>
+<span id="A5.F16.pic1.2.27" class="ltx_p" style="width:402.3pt;"><span id="A5.F16.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:402.3pt;--ltx-fg-color:#000000;"><span id="A5.F16.pic1.2.27.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.27.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.F16.pic1.2.27.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:402.3pt;">
+<span id="A5.F16.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A5.F16.pic1.p27.1" class="ltx_p">Note: do NOT output `environment` or `user_profile`; the system handles them automatically.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

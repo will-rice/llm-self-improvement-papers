@@ -1,0 +1,46 @@
+<svg id="A1.SS1.SSS2.p4.pic1" class="ltx_picture" height="582.38" overflow="visible" version="1.1" viewbox="0 0 550 582.38" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,582.38) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#737373;" fill="#737373" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 578.92 C 0 580.83 1.55 582.38 3.46 582.38 L 546.54 582.38 C 548.45 582.38 550 580.83 550 578.92 L 550 3.46 C 550 1.55 548.45 0 546.54 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 560.82 L 549.31 560.82 L 549.31 3.46 C 549.31 1.93 548.07 0.69 546.54 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g style="--ltx-fill-color:#595959;" fill="#595959" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 561.51 L 0.69 578.92 C 0.69 580.45 1.93 581.69 3.46 581.69 L 546.54 581.69 C 548.07 581.69 549.31 580.45 549.31 578.92 L 549.31 561.51 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 568.14)"><foreignobject style="--ltx-fo-width:32.94em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="455.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS2.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.94em;">
+<span id="A1.SS1.SSS2.p4.pic1.1.1" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Self-Diagnosis prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.93 29.84)"><foreignobject style="--ltx-fo-width:37.88em;--ltx-fo-height:37.69em;--ltx-fo-depth:1.42em;font-size:10pt;" height="541.19" overflow="visible" transform="matrix(1 0 0 -1 0 521.51)" width="524.15"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.SSS2.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.88em;">
+<span id="A1.SS1.SSS2.p4.pic1.2.1" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You maintain the search index entry of the document below.
+The entry is a set of KEYS: texts the search engine matches
+against user queries. A query retrieves the document through
+whichever of its keys matches best.
+The retrieval feedback below shows how the current keys behave
+for observed queries.</span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.2" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">DOCUMENT:
+<br class="ltx_break"><span id="A1.SS1.SSS2.p4.pic1.2.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">&lt;&lt;&lt;DOC START&gt;&gt;&gt;
+<br class="ltx_break">{doc}
+<br class="ltx_break">&lt;&lt;&lt;DOC END&gt;&gt;&gt;<span id="A1.SS1.SSS2.p4.pic1.2.2.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.3" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">CURRENT KEYS (numbered):
+<br class="ltx_break"><span id="A1.SS1.SSS2.p4.pic1.2.3.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{keys}<span id="A1.SS1.SSS2.p4.pic1.2.3.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.4" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">RETRIEVAL FEEDBACK<span id="A1.SS1.SSS2.p4.pic1.2.4.1.1" class="ltx_text ltx_font_medium">
+(query texts, retrieved keys and their scores, and
+cross-document co-retrieval frequencies):
+<br class="ltx_break"><span id="A1.SS1.SSS2.p4.pic1.2.4.1.1.1" class="ltx_text ltx_font_typewriter">{feedback}</span></span></span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.5" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Read the document and examine its current keys together with
+the retrieval feedback. Determine whether the current
+representations have any shortfalls that warrant revision.
+Multiple documents may satisfy the same query, so co-retrieval
+alone does not establish a shortfall.</span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.6" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify the current key responsible for each shortfall.
+If the shortfall concerns insufficient coverage by the key set as a whole
+rather than a particular key, use “key_set”.
+Explain what the current representations fail to express or distinguish.
+Then state concretely what a revision of the key set should
+change. Do not write the revised keys.</span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.7" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">If no shortfall is supported, return an empty diagnoses list
+and an empty revision string.</span></span>
+<span id="A1.SS1.SSS2.p4.pic1.2.8" class="ltx_block ltx_minipage ltx_align_middle" style="width:378.8pt;">
+<span id="A1.SS1.SSS2.p4.pic1.2.8.1" class="ltx_p"><span id="A1.SS1.SSS2.p4.pic1.2.8.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer JSON only:</span></span><pre id="A1.SS1.SSS2.p4.pic1.2.8.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{&quot;diagnoses&quot;: [
+  {&quot;key&quot;: &lt;number or &quot;key_set&quot;&gt;,
+   &quot;cause&quot;: &quot;&lt;why it falls short&gt;&quot;}
+],
+ &quot;revision&quot;: &quot;&lt;what to change&gt;&quot;}
+</pre>
+</span>
+</span></span></span></foreignobject></g></g></svg>

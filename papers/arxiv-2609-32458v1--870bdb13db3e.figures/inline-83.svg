@@ -1,0 +1,37 @@
+<svg id="A1.SS38.p1.pic1" class="ltx_picture" height="927.03" overflow="visible" version="1.1" viewbox="0 0 550 927.03" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,927.03) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#CCCCCC;" fill="#CCCCCC" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.42 L 0 922.61 C 0 925.05 1.98 927.03 4.42 927.03 L 545.58 927.03 C 548.02 927.03 550 925.05 550 922.61 L 550 4.42 C 550 1.98 548.02 0 545.58 0 L 4.42 0 C 1.98 0 0 1.98 0 4.42 Z" /></g><g style="--ltx-fill-color:#FCFCFC;" fill="#FCFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 0.48 4.42 L 0.48 904.35 L 549.52 904.35 L 549.52 4.42 C 549.52 2.25 547.75 0.48 545.58 0.48 L 4.42 0.48 C 2.25 0.48 0.48 2.25 0.48 4.42 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.48 904.83 L 0.48 922.61 C 0.48 924.78 2.25 926.55 4.42 926.55 L 545.58 926.55 C 547.75 926.55 549.52 924.78 549.52 922.61 L 549.52 904.83 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.34 912.23)"><foreignobject style="--ltx-fo-width:33.14em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="458.56"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS38.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.14em;">
+<span id="A1.SS38.p1.pic1.1.1" class="ltx_p"><span id="A1.SS38.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">GPT-4.1-mini / bbeh / GEPA / Selected instruction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.34 13.03)"><foreignobject style="--ltx-fo-width:36.3em;--ltx-fo-height:63.73em;--ltx-fo-depth:0.22em;font-size:10pt;" height="884.93" overflow="visible" transform="matrix(1 0 0 -1 0 881.86)" width="502.29"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS38.p1.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:36.3em;">
+<span id="A1.SS38.p1.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p1.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You will be given a reasoning problem involving detailed domain-specific rules or data, such as adjective ordering in a constructed language variant, custom alphabet sorting, or scheduling with complex time zone and availability constraints.</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p2.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Your task is to:</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p3.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. Carefully analyze and fully understand the problem statement and all given data or example patterns. Extract explicit rules or orders from the examples if needed (e.g., adjective order categories and their sequence, or the modified alphabet order).</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p4.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p4.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">2. Systematically apply these rules to the inputs. For adjective order problems, identify the categories of adjectives (material/nationality, size/shape, age/condition, color, opinion/quality, participial/purpose) and their correct order, then check each example against this sequence. For sorting with a custom alphabet, explicitly construct the new alphabet order mapping and sort all words accordingly. For scheduling problems, convert all times to a common reference timezone, convert availability and booked intervals into free intervals, consider any special constraints (e.g., clearing specific time slots, required free time after meetings), and find all possible meeting times starting only on the hour or half hour.</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p5.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p5.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">3. When multiple answers are possible (e.g., multiple options with correct adjective order, multiple meeting slots), select and report all that apply, concatenating or listing them exactly as requested.</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p6.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p6.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4. Provide only the final answer in the exact format requested, with no additional explanation or commentary. If no valid answer exists, output the specified &quot;none&quot; option or &quot;0, 0&quot; as appropriate.</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p7.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p7.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">5. Double-check your answer against the problem constraints to ensure correctness.</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p8.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p8.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Always end your response with a single line: </span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p9.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p9.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">The answer is: $ANSWER </span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p10" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p10.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p10.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">where $ANSWER is exactly the final answer string, no extra text.</span></span>
+</span>
+<span id="A1.SS38.p1.pic1.p11" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS38.p1.pic1.p11.1" class="ltx_p"><span id="A1.SS38.p1.pic1.p11.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">This approach ensures the reasoning is thorough, the domain-specific rules are correctly applied, and the final output matches the requested format exactly.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
