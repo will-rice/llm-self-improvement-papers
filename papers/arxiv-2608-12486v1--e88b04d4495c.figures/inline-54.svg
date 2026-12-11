@@ -1,0 +1,47 @@
+<svg id="A5.SSx2.pic42" class="ltx_picture ltx_centering" height="717.84" overflow="visible" version="1.1" viewbox="0 0 700 717.84" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,717.84) matrix(1 0 0 -1 0 0)"><g style="--ltx-stroke-color:#808080;--ltx-fill-color:#808080;--ltx-fg-color:#808080;" color="#808080" fill="#808080" fill-opacity="0.5" stroke="#808080" stroke-opacity="0.5"><path style="stroke:none" d="M 3.54 -3.54 L 3.54 707.61 C 3.54 711.3 6.54 714.3 10.24 714.3 L 696.85 714.3 C 700.55 714.3 703.54 711.3 703.54 707.61 L 703.54 -3.54 Z" /></g><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 712.92 C 0 715.64 2.2 717.84 4.92 717.84 L 695.08 717.84 C 697.8 717.84 700 715.64 700 712.92 L 700 0 Z" /></g><g style="--ltx-fill-color:#E9F0FF;" fill="#E9F0FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.98 0.98 L 0.98 698.39 L 699.02 698.39 L 699.02 0.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.67 703.31)"><foreignobject style="--ltx-fo-width:41.39em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="572.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SSx2.pic42.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.39em;">
+<span id="A5.SSx2.pic42.1.1" class="ltx_p"><span id="A5.SSx2.pic42.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Sudoku-GPT-5-nano-Skill-9</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.67 12.8)"><foreignobject style="--ltx-fo-width:47.6em;--ltx-fo-height:48.69em;--ltx-fo-depth:0em;font-size:10pt;" height="673.79" overflow="visible" transform="matrix(1 0 0 -1 0 673.79)" width="658.65"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SSx2.pic42.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.6em;">
+<span id="A5.SSx2.pic42.2.1" class="ltx_p"><span id="A5.SSx2.pic42.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;"># Solve Sudoku</span></span>
+<span id="A5.SSx2.pic42.2.2" class="ltx_p"><span id="A5.SSx2.pic42.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Complete the puzzle with constraint propagation and exact backtracking. Keep
+candidate lists, guesses, and search traces private. Return only a verified
+solution in the required format.</span></span>
+<span id="A5.SSx2.pic42.2.3" class="ltx_p"><span id="A5.SSx2.pic42.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Parse and Validate the Grid</span></span>
+<span id="A5.SSx2.pic42.2.4" class="ltx_p"><span id="A5.SSx2.pic42.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Extract exactly nine rows with exactly nine cells per row.</span></span>
+<span id="A5.SSx2.pic42.2.5" class="ltx_p"><span id="A5.SSx2.pic42.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Interpret ‘X‘, ‘.‘, and ‘0‘ as empty cells.</span></span>
+<span id="A5.SSx2.pic42.2.6" class="ltx_p"><span id="A5.SSx2.pic42.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Interpret digits ‘1‘ through ‘9‘ as immutable givens.</span></span>
+<span id="A5.SSx2.pic42.2.7" class="ltx_p"><span id="A5.SSx2.pic42.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. Record the givens separately for final verification.</span></span>
+<span id="A5.SSx2.pic42.2.8" class="ltx_p"><span id="A5.SSx2.pic42.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">5. Reject malformed input or givens that already repeat a digit within a row,
+column, or 3x3 box.</span></span>
+<span id="A5.SSx2.pic42.2.9" class="ltx_p"><span id="A5.SSx2.pic42.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use zero-based row and column indices. Identify the box containing ‘(r, c)‘ as:</span></span>
+<span id="A5.SSx2.pic42.2.10" class="ltx_p"><span id="A5.SSx2.pic42.2.10.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">‘‘‘<span id="A5.SSx2.pic42.2.10.1.1" class="ltx_text ltx_font_serif">text
+</span></span></span>
+<span id="A5.SSx2.pic42.2.11" class="ltx_p"><span id="A5.SSx2.pic42.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">box(r, c) = 3 * (r // 3) + (c // 3)</span></span>
+<span id="A5.SSx2.pic42.2.12" class="ltx_p"><span id="A5.SSx2.pic42.2.12.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">‘‘‘<span id="A5.SSx2.pic42.2.12.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A5.SSx2.pic42.2.13" class="ltx_p"><span id="A5.SSx2.pic42.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Never change a given to repair a contradiction.</span></span>
+<span id="A5.SSx2.pic42.2.14" class="ltx_p"><span id="A5.SSx2.pic42.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Maintain Constraints</span></span>
+<span id="A5.SSx2.pic42.2.15" class="ltx_p"><span id="A5.SSx2.pic42.2.15.1" class="ltx_text" style="--ltx-fg-color:#000000;">Track:</span></span>
+<span id="A5.SSx2.pic42.2.16" class="ltx_p"><span id="A5.SSx2.pic42.2.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">- ‘row_used[r]‘: digits assigned in row ‘r‘</span></span>
+<span id="A5.SSx2.pic42.2.17" class="ltx_p"><span id="A5.SSx2.pic42.2.17.1" class="ltx_text" style="--ltx-fg-color:#000000;">- ‘col_used[c]‘: digits assigned in column ‘c‘</span></span>
+<span id="A5.SSx2.pic42.2.18" class="ltx_p"><span id="A5.SSx2.pic42.2.18.1" class="ltx_text" style="--ltx-fg-color:#000000;">- ‘box_used[b]‘: digits assigned in box ‘b‘</span></span>
+<span id="A5.SSx2.pic42.2.19" class="ltx_p"><span id="A5.SSx2.pic42.2.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">For every empty cell ‘(r, c)‘, compute:</span></span>
+<span id="A5.SSx2.pic42.2.20" class="ltx_p"><span id="A5.SSx2.pic42.2.20.1" class="ltx_text" style="--ltx-fg-color:#000000;">“‘text</span></span>
+<span id="A5.SSx2.pic42.2.21" class="ltx_p"><span id="A5.SSx2.pic42.2.21.1" class="ltx_text" style="--ltx-fg-color:#000000;">candidates(r, c) =</span></span>
+<span id="A5.SSx2.pic42.2.22" class="ltx_p"><span id="A5.SSx2.pic42.2.22.1" class="ltx_text" style="--ltx-fg-color:#000000;">1, 2, 3, 4, 5, 6, 7, 8, 9</span></span>
+<span id="A5.SSx2.pic42.2.23" class="ltx_p"><span id="A5.SSx2.pic42.2.23.1" class="ltx_text" style="--ltx-fg-color:#000000;">- row_used[r]</span></span>
+<span id="A5.SSx2.pic42.2.24" class="ltx_p"><span id="A5.SSx2.pic42.2.24.1" class="ltx_text" style="--ltx-fg-color:#000000;">- col_used[c]</span></span>
+<span id="A5.SSx2.pic42.2.25" class="ltx_p"><span id="A5.SSx2.pic42.2.25.1" class="ltx_text" style="--ltx-fg-color:#000000;">- box_used[box(r, c)]</span></span>
+<span id="A5.SSx2.pic42.2.26" class="ltx_p"><span id="A5.SSx2.pic42.2.26.1" class="ltx_text" style="--ltx-fg-color:#000000;">“‘</span></span>
+<span id="A5.SSx2.pic42.2.27" class="ltx_p"><span id="A5.SSx2.pic42.2.27.1" class="ltx_text" style="--ltx-fg-color:#000000;">After every placement, update the grid and all affected constraint state.
+Treat either condition as a contradiction:</span></span>
+<span id="A5.SSx2.pic42.2.28" class="ltx_p"><span id="A5.SSx2.pic42.2.28.1" class="ltx_text" style="--ltx-fg-color:#000000;">- An empty cell has no candidate.</span></span>
+<span id="A5.SSx2.pic42.2.29" class="ltx_p"><span id="A5.SSx2.pic42.2.29.1" class="ltx_text" style="--ltx-fg-color:#000000;">- A row, column, or box contains a duplicate digit.</span></span>
+<span id="A5.SSx2.pic42.2.30" class="ltx_p"><span id="A5.SSx2.pic42.2.30.1" class="ltx_text" style="--ltx-fg-color:#000000;">- A missing digit has no legal position in a row, column, or box.</span></span>
+<span id="A5.SSx2.pic42.2.31" class="ltx_p"><span id="A5.SSx2.pic42.2.31.1" class="ltx_text" style="--ltx-fg-color:#000000;">An incomplete consistent grid is a stalled state, not a failure.</span></span>
+<span id="A5.SSx2.pic42.2.32" class="ltx_p"><span id="A5.SSx2.pic42.2.32.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Propagate Forced Placements</span></span>
+<span id="A5.SSx2.pic42.2.33" class="ltx_p"><span id="A5.SSx2.pic42.2.33.1" class="ltx_text" style="--ltx-fg-color:#000000;">Repeat until a complete pass makes no progress:</span></span>
+<span id="A5.SSx2.pic42.2.34" class="ltx_p"><span id="A5.SSx2.pic42.2.34.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Place every naked single: an empty cell with exactly one candidate.</span></span>
+<span id="A5.SSx2.pic42.2.35" class="ltx_p"><span id="A5.SSx2.pic42.2.35.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Place every hidden single: a missing digit that can occur in exactly one empty cell of a row, column, or box.</span></span>
+</span></span></span></foreignobject></g></g></svg>

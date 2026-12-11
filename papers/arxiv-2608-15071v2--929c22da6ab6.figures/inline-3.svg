@@ -1,0 +1,32 @@
+<svg id="A2.p4.pic1" class="ltx_picture" height="291.3" overflow="visible" version="1.1" viewbox="0 0 653.15 291.3" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,291.3) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFC68C;" fill="#FFC68C" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.56 L 0 286.74 C 0 289.26 2.04 291.3 4.56 291.3 L 648.59 291.3 C 651.11 291.3 653.15 289.26 653.15 286.74 L 653.15 4.56 C 653.15 2.04 651.11 0 648.59 0 L 4.56 0 C 2.04 0 0 2.04 0 4.56 Z" /></g><g style="--ltx-fill-color:#FFFCFA;" fill="#FFFCFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.62 4.56 L 0.62 269.88 L 652.53 269.88 L 652.53 4.56 C 652.53 2.39 650.76 0.62 648.59 0.62 L 4.56 0.62 C 2.39 0.62 0.62 2.39 0.62 4.56 Z" /></g><g style="--ltx-stroke-color:#FFC68C;" fill-opacity="1.0" stroke="#FFC68C" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="0.0pt"><path style="fill:none" d="M 0.62 50.81 L 652.53 50.81" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.09 277.13)"><foreignobject style="--ltx-fo-width:39.77em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.3"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.77em;">
+<span id="A2.p4.pic1.1.1" class="ltx_p"><span id="A2.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Terminal-Bench: executable recovery</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.09 243.89)"><foreignobject style="--ltx-fo-width:45.74em;--ltx-fo-height:1.19em;--ltx-fo-depth:13.1em;font-size:10pt;" height="197.79" overflow="visible" transform="matrix(1 0 0 -1 0 16.53)" width="632.91"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.74em;">
+<span id="A2.I3" class="ltx_itemize" style="--ltx-enum-leftmargin:1.1em;">
+<span id="A2.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i1.p1" class="ltx_para">
+<span id="A2.I3.i1.p1.1" class="ltx_p"><span id="A2.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task:</span><span id="A2.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><span id="A2.I3.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">adaptive-rejection-sampler</span><span id="A2.I3.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">; pass the Docker
+verifier for an R sampler.</span></span>
+</span></span>
+<span id="A2.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i2.p1" class="ltx_para">
+<span id="A2.I3.i2.p1.1" class="ltx_p"><span id="A2.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Baseline:</span><span id="A2.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> formal tests failed after repeated reruns of the same
+R test command.</span></span>
+</span></span>
+<span id="A2.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i3.p1" class="ltx_para">
+<span id="A2.I3.i3.p1.1" class="ltx_p"><span id="A2.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evolved:</span><span id="A2.I3.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> passed after diagnosing timeout, missing dependency,
+formal-test, and sorted-vector failures.</span></span>
+</span></span>
+<span id="A2.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i4.p1" class="ltx_para">
+<span id="A2.I3.i4.p1.1" class="ltx_p"><span id="A2.I3.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Learned skill:</span><span id="A2.I3.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> after repeated similar failures, stop, shrink the
+case, build a minimal reproducer, then add complexity back.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.09 12.78)"><foreignobject style="--ltx-fo-width:45.74em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="28.9" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="632.91"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p4.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.74em;">
+<span id="A2.p4.pic1.3.1" class="ltx_p"><span id="A2.p4.pic1.3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Core point.<span id="A2.p4.pic1.3.1.1.1" class="ltx_text ltx_font_medium"> The harness learned a recovery policy for executable
+feedback loops.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

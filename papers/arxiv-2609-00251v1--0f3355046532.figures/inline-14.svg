@@ -1,0 +1,22 @@
+<svg id="A5.F9.pic1" class="ltx_picture ltx_centering" height="521.73" overflow="visible" version="1.1" viewbox="0 0 550 521.73" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,521.73) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#737373;" fill="#737373" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.6 L 0 518.14 C 0 520.12 1.61 521.73 3.6 521.73 L 546.4 521.73 C 548.39 521.73 550 520.12 550 518.14 L 550 3.6 C 550 1.61 548.39 0 546.4 0 L 3.6 0 C 1.61 0 0 1.61 0 3.6 Z" /></g><g style="--ltx-fill-color:#FBFBFB;" fill="#FBFBFB" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 3.6 L 0.83 518.14 C 0.83 519.66 2.07 520.9 3.6 520.9 L 546.4 520.9 C 547.93 520.9 549.17 519.66 549.17 518.14 L 549.17 3.6 C 549.17 2.07 547.93 0.83 546.4 0.83 L 3.6 0.83 C 2.07 0.83 0.83 2.07 0.83 3.6 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.69 15.14)"><foreignobject style="--ltx-fo-width:38.06em;--ltx-fo-height:35.77em;--ltx-fo-depth:0.25em;font-size:10pt;" height="498.37" overflow="visible" transform="matrix(1 0 0 -1 0 494.91)" width="526.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.06em;">
+<span id="A5.F9.pic1.1.1" class="ltx_p"><span id="A5.F9.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Dataset:<span id="A5.F9.pic1.1.1.1.1" class="ltx_text ltx_font_medium"> Flight Recommendation  
+<br class="ltx_break"></span></span></span>
+<span id="A5.F9.pic1.1.2" class="ltx_p"><span id="A5.F9.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Hidden user profile.<span id="A5.F9.pic1.1.2.1.1" class="ltx_text ltx_font_medium">
+Slight preference for later departures; strong dislike for longer durations;
+slight preference for more stops; strong dislike for higher prices.</span></span></span>
+<span id="A5.F9.pic1.1.3" class="ltx_p"><span id="A5.F9.pic1.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User query.<span id="A5.F9.pic1.1.3.1.1" class="ltx_text ltx_font_medium">
+Which flight is the best option? 
+<br class="ltx_break">- Flight 1: 10:00 PM; 20 hr; 0 stops; $910. 
+<br class="ltx_break">- Flight 2: 07:36 AM; 8 hr 18 min; 2 stops; $910. 
+<br class="ltx_break">- Flight 3: 09:12 AM; 14 hr 9 min; 2 stops; $910. 
+<br class="ltx_break"></span></span></span>
+<span id="A5.F9.pic1.1.4" class="ltx_p"><span id="A5.F9.pic1.1.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Hypotheses supplied to <span id="A5.F9.pic1.1.4.1.1" class="ltx_text ltx_font_smallcaps">HypReflect</span>.<span id="A5.F9.pic1.1.4.1.2" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break"></span>H1:<span id="A5.F9.pic1.1.4.1.3" class="ltx_text ltx_font_medium"> Slight preference for later departures; strong dislike for longer durations; slight preference for more stops; strong dislike for higher prices (weight 4). 
+<br class="ltx_break"></span>H2:<span id="A5.F9.pic1.1.4.1.4" class="ltx_text ltx_font_medium"> Strong dislike for later departures, longer durations, more stops, and higher prices (weight 3). 
+<br class="ltx_break"></span>H3:<span id="A5.F9.pic1.1.4.1.5" class="ltx_text ltx_font_medium"> Slight preference for later departures; strong dislike for longer durations, more stops, and higher prices (weight 3). 
+<br class="ltx_break"></span></span></span>
+<span id="A5.F9.pic1.1.5" class="ltx_p"><span id="A5.F9.pic1.1.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User’s choice:<span id="A5.F9.pic1.1.5.1.1" class="ltx_text ltx_font_medium"> Flight 2. 
+<br class="ltx_break"></span><span id="A5.F9.pic1.1.5.1.2" class="ltx_text ltx_font_smallcaps">HypReflect</span> answer:<span id="A5.F9.pic1.1.5.1.3" class="ltx_text ltx_font_medium"> <span id="A5.F9.pic1.1.5.1.3.1" class="ltx_text" style="--ltx-fg-color:#0000FF;">Flight 2 (correct).</span> 
+<br class="ltx_break"></span>SD answer:<span id="A5.F9.pic1.1.5.1.4" class="ltx_text ltx_font_medium"> <span id="A5.F9.pic1.1.5.1.4.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">Flight 3 (incorrect).</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

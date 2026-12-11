@@ -1,0 +1,24 @@
+<svg id="A5.SSx2.pic39" class="ltx_picture ltx_centering" height="305.42" overflow="visible" version="1.1" viewbox="0 0 700 305.42" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,305.42) matrix(1 0 0 -1 0 0)"><g style="--ltx-stroke-color:#808080;--ltx-fill-color:#808080;--ltx-fg-color:#808080;" color="#808080" fill="#808080" fill-opacity="0.5" stroke="#808080" stroke-opacity="0.5"><path style="stroke:none" d="M 3.54 -3.54 L 3.54 295.19 C 3.54 298.88 6.54 301.88 10.24 301.88 L 696.85 301.88 C 700.55 301.88 703.54 298.88 703.54 295.19 L 703.54 -3.54 Z" /></g><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 300.5 C 0 303.22 2.2 305.42 4.92 305.42 L 695.08 305.42 C 697.8 305.42 700 303.22 700 300.5 L 700 0 Z" /></g><g style="--ltx-fill-color:#E9F0FF;" fill="#E9F0FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.98 0.98 L 0.98 285.97 L 699.02 285.97 L 699.02 0.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.67 290.89)"><foreignobject style="--ltx-fo-width:41.39em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="572.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SSx2.pic39.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.39em;">
+<span id="A5.SSx2.pic39.1.1" class="ltx_p"><span id="A5.SSx2.pic39.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Sudoku-GPT-5-nano-Skill-8</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.67 15.49)"><foreignobject style="--ltx-fo-width:47.6em;--ltx-fo-height:18.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="261.37" overflow="visible" transform="matrix(1 0 0 -1 0 258.68)" width="658.65"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SSx2.pic39.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.6em;">
+<span id="A5.SSx2.pic39.2.1" class="ltx_p"><span id="A5.SSx2.pic39.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;"># Solve Sudoku</span></span>
+<span id="A5.SSx2.pic39.2.2" class="ltx_p"><span id="A5.SSx2.pic39.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Solve the puzzle with constraint propagation and deterministic backtracking.
+Preserve every given clue. Keep all reasoning, candidates, and search traces
+private.</span></span>
+<span id="A5.SSx2.pic39.2.3" class="ltx_p"><span id="A5.SSx2.pic39.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Parse and Validate</span></span>
+<span id="A5.SSx2.pic39.2.4" class="ltx_p"><span id="A5.SSx2.pic39.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Extract exactly nine rows containing exactly nine cells each.</span></span>
+<span id="A5.SSx2.pic39.2.5" class="ltx_p"><span id="A5.SSx2.pic39.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Interpret ‘X‘ as an empty cell and digits ‘1‘ through ‘9‘ as immutable
+givens.</span></span>
+<span id="A5.SSx2.pic39.2.6" class="ltx_p"><span id="A5.SSx2.pic39.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Record the givens separately for final verification.</span></span>
+<span id="A5.SSx2.pic39.2.7" class="ltx_p"><span id="A5.SSx2.pic39.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. Reject malformed input or givens that already duplicate a digit in any row,
+column, or 3x3 box. Never modify a given to repair a contradiction.</span></span>
+<span id="A5.SSx2.pic39.2.8" class="ltx_p"><span id="A5.SSx2.pic39.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">For zero-based coordinates, identify the box containing ‘(r, c)‘ with:</span></span>
+<span id="A5.SSx2.pic39.2.9" class="ltx_p"><span id="A5.SSx2.pic39.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">‘‘‘<span id="A5.SSx2.pic39.2.9.1.1" class="ltx_text ltx_font_serif">text
+</span></span></span>
+<span id="A5.SSx2.pic39.2.10" class="ltx_p"><span id="A5.SSx2.pic39.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">box(r, c) = 3 * (r // 3) + (c // 3)</span></span>
+<span id="A5.SSx2.pic39.2.11" class="ltx_p"><span id="A5.SSx2.pic39.2.11.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">‘‘‘<span id="A5.SSx2.pic39.2.11.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A5.SSx2.pic39.2.12" class="ltx_p"><span id="A5.SSx2.pic39.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Maintain Constraints</span></span>
+</span></span></span></foreignobject></g></g></svg>

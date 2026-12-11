@@ -1,0 +1,37 @@
+<svg id="S6.SS3.SSS0.Px2.p2.pic1" class="ltx_picture" height="501.12" overflow="visible" version="1.1" viewbox="0 0 653.15 501.12" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,501.12) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.09 L 0 495.03 C 0 498.39 2.73 501.12 6.09 501.12 L 647.06 501.12 C 650.42 501.12 653.15 498.39 653.15 495.03 L 653.15 6.09 C 653.15 2.73 650.42 0 647.06 0 L 6.09 0 C 2.73 0 0 2.73 0 6.09 Z" /></g><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 6.09 L 0.55 495.03 C 0.55 498.09 3.03 500.56 6.09 500.56 L 647.06 500.56 C 650.12 500.56 652.6 498.09 652.6 495.03 L 652.6 6.09 C 652.6 3.03 650.12 0.55 647.06 0.55 L 6.09 0.55 C 3.03 0.55 0.55 3.03 0.55 6.09 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.41 249.41)"><foreignobject style="--ltx-fo-width:53.59em;--ltx-fo-height:17.47em;--ltx-fo-depth:17.3em;font-size:10pt;" height="481.07" overflow="visible" transform="matrix(1 0 0 -1 0 241.69)" width="741.53"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S6.SS3.SSS0.Px2.p2.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:53.59em;">
+<span id="S6.SS3.SSS0.Px2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="S6.SS3.SSS0.Px2.p2.pic1.p1.1" class="ltx_block ltx_minipage ltx_align_top" style="width:214.1pt;">
+<span id="S6.SS3.SSS0.Px2.p2.pic1.p1.1.1" class="ltx_p"><span id="S6.SS3.SSS0.Px2.p2.pic1.p1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;">One tool call per turn (48 turns)</span></span><span class="ltx_rule" style="width:100%;height:0.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#000000;display:inline-block;"> </span><pre id="S6.SS3.SSS0.Px2.p2.pic1.p1.1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">turn 1   orders = get_orders(&quot;NA&quot;,&quot;D&quot;,...)
+turn 2   high = tickets_for_orders(orders,&quot;high&quot;)
+turn 3   crit = tickets_for_orders(orders,&quot;crit&quot;)
+turn 4   all = high + crit
+turn 5   b0 = sla_breached(all[0],24,120)
+turn 6   b1 = sla_breached(all[1],24,120)
+         ...  (one ticket per turn) ...
+turn 33  oid0 = ticket_order_id(breached[0])
+         ...  (one mapping per turn) ...
+turn 42  net0 = net_revenue_usd(oids[0])
+         ...  (one order per turn) ...
+turn 47  total = sum_values(nets)
+turn 48  submit(total)             # 8208
+</pre>
+</span>
+<span id="S6.SS3.SSS0.Px2.p2.pic1.p1.2" class="ltx_block ltx_minipage ltx_align_top" style="width:214.1pt;">
+<span id="S6.SS3.SSS0.Px2.p2.pic1.p1.2.1" class="ltx_p"><span id="S6.SS3.SSS0.Px2.p2.pic1.p1.2.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;">REPL composition (6 turns)</span></span><span class="ltx_rule" style="width:100%;height:0.3pt;--ltx-fg-color:#000000;--ltx-bg-color:#000000;display:inline-block;"> </span><pre id="S6.SS3.SSS0.Px2.p2.pic1.p1.2.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;"># turn 1 — fetch + filter in one block
+orders = get_orders(&quot;NA&quot;,&quot;D&quot;,202603,202605)
+# turn 2 — both ticket sets together
+high = tickets_for_orders(orders,&quot;high&quot;)
+crit = tickets_for_orders(orders,&quot;crit&quot;)
+# turn 3 — SLA breach over ALL tickets
+breached = [t for t in high+crit
+            if sla_breached(t,24,120)]
+# turn 4 — map to unique order ids
+oids = list({ticket_order_id(t)
+             for t in breached})
+# turn 5 — net revenue for every order at once
+total = sum(net_revenue_usd(o) for o in oids)
+# turn 6 — submit
+submit(total)                       # 8208
+</pre>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>
