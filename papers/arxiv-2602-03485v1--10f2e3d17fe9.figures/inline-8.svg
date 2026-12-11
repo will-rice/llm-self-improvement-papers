@@ -1,0 +1,22 @@
+<svg id="A5.p6.pic1" class="ltx_picture" height="488.87" overflow="visible" version="1.1" viewbox="0 0 477.38 488.87" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,488.87) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 482.97 C 0 486.23 2.64 488.87 5.91 488.87 L 471.47 488.87 C 474.73 488.87 477.38 486.23 477.38 482.97 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 464.92 L 475.41 464.92 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 473.51)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:0.68em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.15" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A5.p6.pic1.1.1" class="ltx_p"><span id="A5.p6.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Outcome Annotation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.55)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:31.55em;--ltx-fo-depth:0.2em;font-size:10pt;" height="439.33" overflow="visible" transform="matrix(1 0 0 -1 0 436.56)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.p6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A5.p6.pic1.2.1" class="ltx_p"><span id="A5.p6.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an annotation assistant. You will be given:
+(1) a recheck onset sentence previously extracted from a rollout, and
+(2) its surrounding context (a short window of text before and after).</span></span>
+<span id="A5.p6.pic1.2.2" class="ltx_p"><span id="A5.p6.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task: Decide whether the recheck that begins at the onset sentence is NECESSARY or UNNECESSARY, using ONLY evidence in the provided context window.</span></span>
+<span id="A5.p6.pic1.2.3" class="ltx_p"><span id="A5.p6.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Definitions (outcome-based)</span></span>
+<span id="A5.p6.pic1.2.4" class="ltx_p"><span id="A5.p6.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">- NECESSARY (corrective): The recheck discovers an error/inconsistency and leads to a correction. Evidence includes: explicit admission of mistake, retraction, changed equation/value, revised claim, changed plan/approach due to the check, or a different conclusion/answer.</span></span>
+<span id="A5.p6.pic1.2.5" class="ltx_p"><span id="A5.p6.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">- UNNECESSARY (confirmatory): The recheck does not change anything substantive.
+It only confirms correctness, repeats the same derivation/result, or proceeds with the same claim after checking.</span></span>
+<span id="A5.p6.pic1.2.6" class="ltx_p"><span id="A5.p6.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">- INCONCLUSIVE: The excerpt does not contain enough information to tell whether the check caused a correction or merely confirmed correctness (e.g., the check starts but the outcome is not shown).</span></span>
+<span id="A5.p6.pic1.2.7" class="ltx_p"><span id="A5.p6.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Rules:</span></span>
+<span id="A5.p6.pic1.2.8" class="ltx_p"><span id="A5.p6.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Use ONLY the provided context window. Do NOT assume anything outside it.
+- Base the decision on explicit textual evidence (e.g., “I was wrong…”, “should be…”, changed numbers,
+“checks out…”, “consistent…”).
+- If there is ANY correction caused by the check (even a small arithmetic fix), label NECESSARY.
+- If the check finishes and the claim stays the same, label UNNECESSARY.
+- If unclear, label INCONCLUSIVE.</span></span>
+</span></span></span></foreignobject></g></g></svg>

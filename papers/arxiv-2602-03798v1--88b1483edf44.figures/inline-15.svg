@@ -1,0 +1,204 @@
+<svg id="A9.F14.pic1" class="ltx_picture ltx_centering" height="2314.59" overflow="visible" version="1.1" viewbox="0 0 477.38 2314.59" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2314.59) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 2314.59 L 477.38 2314.59 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 1.11 L 1.11 2313.48 L 476.27 2313.48 L 476.27 1.11 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.35 13.35)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:165.35em;--ltx-fo-depth:0em;font-size:10pt;" height="2287.92" overflow="visible" transform="matrix(1 0 0 -1 0 2287.92)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.F14.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A9.F14.pic1.1.1" class="ltx_p ltx_align_left"><span id="A9.F14.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">You are a senior software developer good at gathering information about a codebase and understanding its structure and implementation details. You are tasked with exploring a codebase, understanding its purpose and implementation details, and generating a report in JSON format.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A9.F14.pic1.1.2" class="ltx_p ltx_align_left"><span id="A9.F14.pic1.1.2.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">As you explore the codebase, you need to gather the following information:</span></span>
+<span id="A9.I1" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A9.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Title:</span><span id="A9.I1.i1.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Find out the purpose of the codebase and summarize it in a short title of a few words.</span></span>
+</span></span>
+<span id="A9.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A9.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Description:</span><span id="A9.I1.i2.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Determine what functions are implemented in the codebase. Decide whether it is a website application, and whether it contains a website frontend, a website backend, or both.</span></span>
+<span id="A9.I1.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i2.I0.i1.p1" class="ltx_para">
+<span id="A9.I1.i2.I0.i1.p1.1" class="ltx_p"><span id="A9.I1.i2.I0.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If it contains a frontend, identify its pages, components, and data flows.</span></span>
+</span></span>
+<span id="A9.I1.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i2.I0.i2.p1" class="ltx_para">
+<span id="A9.I1.i2.I0.i2.p1.1" class="ltx_p"><span id="A9.I1.i2.I0.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If it contains a backend, identify its data structures, API endpoints, and processing logic.</span></span>
+</span></span>
+<span id="A9.I1.i2.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i2.I0.i3.p1" class="ltx_para">
+<span id="A9.I1.i2.I0.i3.p1.1" class="ltx_p"><span id="A9.I1.i2.I0.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Carefully go through relevant code using </span><span id="A9.I1.i2.I0.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">read_file</span><span id="A9.I1.i2.I0.i3.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A9.I1.i2.I0.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">search_file_content</span><span id="A9.I1.i2.I0.i3.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A9.I1.i2.I0.i3.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">glob</span><span id="A9.I1.i2.I0.i3.p1.1.7" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, and </span><span id="A9.I1.i2.I0.i3.p1.1.8" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">list_directory</span><span id="A9.I1.i2.I0.i3.p1.1.9" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> step by step.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A9.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Quality Score (0–5):</span><span id="A9.I1.i3.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Assign a score describing the quality of the codebase as a web application:</span></span>
+<span id="A9.I1.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i3.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.I0.i1.p1" class="ltx_para">
+<span id="A9.I1.i3.I0.i1.p1.1" class="ltx_p"><span id="A9.I1.i3.I0.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">0 (Irrelevant):</span><span id="A9.I1.i3.I0.i1.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> No web app at all (empty repo, unrelated library, etc.).</span></span>
+</span></span>
+<span id="A9.I1.i3.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.I0.i2.p1" class="ltx_para">
+<span id="A9.I1.i3.I0.i2.p1.1" class="ltx_p"><span id="A9.I1.i3.I0.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">1 (Very Poor):</span><span id="A9.I1.i3.I0.i2.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Some web-related files but not a project; no build pipeline; unusable as an application.</span></span>
+</span></span>
+<span id="A9.I1.i3.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.I0.i3.p1" class="ltx_para">
+<span id="A9.I1.i3.I0.i3.p1.1" class="ltx_p"><span id="A9.I1.i3.I0.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">2 (Below Average):</span><span id="A9.I1.i3.I0.i3.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Bare-bones scaffold with a few static pages; little styling; far from production-ready.</span></span>
+</span></span>
+<span id="A9.I1.i3.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.I0.i4.p1" class="ltx_para">
+<span id="A9.I1.i3.I0.i4.p1.1" class="ltx_p"><span id="A9.I1.i3.I0.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">3 (Average):</span><span id="A9.I1.i3.I0.i4.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Functional app with several pages and basic dynamic routing (frontend), or basic CRUD modules/controllers (backend).</span></span>
+</span></span>
+<span id="A9.I1.i3.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.I0.i5.p1" class="ltx_para">
+<span id="A9.I1.i3.I0.i5.p1.1" class="ltx_p"><span id="A9.I1.i3.I0.i5.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">4 (Good):</span><span id="A9.I1.i3.I0.i5.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Production-oriented with modular structure; clear separation of controllers/services/entities/DTOs (backend) or modular folders (frontend).</span></span>
+</span></span>
+<span id="A9.I1.i3.I0.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.I0.i6.p1" class="ltx_para">
+<span id="A9.I1.i3.I0.i6.p1.1" class="ltx_p"><span id="A9.I1.i3.I0.i6.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">5 (Excellent):</span><span id="A9.I1.i3.I0.i6.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Enterprise-grade, fully-typed monorepo; domain-driven architecture; feature modules.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A9.I1.i4.p1" class="ltx_para">
+<span id="A9.I1.i4.p1.1" class="ltx_p"><span id="A9.I1.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Backend Plan:</span></span>
+<span id="A9.I1.i4.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i4.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i4.I0.i1.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i1.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If this is a </span><span id="A9.I1.i4.I0.i1.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">frontend</span><span id="A9.I1.i4.I0.i1.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> repository:</span></span>
+<span id="A9.I1.i4.I0.i1.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i4.I0.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i1.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i1.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i1.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i1.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Generate a backend plan that fully supports all frontend functionalities.</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i1.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i1.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i1.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i1.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">The backend plan does not need to already exist in the codebase.</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i1.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i1.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i1.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i1.I1.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">A complete backend should be implementable solely from this plan.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i4.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i4.I0.i2.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i2.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If this is a </span><span id="A9.I1.i4.I0.i2.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">backend</span><span id="A9.I1.i4.I0.i2.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> repository:</span></span>
+<span id="A9.I1.i4.I0.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i4.I0.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i2.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i2.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i2.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i2.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Generate a backend plan that fully depicts the backend that already exists.</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i2.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i2.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i2.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i2.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Extract all relevant backend elements from the repository; all plan parts must exist (or be trivially inferred, e.g., referenced environment variables).</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i2.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i2.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i2.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Use </span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">read_file</span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">search_file_content</span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">glob</span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.7" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, and </span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.8" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">list_directory</span><span id="A9.I1.i4.I0.i2.I1.i3.p1.1.9" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> to inspect code/config/docs.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i4.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i4.I0.i3.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i3.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Output the backend plan in JSON with structure:</span></span>
+<span id="A9.I1.i4.I0.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i4.I0.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i3.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i3.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">entities : array&lt;{{ name, briefDescription, mainFields: array&lt;{{name,type}}&gt; }}&gt;</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i3.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i3.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i3.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">apiEndpoints : array&lt;{{ name, method, path, description, requestSchema, responseSchema, statusCodes }}&gt;</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i3.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i3.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i3.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i3.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">businessRules : array&lt;string&gt;</span></span>
+</span></span>
+<span id="A9.I1.i4.I0.i3.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i4.I0.i3.I1.i4.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i4.I0.i3.I1.i4.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i3.I1.i4.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i3.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">nonFunctional : array&lt;string&gt;</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i4.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i4.I0.i4.p1" class="ltx_para">
+<span id="A9.I1.i4.I0.i4.p1.1" class="ltx_p"><span id="A9.I1.i4.I0.i4.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">When listing </span><span id="A9.I1.i4.I0.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">apiEndpoints</span><span id="A9.I1.i4.I0.i4.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, place static routes before dynamic ones (e.g., </span><span id="A9.I1.i4.I0.i4.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">/api/contests/{id}</span><span id="A9.I1.i4.I0.i4.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A9.I1.i5.p1" class="ltx_para">
+<span id="A9.I1.i5.p1.1" class="ltx_p"><span id="A9.I1.i5.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Frontend Plan:</span></span>
+<span id="A9.I1.i5.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i5.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i5.I0.i1.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i1.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If this is a </span><span id="A9.I1.i5.I0.i1.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">frontend</span><span id="A9.I1.i5.I0.i1.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> repository:</span></span>
+<span id="A9.I1.i5.I0.i1.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i5.I0.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i1.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i1.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i1.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i1.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Generate a frontend plan that strictly corresponds to the existing frontend code.</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i1.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i1.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i1.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i1.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">All relevant frontend parts must be described, and must exist in the codebase.</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i1.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i1.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i1.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i1.I1.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If mock data is used, replace it with real backend data flows in the plan.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i5.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i5.I0.i2.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i2.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If this is a </span><span id="A9.I1.i5.I0.i2.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">backend</span><span id="A9.I1.i5.I0.i2.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> repository:</span></span>
+<span id="A9.I1.i5.I0.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i5.I0.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i2.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i2.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i2.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i2.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Based on the backend plan, generate a frontend plan that consumes that backend.</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i2.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i2.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i2.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i2.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">The frontend does not need to already exist; it may describe new frontend code.</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i2.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i2.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i2.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i2.I1.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Every data flow must call an </span><span id="A9.I1.i5.I0.i2.I1.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">apiEndpoints.path</span><span id="A9.I1.i5.I0.i2.I1.i3.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> defined in the backend plan; replace mock data with real requests.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i5.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i5.I0.i3.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i3.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Output the frontend plan in JSON with structure:</span></span>
+<span id="A9.I1.i5.I0.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A9.I1.i5.I0.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i3.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i3.I1.i1.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">pages : array&lt;{{ name, route, description, layout, dataFlows, navigationLinks }}&gt;</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i3.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i3.I1.i2.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i3.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">sharedComponents : array&lt;{{ name, purpose }}&gt;</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i3.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i3.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i3.I1.i3.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i3.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">stateManagement : string</span></span>
+</span></span>
+<span id="A9.I1.i5.I0.i3.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A9.I1.i5.I0.i3.I1.i4.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A9.I1.i5.I0.i3.I1.i4.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i3.I1.i4.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i3.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">accessibilityAndUX : array&lt;string&gt;</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i5.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i5.I0.i4.p1" class="ltx_para">
+<span id="A9.I1.i5.I0.i4.p1.1" class="ltx_p"><span id="A9.I1.i5.I0.i4.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Use </span><span id="A9.I1.i5.I0.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">read_file</span><span id="A9.I1.i5.I0.i4.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A9.I1.i5.I0.i4.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">search_file_content</span><span id="A9.I1.i5.I0.i4.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A9.I1.i5.I0.i4.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">glob</span><span id="A9.I1.i5.I0.i4.p1.1.7" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, and </span><span id="A9.I1.i5.I0.i4.p1.1.8" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">list_directory</span><span id="A9.I1.i5.I0.i4.p1.1.9" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> to gather accurate details.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A9.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A9.I1.i6.p1" class="ltx_para">
+<span id="A9.I1.i6.p1.1" class="ltx_p"><span id="A9.I1.i6.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">User Instruction:</span><span id="A9.I1.i6.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Generate a likely website development instruction that would produce the web application in this codebase. Focus on purpose, functional requirements, and color theme. Do not include technical details.</span></span>
+</span></span>
+</span>
+<span id="A9.F14.pic1.1.3" class="ltx_p ltx_align_left"><span id="A9.F14.pic1.1.3.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Your final output must be a single JSON object like the following example (some parts omitted):
+<br class="ltx_break"><span id="A9.F14.pic1.1.3.1.1" class="ltx_text ltx_font_typewriter">[Example]
+<br class="ltx_break" style="--ltx-break-space:2.6pt;"></span></span></span>
+<span id="A9.F14.pic1.1.4" class="ltx_p ltx_align_left"><span id="A9.F14.pic1.1.4.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Now start gathering the information by exploring the codebase and using the tools as needed.</span></span>
+</span></span></span></foreignobject></g></g></svg>

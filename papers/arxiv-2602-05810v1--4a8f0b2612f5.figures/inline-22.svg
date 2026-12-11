@@ -1,0 +1,383 @@
+<svg id="A5.SS0.SSS3.p2.pic1" class="ltx_picture" height="1967.32" overflow="visible" version="1.1" viewbox="0 0 650 1967.32" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1967.32) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#336089;" fill="#336089" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.26 L 0 1962.06 C 0 1964.96 2.35 1967.32 5.26 1967.32 L 644.74 1967.32 C 647.65 1967.32 650 1964.96 650 1962.06 L 650 5.26 C 650 2.35 647.65 0 644.74 0 L 5.26 0 C 2.35 0 0 2.35 0 5.26 Z" /></g><g style="--ltx-fill-color:#F6F9FC;" fill="#F6F9FC" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 5.26 L 1.11 1943.39 L 648.89 1943.39 L 648.89 5.26 C 648.89 2.97 647.03 1.11 644.74 1.11 L 5.26 1.11 C 2.97 1.11 1.11 2.97 1.11 5.26 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1951.9)"><foreignobject style="--ltx-fo-width:38.13em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="527.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS0.SSS3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.13em;">
+<span id="A5.SS0.SSS3.p2.pic1.1.1" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">LivdeCodeBench with HumanEval in-context examples (Llama-3.1-8B-Instruct)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 22.34)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:137.55em;--ltx-fo-depth:0.25em;font-size:10pt;" height="1906.76" overflow="visible" transform="matrix(1 0 0 -1 0 1903.3)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS0.SSS3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A5.SS0.SSS3.p2.pic1.2.1" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert Python programmer. You will be given a question (problem specification) and will generate a correct Python program that matches the specification and passes all tests.
+<br class="ltx_break"></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.2" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Examples:</span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.3" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p1.1" class="ltx_p">def has_close_elements(numbers: List[float], threshold: float) -&gt; bool:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.4" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.4.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.4.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.4.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.4.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:417.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p2.1" class="ltx_p">    &quot;&quot;&quot; Check if in given list of numbers, are any two numbers closer to each other than</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.5" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p3.1" class="ltx_p">    given threshold.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.6" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p4.1" class="ltx_p">    &gt;&gt;&gt; has_close_elements([1.0, 2.0, 3.0], 0.5)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.7" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p5.1" class="ltx_p">    False</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.8" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p6.1" class="ltx_p">    &gt;&gt;&gt; has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.9" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p7.1" class="ltx_p">    True</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.10" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p8.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.11" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p9.1" class="ltx_p">    for i in range(len(numbers)):</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.12" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p10.1" class="ltx_p">        for j in range(i + 1, len(numbers)):</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.13" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p11.1" class="ltx_p">            if abs(numbers[i] - numbers[j]) &lt; threshold:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.14" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p12.1" class="ltx_p">                return True</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.15" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p13.1" class="ltx_p">    return False</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.16" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.17" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p15.1" class="ltx_p">def separate_paren_groups(paren_string: str) -&gt; List[str]:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.18" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p16.1" class="ltx_p">    # Remove spaces from the input string</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.19" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p17.1" class="ltx_p">    paren_string = paren_string.replace(&quot; &quot;, &quot;&quot;)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.20" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.21" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p19.1" class="ltx_p">    # Initialize an empty list to store the separated groups</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.22" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p20.1" class="ltx_p">    separated_groups = []</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.23" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.24" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p22.1" class="ltx_p">    # Initialize an empty string to build the current group</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.25" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p23.1" class="ltx_p">    current_group = &quot;&quot;</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.26" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.27" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p25.1" class="ltx_p">    # Initialize a counter to keep track of the balance of parentheses</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.28" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p26.1" class="ltx_p">    balance = 0</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.29" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.30" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p28.1" class="ltx_p">    # Iterate over each character in the input string</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.31" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p29.1" class="ltx_p">    for char in paren_string:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.32" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p30.1" class="ltx_p">        # If the character is an open parenthesis, increment the balance</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.33" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p31.1" class="ltx_p">        if char == &quot;(&quot;:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.34" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p32.1" class="ltx_p">            balance += 1</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.35" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p33.1" class="ltx_p">            current_group += char</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.36" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p34.1" class="ltx_p">        # If the character is a close parenthesis, decrement the balance</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.37" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p35.1" class="ltx_p">        elif char == &quot;)&quot;:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.38" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p36.1" class="ltx_p">            balance -= 1</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.39" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p37.1" class="ltx_p">            current_group += char</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.40" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p38.1" class="ltx_p">        # If the balance is zero, it means we’ve found a complete group</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.41" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p39.1" class="ltx_p">        if balance == 0:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.42" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p40.1" class="ltx_p">            # Add the current group to the list of separated groups</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.43" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p41.1" class="ltx_p">            separated_groups.append(current_group)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.44" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p42.1" class="ltx_p">            # Reset the current group and balance</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.45" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p43.1" class="ltx_p">            current_group = &quot;&quot;</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.46" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p44.1" class="ltx_p">            balance = 0</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.47" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.48" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p46.1" class="ltx_p">    # Return the list of separated groups</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.49" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p47.1" class="ltx_p">    return separated_groups</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.50" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.51" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p49.1" class="ltx_p">def truncate_number(number: float) -&gt; float:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.52" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p50.1" class="ltx_p">    &quot;&quot;&quot; Given a positive floating point number, it can be decomposed into</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.53" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p51.1" class="ltx_p">    and integer part (largest integer smaller than given number) and decimals</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.54" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p52.1" class="ltx_p">    (leftover part always smaller than 1).</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.55" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.56" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p54.1" class="ltx_p">    Return the decimal part of the number.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.57" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p55.1" class="ltx_p">    &gt;&gt;&gt; truncate_number(3.5)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.58" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p56.1" class="ltx_p">    0.5</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.59" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p57.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.60" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p58.1" class="ltx_p">    # First, we need to separate the integer part from the decimal part.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.61" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p59.1" class="ltx_p">    # We can do this by using the built-in int() function to get the integer part.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.62" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p60.1" class="ltx_p">    integer_part = int(number)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.63" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.64" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.64.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.64.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.64.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.64.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:417.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p62.1" class="ltx_p">    # Now, we need to get the decimal part. We can do this by subtracting the integer part from the original number.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.65" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p63" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p63.1" class="ltx_p">    # This will give us the decimal part, which is always smaller than 1.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.66" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p64.1" class="ltx_p">    decimal_part = number - integer_part</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.67" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.68" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p66.1" class="ltx_p">    # Finally, we return the decimal part.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.69" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p67.1" class="ltx_p">    return decimal_part</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.70" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.71" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p69.1" class="ltx_p">def below_zero(operations: List[int]) -&gt; bool:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.72" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.72.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.72.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.72.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.72.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:417.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p70.1" class="ltx_p">    &quot;&quot;&quot; You’re given a list of deposit and withdrawal operations on a bank account that starts with</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.73" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.73.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.73.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.73.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A5.SS0.SSS3.p2.pic1.2.73.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:417.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p71" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p71.1" class="ltx_p">    zero balance. Your task is to detect if at any point the balance of account falls below zero, and</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.74" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p72.1" class="ltx_p">    at that point function should return True. Otherwise it should return False.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.75" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p73.1" class="ltx_p">    &gt;&gt;&gt; below_zero([1, 2, 3])</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.76" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p74.1" class="ltx_p">    False</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.77" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p75.1" class="ltx_p">    &gt;&gt;&gt; below_zero([1, 2, -4, 5])</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.78" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p76.1" class="ltx_p">    True</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.79" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p77.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.80" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p78.1" class="ltx_p">    balance = 0</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.81" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p79.1" class="ltx_p">    for operation in operations:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.82" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p80.1" class="ltx_p">        balance += operation</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.83" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p81.1" class="ltx_p">        if balance &lt; 0:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.84" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p82.1" class="ltx_p">            return True</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.85" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p83.1" class="ltx_p">    return False</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.86" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.86.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.87" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.87.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p85.1" class="ltx_p">def mean_absolute_deviation(numbers: List[float]) -&gt; float:</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.88" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p86.1" class="ltx_p">    &quot;&quot;&quot; For a given list of input numbers, calculate Mean Absolute Deviation</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.89" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p87.1" class="ltx_p">    around the mean of this dataset.</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.90" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p88.1" class="ltx_p">    Mean Absolute Deviation is the average absolute difference between each</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.91" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p89.1" class="ltx_p">    element and a centerpoint (mean in this case):</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.92" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p90.1" class="ltx_p">    MAD = average | x - x_mean |</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.93" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p91.1" class="ltx_p">    &gt;&gt;&gt; mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.94" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.94.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p92.1" class="ltx_p">    1.0</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.95" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.95.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p93.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.96" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p94.1" class="ltx_p">    # Calculate the mean of the input list</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.97" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p95.1" class="ltx_p">    mean = sum(numbers) / len(numbers)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.98" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.99" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p97.1" class="ltx_p">    # Calculate the absolute difference between each element and the mean</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.100" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p98.1" class="ltx_p">    absolute_diffs = [abs(num - mean) for num in numbers]</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.101" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.101.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.102" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.102.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p100.1" class="ltx_p">    # Calculate the mean of the absolute differences</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.103" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p101.1" class="ltx_p">    mad = sum(absolute_diffs) / len(absolute_diffs)</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.104" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.104.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:438.5pt;"></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.105" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"><span id="A5.SS0.SSS3.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:438.5pt;">
+<span id="A5.SS0.SSS3.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A5.SS0.SSS3.p2.pic1.p103.1" class="ltx_p">    return mad</span>
+</span></span></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.106" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.106.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Question: {question}
+<br class="ltx_break"></span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.107" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.107.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Format: Implement a function called <code id="A5.SS0.SSS3.p2.pic1.2.107.1.1" class="ltx_verbatim ltx_font_typewriter">main()</code> which orchestrates the solution by reading inputs from stdin as <code id="A5.SS0.SSS3.p2.pic1.2.107.1.2" class="ltx_verbatim ltx_font_typewriter">sys.stdin.read().split()</code>, do not use <code id="A5.SS0.SSS3.p2.pic1.2.107.1.3" class="ltx_verbatim ltx_font_typewriter">input()</code>, and writing the answer to stdout. Feel free to use additional functions as necessary. Next do NOT forget to call <code id="A5.SS0.SSS3.p2.pic1.2.107.1.4" class="ltx_verbatim ltx_font_typewriter">main</code> function at the end of the program otherwise you will not be awarded any points.</span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.108" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;">```python</span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.109" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;"># YOUR CODE HERE</span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.110" class="ltx_p" style="width:438.5pt;"><span id="A5.SS0.SSS3.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:438.5pt;--ltx-fg-color:#000000;">```</span></span>
+<span id="A5.SS0.SSS3.p2.pic1.2.111" class="ltx_p"><span id="A5.SS0.SSS3.p2.pic1.2.111.1" class="ltx_text" style="--ltx-fg-color:#000000;">### Answer: (use the provided format with backticks)</span></span>
+</span></span></span></foreignobject></g></g></svg>

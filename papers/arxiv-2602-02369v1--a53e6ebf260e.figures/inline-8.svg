@@ -1,0 +1,53 @@
+<svg id="A1.SS3.p4.pic1" class="ltx_picture" height="511.69" overflow="visible" version="1.1" viewbox="0 0 653.15 511.69" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,511.69) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 505.78 C 0 509.04 2.64 511.69 5.91 511.69 L 647.24 511.69 C 650.51 511.69 653.15 509.04 653.15 505.78 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 487.58 L 651.18 487.58 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-stroke-color:#404040;--ltx-fill-color:#404040;--ltx-fg-color:#404040;" color="#404040" fill="#404040" stroke="#404040" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="1.42264pt" stroke-opacity="1.0"><path style="fill:none" d="M 1.97 133.86 L 651.18 133.86" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 496.17)"><foreignobject style="--ltx-fo-width:40.06em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="554.32"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS3.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.06em;">
+<span id="A1.SS3.p4.pic1.1.1" class="ltx_p"><span id="A1.SS3.p4.pic1.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt: Base Agent Prediction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 213.4)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:18.96em;--ltx-fo-depth:4.89em;font-size:10pt;" height="330.09" overflow="visible" transform="matrix(1 0 0 -1 0 262.37)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS3.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.SS3.p4.pic1.2.1" class="ltx_p"><span id="A1.SS3.p4.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are tasked with predicting the probability of different outcomes for the following event:</span></span>
+<span id="A1.SS3.p4.pic1.2.2" class="ltx_p"><span id="A1.SS3.p4.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Event:<span id="A1.SS3.p4.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> Which professional football team, Cincinnati or Pittsburgh, will win the game scheduled for Oct 16, 2025? 
+<br class="ltx_break"></span>Possible outcomes:<span id="A1.SS3.p4.pic1.2.2.1.2" class="ltx_text ltx_font_medium"> “Cincinnati”, “Pittsburgh”</span></span></span>
+<span id="A1.SS3.p4.pic1.2.3" class="ltx_p"><span id="A1.SS3.p4.pic1.2.3.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">Task-Specific Guideline</span><span id="A1.SS3.p4.pic1.2.3.2" class="ltx_text"></span></span>
+<span id="A1.I4" class="ltx_itemize" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I4.i1.p1" class="ltx_para">
+<span id="A1.I4.i1.p1.1" class="ltx_p"><span id="A1.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Incorporate dynamic, up-to-date information close to the game date, including granular injury reports (e.g., Trey Hendrickson status).</span></span>
+</span></span>
+<span id="A1.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I4.i2.p1" class="ltx_para">
+<span id="A1.I4.i2.p1.1" class="ltx_p"><span id="A1.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Avoid over-reliance on early betting odds or historical reputation.</span></span>
+</span></span>
+<span id="A1.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I4.i3.p1" class="ltx_para">
+<span id="A1.I4.i3.p1.1" class="ltx_p"><span id="A1.I4.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Explicitly model and quantify the impact of key player absences and home-field advantage.</span></span>
+</span></span>
+</span>
+<span id="A1.SS3.p4.pic1.2.4" class="ltx_p"><span id="A1.SS3.p4.pic1.2.4.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#000000;">CRITICAL: How to Properly Use This Guideline</span><span id="A1.SS3.p4.pic1.2.4.2" class="ltx_text"></span></span>
+<span id="A1.I5" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I5.i1.p1" class="ltx_para">
+<span id="A1.I5.i1.p1.1" class="ltx_p"><span id="A1.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Verify Applicability</span><span id="A1.I5.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Assess if the current task matches the context of the lesson.</span></span>
+</span></span>
+<span id="A1.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I5.i2.p1" class="ltx_para">
+<span id="A1.I5.i2.p1.1" class="ltx_p"><span id="A1.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Trust Your Current Research</span><span id="A1.I5.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: If fresh findings contradict the guideline, prioritize fresh evidence.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:7.63em;--ltx-fo-depth:0.19em;font-size:10pt;" height="108.28" overflow="visible" transform="matrix(1 0 0 -1 0 105.59)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS3.p4.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.SS3.p4.pic1.3.1" class="ltx_p"><span id="A1.SS3.p4.pic1.3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your task:<span id="A1.SS3.p4.pic1.3.1.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I6" class="ltx_enumerate">
+<span id="A1.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I6.i1.p1" class="ltx_para">
+<span id="A1.I6.i1.p1.1" class="ltx_p"><span id="A1.I6.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Research this event by searching for relevant information online.</span></span>
+</span></span>
+<span id="A1.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I6.i2.p1" class="ltx_para">
+<span id="A1.I6.i2.p1.1" class="ltx_p"><span id="A1.I6.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analyze the information to assess the likelihood of each outcome.</span></span>
+</span></span>
+<span id="A1.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I6.i3.p1" class="ltx_para">
+<span id="A1.I6.i3.p1.1" class="ltx_p"><span id="A1.I6.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide a probability estimate (between 0 and 1).</span></span>
+</span></span>
+</span>
+<span id="A1.SS3.p4.pic1.3.2" class="ltx_p"><span id="A1.SS3.p4.pic1.3.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output as JSON.<span id="A1.SS3.p4.pic1.3.2.1.1" class="ltx_text"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
