@@ -1,0 +1,32 @@
+<svg id="A2.F8.pic1" class="ltx_picture ltx_centering" height="345.22" overflow="visible" version="1.1" viewbox="0 0 477.38 345.22" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,345.22) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 336.65 C 0 341.38 3.84 345.22 8.57 345.22 L 468.81 345.22 C 473.54 345.22 477.38 341.38 477.38 336.65 L 477.38 8.57 C 477.38 3.84 473.54 0 468.81 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 323.66 L 476.68 323.66 L 476.68 8.57 C 476.68 4.22 473.16 0.69 468.81 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 324.35 L 0.69 336.65 C 0.69 341 4.22 344.53 8.57 344.53 L 468.81 344.53 C 473.16 344.53 476.68 341 476.68 336.65 L 476.68 324.35 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 8.57 330.98)"><foreignobject style="--ltx-fo-width:33.26em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="460.22"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.26em;">
+<span id="A2.F8.pic1.1.1" class="ltx_p"><span id="A2.F8.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Task-relative role assignment</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 8.57 10.99)"><foreignobject style="--ltx-fo-width:45.25em;--ltx-fo-height:22.03em;--ltx-fo-depth:0.18em;font-size:10pt;" height="307.22" overflow="visible" transform="matrix(1 0 0 -1 0 304.8)" width="626.13"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.25em;">
+<span id="A2.F8.pic1.2.1" class="ltx_p"><span id="A2.F8.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#262626;">SYSTEM
+<br class="ltx_break">Classify one feedback component relative to the original task. Use
+only the TASK and COMPONENT.
+<br class="ltx_break"></span></span>
+<span id="A2.F8.pic1.2.2" class="ltx_p"><span id="A2.F8.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#262626;">INPUT
+<br class="ltx_break">Task: [TASK]
+<br class="ltx_break">Component: [COMPONENT]
+<br class="ltx_break"></span></span>
+<span id="A2.F8.pic1.2.3" class="ltx_p"><span id="A2.F8.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#262626;">RUBRIC
+<br class="ltx_break">1. Return NULL if the component does not specify a compatible
+property of an answer to TASK. This includes ambiguity, irrelevance,
+conflict with TASK, pure reaction without a requested change, and a
+separate deliverable.
+<br class="ltx_break">2. Otherwise return FIX iff every fully valid answer to TASK must
+satisfy the component; omitting it would make the answer incorrect or
+incomplete.
+<br class="ltx_break">3. Otherwise return SPEC: the component is compatible with TASK, but
+a fully valid answer may omit it.
+<br class="ltx_break"></span></span>
+<span id="A2.F8.pic1.2.4" class="ltx_p"><span id="A2.F8.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#262626;">The fact that a later user stated the component is not evidence that
+it was required by TASK. When the criteria cannot be applied
+reliably, return NULL.
+<br class="ltx_break"></span></span>
+<span id="A2.F8.pic1.2.5" class="ltx_p"><span id="A2.F8.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#262626;">Return JSON only:
+{&quot;role&quot;: &quot;FIX&quot;}, {&quot;role&quot;: &quot;SPEC&quot;}, or {&quot;role&quot;: &quot;NULL&quot;}.
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

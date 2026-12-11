@@ -1,0 +1,37 @@
+<svg id="S4.F4.pic1" class="ltx_picture ltx_centering" height="238.09" overflow="visible" version="1.1" viewbox="0 0 1289.38 238.09" width="1289.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="translate(0,238.09) matrix(1 0 0 -1 0 0) translate(0.28,0) translate(0,237.81)"><g stroke-width="0.4pt"><g style="--ltx-fill-color:#FFF2F2;" fill="#FFF2F2"><path d="M 834 0 L 4.15 0 C 1.86 0 0 -1.86 0 -4.15 L 0 -188.03 C 0 -190.32 1.86 -192.18 4.15 -192.18 L 834 -192.18 C 836.3 -192.18 838.16 -190.32 838.16 -188.03 L 838.16 -4.15 C 838.16 -1.86 836.3 0 834 0 Z M 0 -192.18" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 6.92 -16.53)"><foreignobject style="--ltx-fo-width:12.04em;--ltx-fo-height:0.69em;--ltx-fo-depth:12.19em;font-size:10pt;" height="178.35" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="166.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S4.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:12.04em;">
+<span id="S4.F4.pic1.1.1" class="ltx_p"><span id="S4.F4.pic1.1.1.1" class="ltx_text ltx_font_bold">Seed harness</span> <span id="S4.F4.pic1.1.1.2" class="ltx_text" style="--ltx-fg-color:#B30000;">initial
+<br class="ltx_break" style="--ltx-break-space:-2.8pt;"></span>
+<span class="ltx_rule" style="width:115.6pt;height:0.2pt;--ltx-bg-color:black;display:inline-block;"> </span></span>
+<span id="S4.F4.pic1.1.2" class="ltx_p"><span id="S4.F4.pic1.1.2.1" class="ltx_text ltx_font_bold">prompt.txt
+<br class="ltx_break"></span>minimal task instruction; weak priors</span>
+<span id="S4.F4.pic1.1.3" class="ltx_p"><span id="S4.F4.pic1.1.3.1" class="ltx_text ltx_font_bold">pool_viewer.py
+<br class="ltx_break"></span><span id="S4.F4.pic1.1.3.2" class="ltx_text ltx_font_typewriter">for f in factors[-3:]:
+<br class="ltx_break"> show(IC, desc)
+<br class="ltx_break" style="--ltx-break-space:2.8pt;"></span>
+<span id="S4.F4.pic1.1.3.3" class="ltx_text ltx_font_italic">Effect:</span> recency-only context.</span>
+</span></span></span></foreignobject></g><g style="--ltx-fill-color:#FFF6ED;" fill="#FFF6ED"><path d="M 1059.34 0 L 229.49 0 C 227.2 0 225.34 -1.86 225.34 -4.15 L 225.34 -221.24 C 225.34 -223.53 227.2 -225.39 229.49 -225.39 L 1059.34 -225.39 C 1061.63 -225.39 1063.49 -223.53 1063.49 -221.24 L 1063.49 -4.15 C 1063.49 -1.86 1061.63 0 1059.34 0 Z M 225.34 -225.39" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 232.26 -16.53)"><foreignobject style="--ltx-fo-width:12.04em;--ltx-fo-height:0.69em;--ltx-fo-depth:14.59em;font-size:10pt;" height="211.55" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="166.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S4.F4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:12.04em;">
+<span id="S4.F4.pic1.2.1" class="ltx_p"><span id="S4.F4.pic1.2.1.1" class="ltx_text ltx_font_bold">Early harness</span> <span id="S4.F4.pic1.2.1.2" class="ltx_text" style="--ltx-fg-color:#CC6600;">early evolution
+<br class="ltx_break" style="--ltx-break-space:-2.8pt;"></span>
+<span class="ltx_rule" style="width:115.6pt;height:0.2pt;--ltx-bg-color:black;display:inline-block;"> </span></span>
+<span id="S4.F4.pic1.2.2" class="ltx_p"><span id="S4.F4.pic1.2.2.1" class="ltx_text ltx_font_bold">prompt.txt
+<br class="ltx_break"></span>adds IC goals and momentum/volatility priors</span>
+<span id="S4.F4.pic1.2.3" class="ltx_p"><span id="S4.F4.pic1.2.3.1" class="ltx_text ltx_font_bold">pool_viewer.py
+<br class="ltx_break"></span><span id="S4.F4.pic1.2.3.2" class="ltx_text ltx_font_typewriter">for f in factors:
+<br class="ltx_break"> show(IC, desc)
+<br class="ltx_break" style="--ltx-break-space:2.8pt;"></span>
+<span id="S4.F4.pic1.2.3.3" class="ltx_text ltx_font_italic">Effect:</span> removes arbitrary cap, but context grows with the pool.</span>
+</span></span></span></foreignobject></g><g style="--ltx-fill-color:#F0FFF0;" fill="#F0FFF0"><path d="M 1284.68 0 L 454.82 0 C 452.53 0 450.67 -1.86 450.67 -4.15 L 450.67 -233.38 C 450.67 -235.68 452.53 -237.54 454.82 -237.54 L 1284.68 -237.54 C 1286.97 -237.54 1288.83 -235.68 1288.83 -233.38 L 1288.83 -4.15 C 1288.83 -1.86 1286.97 0 1284.68 0 Z M 450.67 -237.54" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 457.59 -16.53)"><foreignobject style="--ltx-fo-width:12.04em;--ltx-fo-height:0.69em;--ltx-fo-depth:15.47em;font-size:10pt;" height="223.7" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="166.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S4.F4.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:12.04em;">
+<span id="S4.F4.pic1.3.1" class="ltx_p"><span id="S4.F4.pic1.3.1.1" class="ltx_text ltx_font_bold">Final harness</span> <span id="S4.F4.pic1.3.1.2" class="ltx_text" style="--ltx-fg-color:#008000;">final evolution
+<br class="ltx_break" style="--ltx-break-space:-2.8pt;"></span>
+<span class="ltx_rule" style="width:115.6pt;height:0.2pt;--ltx-bg-color:black;display:inline-block;"> </span></span>
+<span id="S4.F4.pic1.3.2" class="ltx_p"><span id="S4.F4.pic1.3.2.1" class="ltx_text ltx_font_bold">prompt.txt
+<br class="ltx_break"></span>injects best IC, pool range, AER, and hybrid search priors</span>
+<span id="S4.F4.pic1.3.3" class="ltx_p"><span id="S4.F4.pic1.3.3.1" class="ltx_text ltx_font_bold">pool_viewer.py
+<br class="ltx_break"></span><span id="S4.F4.pic1.3.3.2" class="ltx_text ltx_font_typewriter">top = topIC(factors, 10)
+<br class="ltx_break">for f in top: show(f)
+<br class="ltx_break" style="--ltx-break-space:2.8pt;"></span>
+<span id="S4.F4.pic1.3.3.3" class="ltx_text ltx_font_italic">Effect:</span> quality-ranked retrieval under context budget.</span>
+</span></span></span></foreignobject></g></g><g stroke-width="0.9pt"><path style="fill:none" d="M 838.16 -71.85 L 237.31 -71.85" /><g stroke-dasharray="none" stroke-dashoffset="0.0pt" stroke-linejoin="miter" transform="matrix(-1.0 0.0 0.0 -1.0 237.31 -71.85)"><path d="M 9.26 0 C 8.12 0.26 3.12 1.71 0 3.29 L 0 -3.29 C 3.12 -1.71 8.12 -0.26 9.26 0 Z" /></g></g><g stroke-width="0.9pt"><path style="fill:none" d="M 1063.49 -71.85 L 462.65 -71.85" /><g stroke-dasharray="none" stroke-dashoffset="0.0pt" stroke-linejoin="miter" transform="matrix(-1.0 0.0 0.0 -1.0 462.65 -71.85)"><path d="M 9.26 0 C 8.12 0.26 3.12 1.71 0 3.29 L 0 -3.29 C 3.12 -1.71 8.12 -0.26 9.26 0 Z" /></g></g></g></svg>
