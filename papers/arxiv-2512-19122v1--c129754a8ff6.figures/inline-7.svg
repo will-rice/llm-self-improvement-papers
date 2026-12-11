@@ -1,0 +1,15 @@
+<svg id="A3.F9.pic1" class="ltx_picture" height="162.4" overflow="visible" version="1.1" viewbox="0 0 653.15 162.4" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,162.4) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 156.49 C 0 159.75 2.64 162.4 5.91 162.4 L 647.24 162.4 C 650.51 162.4 653.15 159.75 653.15 156.49 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 138.29 L 651.18 138.29 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 146.88)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A3.F9.pic1.1.1" class="ltx_p"><span id="A3.F9.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">System Prompt for Translator Model</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:7.89em;--ltx-fo-depth:0.25em;font-size:10pt;" height="112.7" overflow="visible" transform="matrix(1 0 0 -1 0 109.24)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F9.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A3.F9.pic1.2.1" class="ltx_p"><span id="A3.F9.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Translate the following Bangla Python Code Instruction to English and only return the
+<br class="ltx_break">English translation. Do not change the example function and parameter names and only
+<br class="ltx_break">update the function parameter types and return variable types of Example function
+<br class="ltx_break">prototype to actual python syntax based on the provided unit test. Do not give the full
+<br class="ltx_break">code implementation. Just give the updated prototype.
+<br class="ltx_break"></span></span>
+<span id="A3.F9.pic1.2.2" class="ltx_p"><span id="A3.F9.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use the following glossary for translation: {glossary}
+<br class="ltx_break"></span></span>
+<span id="A3.F9.pic1.2.3" class="ltx_p"><span id="A3.F9.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Unit Test: {test}</span></span>
+</span></span></span></foreignobject></g></g></svg>
