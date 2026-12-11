@@ -1,0 +1,30 @@
+<svg id="A1.SS7.SSS1.p2.pic1" class="ltx_picture" height="350.12" overflow="visible" version="1.1" viewbox="0 0 477.38 350.12" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,350.12) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 344.22 C 0 347.48 2.64 350.12 5.91 350.12 L 471.47 350.12 C 474.73 350.12 477.38 347.48 477.38 344.22 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 326.01 L 475.41 326.01 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.84 334.61)"><foreignobject style="--ltx-fo-width:32.36em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="447.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS7.SSS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.36em;">
+<span id="A1.SS7.SSS1.p2.pic1.1.1" class="ltx_p"><span id="A1.SS7.SSS1.p2.pic1.1.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#FFFFFF;">Reward Model Scoring for Heuristic Adherence</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.84 11.99)"><foreignobject style="--ltx-fo-width:45.01em;--ltx-fo-height:22.13em;--ltx-fo-depth:0.16em;font-size:10pt;" height="308.3" overflow="visible" transform="matrix(1 0 0 -1 0 306.15)" width="622.81"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS7.SSS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.01em;">
+<span id="A1.SS7.SSS1.p2.pic1.2.1" class="ltx_p"><span id="A1.SS7.SSS1.p2.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">[Model]
+<br class="ltx_break"><span id="A1.SS7.SSS1.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium">Skywork-Reward-V2-Llama-3.2-3B
+<br class="ltx_break">
+<br class="ltx_break"></span>[Input Format]
+<br class="ltx_break"><span id="A1.SS7.SSS1.p2.pic1.2.1.1.2" class="ltx_text ltx_font_medium">[User]:
+<br class="ltx_break">{question}
+<br class="ltx_break">
+<br class="ltx_break">Solve this problem using the following approach:
+<br class="ltx_break">&lt;heuristic&gt;
+<br class="ltx_break">{heuristic_description}
+<br class="ltx_break">&lt;/heuristic&gt;
+<br class="ltx_break">
+<br class="ltx_break">[Assistant]:
+<br class="ltx_break">{generated_reasoning_chain}
+<br class="ltx_break">
+<br class="ltx_break"></span>[Output]
+<br class="ltx_break"><span id="A1.SS7.SSS1.p2.pic1.2.1.1.3" class="ltx_text ltx_font_medium">Scalar reward score <math id="A1.SS7.SSS1.p2.pic1.m1" class="ltx_Math" alttext="\in\mathbb{R}" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">∈</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">ℝ</mi></mrow><annotation encoding="application/x-tex">\in\mathbb{R}</annotation></semantics></math>
+<br class="ltx_break">
+<br class="ltx_break"></span>[Selection]
+<br class="ltx_break"><span id="A1.SS7.SSS1.p2.pic1.2.1.1.4" class="ltx_text ltx_font_medium">For each (question, heuristic) pair with <math id="A1.SS7.SSS1.p2.pic1.m2" class="ltx_Math" alttext="k" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> candidate responses:
+<br class="ltx_break"> 1. Filter candidates by answer correctness via Math-Verify
+<br class="ltx_break"> 2. Score remaining candidates with reward model
+<br class="ltx_break"> 3. Select response with highest score as final heuristic-specific solution
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

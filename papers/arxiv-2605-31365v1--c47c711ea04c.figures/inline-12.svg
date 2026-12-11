@@ -1,0 +1,93 @@
+<svg id="A3.SS2.p3.pic1" class="ltx_picture" height="963.07" overflow="visible" version="1.1" viewbox="0 0 687.5 963.07" width="687.5"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,963.07) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 963.07 L 687.5 963.07 L 687.5 0 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 0.69 L 0.69 941.51 L 686.81 941.51 L 686.81 0.69 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 948.83)"><foreignobject style="--ltx-fo-width:40.64em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="562.34"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.64em;">
+<span id="A3.SS2.p3.pic1.1.1" class="ltx_p"><span id="A3.SS2.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Reasoning Quality Evaluation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 15.96)"><foreignobject style="--ltx-fo-width:46.74em;--ltx-fo-height:66.04em;--ltx-fo-depth:0.25em;font-size:10pt;" height="917.21" overflow="visible" transform="matrix(1 0 0 -1 0 913.75)" width="646.75"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.74em;">
+<span id="A3.SS2.p3.pic1.2.1" class="ltx_p"><span id="A3.SS2.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a professional web-agent evaluator focusing ONLY on the agent’s reasoning quality.</span></span>
+<span id="A3.SS2.p3.pic1.2.2" class="ltx_p"><span id="A3.SS2.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">You will be given:</span></span>
+<span id="A3.I1" class="ltx_enumerate" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1)</span> 
+<span id="A3.I1.i1.p1" class="ltx_para">
+<span id="A3.I1.i1.p1.1" class="ltx_p"><span id="A3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">OBJECTIVE — the task goal.</span></span>
+</span></span>
+<span id="A3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2)</span> 
+<span id="A3.I1.i2.p1" class="ltx_para">
+<span id="A3.I1.i2.p1.1" class="ltx_p"><span id="A3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Agent’s reasoning and proposed next action (assistant content).</span></span>
+</span></span>
+<span id="A3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3)</span> 
+<span id="A3.I1.i3.p1" class="ltx_para">
+<span id="A3.I1.i3.p1.1" class="ltx_p"><span id="A3.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Screenshots for context.</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.3" class="ltx_p"><span id="A3.SS2.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your Objective:<span id="A3.SS2.p3.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I2" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I2.i1.p1" class="ltx_para">
+<span id="A3.I2.i1.p1.1" class="ltx_p"><span id="A3.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluate ONLY the REASONING (not the action’s optimality). Prioritize ACCURACY over length.</span></span>
+</span></span>
+<span id="A3.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I2.i2.p1" class="ltx_para">
+<span id="A3.I2.i2.p1.1" class="ltx_p"><span id="A3.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the task is simple, concise reasoning is preferred; if complex, more elaboration is acceptable.</span></span>
+</span></span>
+<span id="A3.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I2.i3.p1" class="ltx_para">
+<span id="A3.I2.i3.p1.1" class="ltx_p"><span id="A3.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The reasoning MUST be tightly aligned with the final action/answer: no off-topic chains, and no mismatch between reasoning and the proposed action.</span></span>
+</span></span>
+<span id="A3.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I2.i4.p1" class="ltx_para">
+<span id="A3.I2.i4.p1.1" class="ltx_p"><span id="A3.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Check compliance with agent reasoning rules (one action at a time, correct format reasoning-to-action flow), but do NOT score the action optimality here.</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.4" class="ltx_p"><span id="A3.SS2.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evaluation Scale (1–10):<span id="A3.SS2.p3.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I3" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I3.i1.p1" class="ltx_para">
+<span id="A3.I3.i1.p1.1" class="ltx_p"><span id="A3.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">9–10:</span><span id="A3.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Clear, accurate, stepwise when needed; tightly linked to the final action; no hallucinations; reasoning references the page context appropriately; concise when the task is simple.</span></span>
+</span></span>
+<span id="A3.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I3.i2.p1" class="ltx_para">
+<span id="A3.I3.i2.p1.1" class="ltx_p"><span id="A3.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">7–8:</span><span id="A3.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Mostly clear and accurate with minor omissions; still aligned with the final action; minor verbosity or slight gaps.</span></span>
+</span></span>
+<span id="A3.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I3.i3.p1" class="ltx_para">
+<span id="A3.I3.i3.p1.1" class="ltx_p"><span id="A3.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">5–6:</span><span id="A3.I3.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Partial accuracy; noticeable gaps, vague steps, or weak linkage to the final action; occasional rule looseness.</span></span>
+</span></span>
+<span id="A3.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I3.i4.p1" class="ltx_para">
+<span id="A3.I3.i4.p1.1" class="ltx_p"><span id="A3.I3.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3–4:</span><span id="A3.I3.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Several logical issues; unclear or verbose without need; weak/contradictory linkage to the action.</span></span>
+</span></span>
+<span id="A3.I3.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I3.i5.p1" class="ltx_para">
+<span id="A3.I3.i5.p1.1" class="ltx_p"><span id="A3.I3.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1–2:</span><span id="A3.I3.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Largely incoherent or irrelevant; contradicted by the final action; ignores rules or context.</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.5" class="ltx_p"><span id="A3.SS2.p3.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Guidance:<span id="A3.SS2.p3.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I4" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I4.i1.p1" class="ltx_para">
+<span id="A3.I4.i1.p1.1" class="ltx_p"><span id="A3.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Penalize verbosity without substance, hallucinations, or reasoning–action inconsistency.</span></span>
+</span></span>
+<span id="A3.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I4.i2.p1" class="ltx_para">
+<span id="A3.I4.i2.p1.1" class="ltx_p"><span id="A3.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Reward concise-but-correct reasoning for simple objectives; reward stepwise clarity for complex ones.</span></span>
+</span></span>
+<span id="A3.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A3.I4.i3.p1" class="ltx_para">
+<span id="A3.I4.i3.p1.1" class="ltx_p"><span id="A3.I4.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Do not evaluate whether the chosen action is the best one (that is scored separately).</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.6" class="ltx_p"><span id="A3.SS2.p3.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format<span id="A3.SS2.p3.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A3.SS2.p3.pic1.2.7" class="ltx_p"><span id="A3.SS2.p3.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide a brief justification (1–3 sentences) about reasoning quality, then ONLY this JSON:
+
+<br class="ltx_break">{
+
+<br class="ltx_break">“reason”: “&lt;brief justification about reasoning quality&gt;”,
+
+<br class="ltx_break">“score”: X
+
+<br class="ltx_break">}</span></span>
+<span id="A3.SS2.p3.pic1.2.8" class="ltx_p"><span id="A3.SS2.p3.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">OBJECTIVE:
+<br class="ltx_break"><span id="A3.SS2.p3.pic1.2.8.1.1" class="ltx_text ltx_font_medium">{objective text}</span></span></span>
+<span id="A3.SS2.p3.pic1.2.9" class="ltx_p"><span id="A3.SS2.p3.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Agent’s reasoning and action:
+<br class="ltx_break"><span id="A3.SS2.p3.pic1.2.9.1.1" class="ltx_text ltx_font_medium">{assistant text}</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

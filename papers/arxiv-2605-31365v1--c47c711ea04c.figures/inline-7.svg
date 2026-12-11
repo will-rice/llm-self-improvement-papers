@@ -1,0 +1,74 @@
+<svg id="A1.SS5.p9.pic1" class="ltx_picture" height="710.7" overflow="visible" version="1.1" viewbox="0 0 687.5 710.7" width="687.5"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,710.7) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 710.7 L 687.5 710.7 L 687.5 0 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 0.69 L 0.69 689.14 L 686.81 689.14 L 686.81 0.69 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 696.46)"><foreignobject style="--ltx-fo-width:40.64em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="562.34"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS5.p9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.64em;">
+<span id="A1.SS5.p9.pic1.1.1" class="ltx_p"><span id="A1.SS5.p9.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for Page QA Construction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 15.58)"><foreignobject style="--ltx-fo-width:46.74em;--ltx-fo-height:47.83em;--ltx-fo-depth:0.22em;font-size:10pt;" height="664.84" overflow="visible" transform="matrix(1 0 0 -1 0 661.76)" width="646.75"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS5.p9.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.74em;">
+<span id="A1.SS5.p9.pic1.2.1" class="ltx_p"><span id="A1.SS5.p9.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a useful task generation assistant. I will provide you with a screenshot of a web page and you will generate a question and answer pair based on the content of this screenshot.
+<br class="ltx_break"></span></span>
+<span id="A1.SS5.p9.pic1.2.2" class="ltx_p"><span id="A1.SS5.p9.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Questions<span id="A1.SS5.p9.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> must strictly align with the content of the image and relate directly to it. Do not generate questions about elements outside the image.</span></span></span>
+<span id="A1.SS5.p9.pic1.2.3" class="ltx_p"><span id="A1.SS5.p9.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answers<span id="A1.SS5.p9.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> to the questions must be strictly derived from the visual information provided in the image. You can’t fabricate the answer yourself.</span></span></span>
+<span id="A1.SS5.p9.pic1.2.4" class="ltx_p"><span id="A1.SS5.p9.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">The generated answer should be concise and direct. It should not be a long text answer. It is best to provide a brief answer with numbers or a price range.
+<br class="ltx_break"></span></span>
+<span id="A1.SS5.p9.pic1.2.5" class="ltx_p"><span id="A1.SS5.p9.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 1:<span id="A1.SS5.p9.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I12" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I12.i1.p1" class="ltx_para">
+<span id="A1.I12.i1.p1.1" class="ltx_p"><span id="A1.I12.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: What is the price range of the products on the first line?</span></span>
+</span></span>
+<span id="A1.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I12.i2.p1" class="ltx_para">
+<span id="A1.I12.i2.p1.1" class="ltx_p"><span id="A1.I12.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer: $1.00 – $600.00</span></span>
+</span></span>
+</span>
+<span id="A1.SS5.p9.pic1.2.6" class="ltx_p"><span id="A1.SS5.p9.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 2:<span id="A1.SS5.p9.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I13" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I13.i1.p1" class="ltx_para">
+<span id="A1.I13.i1.p1.1" class="ltx_p"><span id="A1.I13.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: Tell me the price of the yellow item in the first row.</span></span>
+</span></span>
+<span id="A1.I13.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I13.i2.p1" class="ltx_para">
+<span id="A1.I13.i2.p1.1" class="ltx_p"><span id="A1.I13.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer: $10.00</span></span>
+</span></span>
+</span>
+<span id="A1.SS5.p9.pic1.2.7" class="ltx_p"><span id="A1.SS5.p9.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 3:<span id="A1.SS5.p9.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I14" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I14.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i1.p1" class="ltx_para">
+<span id="A1.I14.i1.p1.1" class="ltx_p"><span id="A1.I14.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: What is the length of the product in inches?</span></span>
+</span></span>
+<span id="A1.I14.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I14.i2.p1" class="ltx_para">
+<span id="A1.I14.i2.p1.1" class="ltx_p"><span id="A1.I14.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer: 40.00</span></span>
+</span></span>
+</span>
+<span id="A1.SS5.p9.pic1.2.8" class="ltx_p"><span id="A1.SS5.p9.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 4:<span id="A1.SS5.p9.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I15" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I15.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I15.i1.p1" class="ltx_para">
+<span id="A1.I15.i1.p1.1" class="ltx_p"><span id="A1.I15.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: What is the price of the darkest product in this page?</span></span>
+</span></span>
+<span id="A1.I15.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I15.i2.p1" class="ltx_para">
+<span id="A1.I15.i2.p1.1" class="ltx_p"><span id="A1.I15.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer: $12.00</span></span>
+</span></span>
+</span>
+<span id="A1.SS5.p9.pic1.2.9" class="ltx_p"><span id="A1.SS5.p9.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 5:<span id="A1.SS5.p9.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A1.I16" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I16.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I16.i1.p1" class="ltx_para">
+<span id="A1.I16.i1.p1.1" class="ltx_p"><span id="A1.I16.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: Tell me the price of the product with owl in the page.</span></span>
+</span></span>
+<span id="A1.I16.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I16.i2.p1" class="ltx_para">
+<span id="A1.I16.i2.p1.1" class="ltx_p"><span id="A1.I16.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer: $45.00</span></span>
+</span></span>
+</span>
+<span id="A1.SS5.p9.pic1.2.10" class="ltx_p"><span id="A1.SS5.p9.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">IMPORTANT:<span id="A1.SS5.p9.pic1.2.10.1.1" class="ltx_text ltx_font_medium"> Only one question–answer pair can be generated at a time. The generated pair must be relevant to the given image, and the answer should be short and meaningful.
+<br class="ltx_break"></span></span></span>
+<span id="A1.SS5.p9.pic1.2.11" class="ltx_p"><span id="A1.SS5.p9.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">You should follow the output format exactly, with nothing else:</span></span>
+<span id="A1.SS5.p9.pic1.2.12" class="ltx_p"><span id="A1.SS5.p9.pic1.2.12.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Question: &lt;Your generated task&gt;<span id="A1.SS5.p9.pic1.2.12.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS5.p9.pic1.2.13" class="ltx_p"><span id="A1.SS5.p9.pic1.2.13.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Answer: &lt;Your generated answer of the question&gt;<span id="A1.SS5.p9.pic1.2.13.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

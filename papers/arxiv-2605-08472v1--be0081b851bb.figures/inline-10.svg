@@ -1,0 +1,44 @@
+<svg id="A1.SS7.SSS1.p1.pic1" class="ltx_picture" height="831" overflow="visible" version="1.1" viewbox="0 0 477.38 831" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,831) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 825.1 C 0 828.36 2.64 831 5.91 831 L 471.47 831 C 474.73 831 477.38 828.36 477.38 825.1 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 790.29 L 475.41 790.29 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.84 798.89)"><foreignobject style="--ltx-fo-width:32.36em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="28.9" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="447.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS7.SSS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.36em;">
+<span id="A1.SS7.SSS1.p1.pic1.1.1" class="ltx_p"><span id="A1.SS7.SSS1.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for <span id="A1.SS7.SSS1.p1.pic1.1.1.1.1" class="ltx_text ltx_font_italic">heuristic-specific data generation</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.84 11.99)"><foreignobject style="--ltx-fo-width:45.01em;--ltx-fo-height:55.68em;--ltx-fo-depth:0.16em;font-size:10pt;" height="772.58" overflow="visible" transform="matrix(1 0 0 -1 0 770.43)" width="622.81"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS7.SSS1.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.01em;">
+<span id="A1.SS7.SSS1.p1.pic1.2.1" class="ltx_p"><span id="A1.SS7.SSS1.p1.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:70%;--ltx-fg-color:#000000;">System:<span id="A1.SS7.SSS1.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You are a helpful assistant that generates the reasoning chain by strictly following the heuristic instructions to answer the given question. There should be no mention of you being instructed to follow the heuristic instructions in your generated reasoning chain. YOU WILL NOT MENTION OR REFER TO THE HEURISTIC INSTRUCTIONS IN YOUR GENERATED REASONING CHAIN.
+<br class="ltx_break">
+<br class="ltx_break"></span>[Few-shot example 1]
+<br class="ltx_break">User:<span id="A1.SS7.SSS1.p1.pic1.2.1.1.2" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">&lt;question&gt;
+<br class="ltx_break">{question_1}. provide your final answer inside \boxed{} notation
+<br class="ltx_break">&lt;/question&gt;
+<br class="ltx_break">&lt;heuristic_instructions&gt;
+<br class="ltx_break">{heuristic_description}
+<br class="ltx_break">&lt;/heuristic_instructions&gt;
+<br class="ltx_break">Only output the reasoning chain. No other comments or references to the heuristic instructions in your output!
+<br class="ltx_break">
+<br class="ltx_break"></span>Assistant:<span id="A1.SS7.SSS1.p1.pic1.2.1.1.3" class="ltx_text ltx_font_medium"> {example_reasoning_chain_1}
+<br class="ltx_break">
+<br class="ltx_break"></span>[Few-shot example 2]
+<br class="ltx_break">User:<span id="A1.SS7.SSS1.p1.pic1.2.1.1.4" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">&lt;question&gt;
+<br class="ltx_break">{question_2}. provide your final answer inside \boxed{} notation
+<br class="ltx_break">&lt;/question&gt;
+<br class="ltx_break">&lt;heuristic_instructions&gt;
+<br class="ltx_break">{heuristic_description}
+<br class="ltx_break">&lt;/heuristic_instructions&gt;
+<br class="ltx_break">Only output the reasoning chain. No other comments or references to the heuristic instructions in your output!
+<br class="ltx_break">
+<br class="ltx_break"></span>Assistant:<span id="A1.SS7.SSS1.p1.pic1.2.1.1.5" class="ltx_text ltx_font_medium"> {example_reasoning_chain_2}
+<br class="ltx_break">
+<br class="ltx_break"><span id="A1.SS7.SSS1.p1.pic1.2.1.1.5.1" class="ltx_text ltx_font_italic">... (2 more few-shot examples) ...
+<br class="ltx_break">
+<br class="ltx_break"></span></span>[Target generation]
+<br class="ltx_break">User:<span id="A1.SS7.SSS1.p1.pic1.2.1.1.6" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">&lt;question&gt;
+<br class="ltx_break">{target_question}. provide your final answer inside \boxed{} notation
+<br class="ltx_break">&lt;/question&gt;
+<br class="ltx_break">&lt;heuristic_instructions&gt;
+<br class="ltx_break">{heuristic_description}
+<br class="ltx_break">&lt;/heuristic_instructions&gt;
+<br class="ltx_break">Only output the reasoning chain. No other comments or references to the heuristic instructions in your output!
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
