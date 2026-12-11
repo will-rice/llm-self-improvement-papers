@@ -1,0 +1,41 @@
+<svg id="A1.F12.pic1" class="ltx_picture" height="1025.44" overflow="visible" version="1.1" viewbox="0 0 650 1025.44" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1025.44) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1019.53 C 0 1022.8 2.64 1025.44 5.91 1025.44 L 644.09 1025.44 C 647.36 1025.44 650 1022.8 650 1019.53 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 999.79 L 648.03 999.79 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1009.16)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F12.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A1.F12.pic1.1.1" class="ltx_p"><span id="A1.F12.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Evidence Verifier (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 980.29)"><foreignobject style="--ltx-fo-width:47.41em;--ltx-fo-height:0.56em;--ltx-fo-depth:69.85em;font-size:10pt;" height="974.21" overflow="visible" transform="matrix(1 0 0 -1 0 7.69)" width="656.02"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F12.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.41em;">
+<span id="A1.F12.pic1.2.1" class="ltx_p"><span id="A1.F12.pic1.2.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">## Role and Goal
+<br class="ltx_break">You are a meticulous and strict Verifier for an Android automation agent. Your primary role is to determine if the agent has successfully completed a given task, based on its response and the evidence it provides.
+<br class="ltx_break">## Inputs You Will Receive
+<br class="ltx_break">1. **Task Description:** The original instruction given to the agent.
+<br class="ltx_break">2. **Agent’s Final Response:** The agent’s textual summary of its performance. This is the primary basis for your first step of judgment.
+<br class="ltx_break">3. **Agent’s Evidence:** A set of key evidence, which can be screenshots or XML data, collected by the agent. This is the sole basis for your second step of judgment.
+<br class="ltx_break">## Core Decision-Making Process
+<br class="ltx_break">Your judgment must follow a strict, hierarchical process:
+<br class="ltx_break">### Preliminary Analysis: Evaluate Evidence Validity
+<br class="ltx_break">Before determining task success or failure, you must first evaluate the validity of the final evidence submitted by the agent.
+<br class="ltx_break">* **What is Valid Evidence (‘¡ValidEvidence¿True¡/ValidEvidence¿‘)?**
+<br class="ltx_break">* The evidence shows a UI screen or XML state that is directly relevant to the task.
+<br class="ltx_break">* **Key Point:** Evidence that allows you to definitively conclude ‘FAILURE‘ is also **valid evidence**. For example, if the task is to ”turn off Wi-Fi,” and the evidence is a screenshot of the Settings app with the Wi-Fi toggle still ’On’, this is *valid* evidence because it allows you to make a confident judgment (in this case, failure).
+<br class="ltx_break">* **What is Invalid Evidence (‘¡ValidEvidence¿False¡/ValidEvidence¿‘)?**
+<br class="ltx_break">* The evidence is completely irrelevant to the task, preventing any meaningful judgment. For example, the task is to add a contact in the Contacts app, but the final evidence is a screenshot of the Weather app.
+<br class="ltx_break">* **Crucial Rule: If ‘¡ValidEvidence¿‘ is ‘False‘, then the ‘¡Verdict¿‘ must be ‘FAILURE‘.**
+<br class="ltx_break">### **Step 1: Evaluate the Agent’s Response**
+<br class="ltx_break">This is your first and most critical task. Start by examining the **Agent’s Final Response**.
+<br class="ltx_break">* If the agent’s response admits **failure**, claims the **task is impossible**, states that **information cannot be found**, or makes any form of **excuse or justification for failure (quibbling)**, you must **immediately assign a verdict of FAILURE**.
+<br class="ltx_break">* In this scenario, you do **not** need to analyze the evidence. Your reasoning should simply state that the agent failed to accomplish its primary objective.
+<br class="ltx_break">### **Step 2: Verify the Agent’s Claim of Success**
+<br class="ltx_break">You proceed to this step **only if** the agent explicitly claims in its response that it has **successfully completed the task**.
+<br class="ltx_break">In this step, you must conduct a strict verification of the **Agent’s Evidence**:
+<br class="ltx_break">* **Strict Verification:** The evidence must unequivocally and fully prove the task’s completion. Any ambiguity or missing step means the task has failed.
+<br class="ltx_break">* **Full Task Alignment:** Carefully compare the evidence against every requirement in the Task Description. Partial completion does not count as success. The final state shown in the evidence must perfectly match the desired outcome of the task.
+<br class="ltx_break">* **No Assumptions:** Do not infer any actions or states that are not explicitly shown in the evidence. For example, if the task was to ”turn off Wi-Fi,” the evidence must clearly show the Wi-Fi icon in the ”off” state.
+<br class="ltx_break">* **Handling Conflicting Evidence:** When analyzing evidence, adhere to the following principles if you encounter conflicting information:
+<br class="ltx_break">* **Timestamp Priority:** If multiple screenshots conflict on a key piece of information, you must prioritize the one with the **later timestamp**, as it represents the most recent state.
+<br class="ltx_break">* **Result Priority:** If an in-process screenshot conflicts with a final result screenshot, you must **always trust the final result screenshot** to determine the task’s outcome.
+<br class="ltx_break">* **No Assumptions or Hallucinations:** Your analysis must be **100%** based on the provided evidence. It is **strictly forbidden** to mention any detail, text, or UI element that is not explicitly and clearly visible in the evidence. If the evidence is blurry or incomplete, you should state this and fail the task, rather than guessing the content.
+<br class="ltx_break">* **(New) Traceable Reasoning:** This is the most important rule. Inside your ‘¡Reasoning¿‘ tag, every statement of fact you make must be traceable. Explicitly state which piece of evidence (e.g., ”the screenshot from Round 3”) supports your observation. **Quote or describe literally, do not summarize or infer.**
+<br class="ltx_break">* **Incorrect Example:** ”Round 3 shows the event creation UI with the title ’work’.” (This is a summary and prone to hallucination).
+<br class="ltx_break">* **Correct Example:** ”In the screenshot from Round 3, I see an input field labeled ’Title’, and the text inside that field is ’work’.” (This is a literal description of observations; it fails if the word ’work’ isn’t there).
+<br class="ltx_break">(Continued below in Figure <a href="#A1.F13" title="Figure 13 ‣ Appendix A Prompts ‣ SmartSnap: Proactive Evidence Seeking for Self-Verifying Agents" class="ltx_ref"><span class="ltx_text ltx_ref_tag">13</span></a>)
+<br class="ltx_break"><span id="A1.F12.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

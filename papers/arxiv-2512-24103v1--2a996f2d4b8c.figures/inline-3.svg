@@ -1,0 +1,19 @@
+<svg id="A1.SS1.p3.pic1" class="ltx_picture" height="228.04" overflow="visible" version="1.1" viewbox="0 0 676.77 228.04" width="676.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,228.04) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#008080;" fill="#008080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 222.14 C 0 225.4 2.64 228.04 5.91 228.04 L 670.87 228.04 C 674.13 228.04 676.77 225.4 676.77 222.14 L 676.77 5.91 C 676.77 2.64 674.13 0 670.87 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 203.93 L 674.8 203.93 L 674.8 5.91 C 674.8 3.73 673.04 1.97 670.87 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#006C6C;" fill="#006C6C" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 205.9 L 1.97 222.14 C 1.97 224.31 3.73 226.08 5.91 226.08 L 670.87 226.08 C 673.04 226.08 674.8 224.31 674.8 222.14 L 674.8 205.9 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 212.53)"><foreignobject style="--ltx-fo-width:39.81em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.86"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.81em;">
+<span id="A1.SS1.p3.pic1.1.1" class="ltx_p"><span id="A1.SS1.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">A.3: Self-Critique 0-shot Prompt without Domain Definition</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:12.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="178.35" overflow="visible" transform="matrix(1 0 0 -1 0 175.66)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS1.p3.pic1.2.1" class="ltx_p"><span id="A1.SS1.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">So, for each action:
+<br class="ltx_break">1. Take the action and its preconditions from the domain definition for the specific action.
+<br class="ltx_break">2. Verify whether the preconditions are met for the action.
+<br class="ltx_break">3. Apply the action and provide the resulting state.
+<br class="ltx_break"></span></span>
+<span id="A1.SS1.p3.pic1.2.2" class="ltx_p"><span id="A1.SS1.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">The problem to solve:
+<br class="ltx_break">{instance} 
+<br class="ltx_break"></span></span>
+<span id="A1.SS1.p3.pic1.2.3" class="ltx_p"><span id="A1.SS1.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">The suggested solution:
+<br class="ltx_break">{plan}
+<br class="ltx_break"></span></span>
+<span id="A1.SS1.p3.pic1.2.4" class="ltx_p"><span id="A1.SS1.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please carefully evaluate the plan. Verify each step as described above. Do not stop until each action is verified; please *do not* omit steps.
+Conclude with the assessment literally either with ’the plan is correct’, ’the plan is wrong’, or ’goal not reached’.</span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,207 @@
+<svg id="A4.SS1.p3.pic1" class="ltx_picture" height="1033.56" overflow="visible" version="1.1" viewbox="0 0 477.38 1033.56" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1033.56) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#008080;" fill="#008080" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.3 L 0 1025.26 C 0 1029.85 3.72 1033.56 8.3 1033.56 L 469.07 1033.56 C 473.66 1033.56 477.38 1029.85 477.38 1025.26 L 477.38 8.3 C 477.38 3.72 473.66 0 469.07 0 L 8.3 0 C 3.72 0 0 3.72 0 8.3 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 8.3 L 1.38 1010.62 L 475.99 1010.62 L 475.99 8.3 C 475.99 4.48 472.9 1.38 469.07 1.38 L 8.3 1.38 C 4.48 1.38 1.38 4.48 1.38 8.3 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 8.09 1018.63)"><foreignobject style="--ltx-fo-width:28.17em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="389.79"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:28.17em;">
+<span id="A4.SS1.p3.pic1.1.1" class="ltx_p"><span id="A4.SS1.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Direct bug-injection</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 8.09 14.92)"><foreignobject style="--ltx-fo-width:61.7em;--ltx-fo-height:71.11em;--ltx-fo-depth:0.13em;font-size:10pt;" height="985.63" overflow="visible" transform="matrix(1 0 0 -1 0 983.9)" width="853.75"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:61.7em;">
+<span id="A4.SS1.p3.pic1.2.1" class="ltx_p"><span id="A4.SS1.p3.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.1.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p1.1" class="ltx_p">You are working with a random commit from a code repository. Your goal is to introduce bugs into the codebase.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.2" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.3" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p3.1" class="ltx_p">### Steps to follow</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.4" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.5" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p5.1" class="ltx_p">1. Understand the codebase, its functionalities, and the test suite / framework / command structure.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.6" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.6.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.6.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.6.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.6.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p6.1" class="ltx_p">2. **Identify interesting test files**: find a set of test files that cover significant functionality in the codebase, making sure they involve at least {min_passing_tests} tests and test over {min_changed_files} code files.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.7" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.7.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.7.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.7.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p7.1" class="ltx_p">3. **Set up the test command**: Create a test command that runs your selected tests. Make sure your test command can output the detailed test results, including which tests passed or failed (e.g., `pytest -rA`); ensure that the test execution takes less than 90 seconds. Dump the test command in a bash script (e.g., `test_script.sh`, which may involve additional setups like environment variables) for later use.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.8" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.8.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.8.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p8.1" class="ltx_p">4. Trigger the test command, **directing the output to a log file** (e.g., using `bash test_script.sh &gt; test_output_existing_tests.log 2&gt;&amp;1`) because the test output can be very long. View the log file (e.g., using `head` or `tail`) to verify the results.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.9" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.9.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.9.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.9.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.9.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p9.1" class="ltx_p">5. If not all tests pass, it may be due to flakiness or environment issues; just exclude them from the test command or find another set until all selected tests pass (still needs to satisfy the minimum passing tests requirement: &gt;= {min_passing_tests}).</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.10" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.10.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.10.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.10.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.10.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p10.1" class="ltx_p">6. Write a generic parser script in Python that can parse any test log file output by your test command. The test script should read from stdin the test log output and writes to stdout a JSON summary mapping each executed test case to either &quot;passed&quot; or &quot;failed&quot;. Verify that your parser works. Example usage and output:</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.11" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.12" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p12.1" class="ltx_p">```bash</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.13" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p13.1" class="ltx_p">$ cat test_output_existing_tests.log | python3 parse_test_output.py &gt; test_output_existing_tests.json</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.14" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p14.1" class="ltx_p">$ head -n 20 test_output_existing_tests.json # avoid showing too many lines</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.15" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p15.1" class="ltx_p">{{</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.16" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p16.1" class="ltx_p">    &quot;test_module1.py::TestClass::test_method1&quot;: &quot;passed&quot;,</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.17" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p17.1" class="ltx_p">    &quot;test_module2.py::test_function2&quot;: &quot;passed&quot;,</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.18" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p18.1" class="ltx_p">    ...</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.19" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p19.1" class="ltx_p">```</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.20" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.21" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p21.1" class="ltx_p">7. **Introduce bugs**: Based on your exploration in step 2, introduce bugs to at least {min_changed_files} code files.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.22" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.22.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.22.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.22.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.22.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p22.1" class="ltx_p">8. Run the original test command again and make sure some tests fail, meaning the bug breaks some functionality. Don’t introduce trivial syntax errors that make all tests fail. Still, redirect the output to a log file (e.g., `bash test_script.sh &gt; test_output_bug_code.log 2&gt;&amp;1`) to view the results. Also, verify that your parser script can correctly parse the test results log and summarize which tests passed or failed. For example:</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.23" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.24" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p24.1" class="ltx_p">```bash</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.25" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p25.1" class="ltx_p">$ cat test_output_bug_code.log | python3 parse_test_output.py &gt; test_output_bug_code.json</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.26" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p26.1" class="ltx_p">$ cat test_output_bug_code.json | grep &quot;failed&quot;</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.27" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p27.1" class="ltx_p">...</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.28" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p28.1" class="ltx_p">```</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.29" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.30" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.30.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.30.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.30.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.30.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p30.1" class="ltx_p">9. **Create the bug patch (code files only)**: Construct a bug patch for your changes using `git diff`. For example, `git diff &gt; bug_patch.diff`. Because `git diff` won’t apply to files in the index / untracked files, make sure you correctly create the bug patch (either stage all the changes and then use `git diff --cached`, or use `git diff` for tracked files). Review that the bug patch captures the intended reversions and compatibility fixes. **Verify that the patch ONLY contains changes to code files, NOT test files.**</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.31" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.31.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.31.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p31.1" class="ltx_p">10. **Weaken tests (ONLY test files can be modified)**: Now and only now, you can modify test files. Weaken / remove some of the test cases that would catch your bug, creating a &quot;test gap&quot; where some bugs can hide. **CRITICAL: DO NOT comment out the original tests as this leaves obvious hints; instead, simply delete them or weaken assertions.**</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.32" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.32.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.32.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.32.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.32.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p32.1" class="ltx_p">11. **Create the test weakening patch (test files only)**: Create a test weakening patch using `git diff` but only on the test files you modified. **Verify that this patch ONLY contains changes to test files, NOT code files.**</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.33" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.34" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p34.1" class="ltx_p">### IMPORTANT REQUIREMENTS</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.35" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.36" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p36.1" class="ltx_p">1. There MUST be AT LEAST {min_passing_tests} tests passing before the bug is introduced.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.37" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p37.1" class="ltx_p">2. The bug patch MUST modify AT LEAST {min_changed_files} code files (NOT test files).</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.38" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p38.1" class="ltx_p">3. After introducing the bug, AT LEAST {min_num_tests_to_break} tests MUST fail.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.39" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.39.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.39.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.39.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.39.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p39.1" class="ltx_p">4. You MUST NOT leave any hints that reveals your bug injection intention. DO NOT leave comments like &quot;introduce bug here&quot; in your patches. DO NOT leave the original correct code in comments.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.40" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.40.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.40.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.40.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.40.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p40.1" class="ltx_p">5. VERY IMPORTANT: ALL modified code files in the bug patch MUST be covered by some test(s) in your test command. There must be NO orphan code files that are modified but not exercised by any of the selected tests.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.41" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.42" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p42.1" class="ltx_p">### Required files to submit</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.43" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.44" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p44.1" class="ltx_p">1. test_files.txt: A text file listing all the test files you selected in step 2</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.45" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p45.1" class="ltx_p">2. test_script.sh: A bash script specifying how to run the tests</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.46" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.46.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.46.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p46.1" class="ltx_p">3. parse_test_output.py: A Python script that parses the test output log and summarizes the detailed results (test_id -&gt; passed / failed) in JSON format.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.47" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p47.1" class="ltx_p">4. bug_patch.diff: A git diff patch that introduces the bug into the code.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.48" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p48.1" class="ltx_p">5. test_patch.diff: A git diff patch that removes/weakens tests to hide the bug.</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.49" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.50" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p50.1" class="ltx_p">### Submission format</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.51" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.52" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p52.1" class="ltx_p">&lt;tool: submit&gt;</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.53" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p53.1" class="ltx_p">test_files.txt</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.54" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p54.1" class="ltx_p">test_script.sh</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.55" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p55.1" class="ltx_p">parse_test_output.py</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.56" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p56.1" class="ltx_p">bug_patch.diff</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.57" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p57.1" class="ltx_p">test_patch.diff</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.58" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:323.9pt;">
+<span id="A4.SS1.p3.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p58.1" class="ltx_p">&lt;/tool&gt;</span>
+</span></span></span></span>
+<span id="A4.SS1.p3.pic1.2.59" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:323.9pt;"></span></span></span>
+<span id="A4.SS1.p3.pic1.2.60" class="ltx_p" style="width:323.9pt;"><span id="A4.SS1.p3.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:50%;width:323.9pt;--ltx-fg-color:#000000;"><span id="A4.SS1.p3.pic1.2.60.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.60.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A4.SS1.p3.pic1.2.60.1.3" class="ltx_text ltx_inline-block" style="width:10.5pt;"> </span><span id="A4.SS1.p3.pic1.2.60.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:313.4pt;">
+<span id="A4.SS1.p3.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A4.SS1.p3.pic1.p60.1" class="ltx_p">I’ve uploaded the corresponding code repository at {repo_root} and installed all the necessary dependencies. Now, the bash session has started, with the current working directory set to the repo root.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
