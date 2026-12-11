@@ -1,0 +1,38 @@
+<svg id="A1.F8.pic1" class="ltx_picture" height="657.07" overflow="visible" version="1.1" viewbox="0 0 653.15 657.07" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,657.07) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 651.16 C 0 654.42 2.64 657.07 5.91 657.07 L 647.24 657.07 C 650.51 657.07 653.15 654.42 653.15 651.16 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 632.96 L 651.18 632.96 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 641.55)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F8.pic1.1.1" class="ltx_p"><span id="A1.F8.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Self-Critique Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:43.89em;--ltx-fo-depth:0em;font-size:10pt;" height="607.37" overflow="visible" transform="matrix(1 0 0 -1 0 607.37)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.F8.pic1.2.1" class="ltx_p"><span id="A1.F8.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Critique-Task ## 
+<br class="ltx_break">Main Question: {question}
+<br class="ltx_break">Below is a list of previously generated subquestions and their intermediate answers, created as part of a multi-step reasoning process to answer the main question.
+<br class="ltx_break">Your task is to evaluate whether the information in the current subquestion is necessary and contributes incrementally towards solving the main question.
+<br class="ltx_break">
+<br class="ltx_break">Previously generated subquestions and answers:
+<br class="ltx_break">{previous subquestions}
+
+<br class="ltx_break">
+<br class="ltx_break">Current subquestion and answer candidate:
+<br class="ltx_break">{subquestion and intermediate answer }
+<br class="ltx_break">
+<br class="ltx_break">Instruction:
+<br class="ltx_break">- Step 1: Check for Redundancy. Check if the current subquestion or answer repeats information already provided in previous subquestions. If it does, return ’flag = False’ as this information is redundant.
+<br class="ltx_break">- Step 2: Assess Relevance. If the information is not a duplicate, analyze its relevance to the main question. Determine whether it provides new, relevant information that helps move closer to solving the main question, even if it only provides indirect context or background.
+<br class="ltx_break">Note that information does not need to directly answer the main question to be considered relevant; it can also support understanding or provide necessary context. Mark it as ’flag = True’.
+<br class="ltx_break">- Step 3: Based on your analysis, provide a final judgment in the following format:
+<br class="ltx_break"></span></span>
+<span id="A1.F8.pic1.2.2" class="ltx_p"><span id="A1.F8.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">**Final Judgment**: [flag = True or flag = False]
+<br class="ltx_break"></span></span>
+<span id="A1.F8.pic1.2.3" class="ltx_p"><span id="A1.F8.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Examples:
+<br class="ltx_break">
+<br class="ltx_break">Main Question: “Who lived longer, Muhammad Ali or Alan Turing?”
+<br class="ltx_break">• Follow up: “How old was Muhammad Ali when he died?” (Flag = True, relevant for lifespan comparison.)
+<br class="ltx_break">• Follow up: “How old was Alan Turing when he died?” (Flag = True, completes lifespan comparison.)
+<br class="ltx_break">• Redundant Example: “How old was Muhammad Ali when he passed?” (Flag = False, redundant with earlier subquestion.)
+<br class="ltx_break">Main Question: “Are both the directors of Jaws and Casino Royale from the same country?”
+<br class="ltx_break">• Follow up: “Who directed Jaws?” (Flag = True, needed for director identification.)
+<br class="ltx_break">• Follow up: “Where is Steven Spielberg from?” (Flag = True, relevant to nationality check.)
+<br class="ltx_break">• Irrelevant Example: “What is Steven Spielberg’s favorite genre?” (Flag = False, not relevant to nationality.)
+<br class="ltx_break">
+<br class="ltx_break">Reminder: Use “flag = True” for any subquestion that provides useful information or context toward solving the main question, even if indirectly. Set “flag = False” only if it is redundant or entirely irrelevant.</span></span>
+</span></span></span></foreignobject></g></g></svg>

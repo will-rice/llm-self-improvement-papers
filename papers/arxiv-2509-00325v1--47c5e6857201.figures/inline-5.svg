@@ -1,0 +1,80 @@
+<svg id="A10.F8.pic1" class="ltx_picture" height="1307.83" overflow="visible" version="1.1" viewbox="0 0 653.15 1307.83" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1307.83) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1301.92 C 0 1305.19 2.64 1307.83 5.91 1307.83 L 647.24 1307.83 C 650.51 1307.83 653.15 1305.19 653.15 1301.92 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1283.87 L 651.18 1283.87 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1292.47)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.68em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.15" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A10.F8.pic1.1.1" class="ltx_p"><span id="A10.F8.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">PrivacyQA GIER Revision Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:90.69em;--ltx-fo-depth:0.25em;font-size:10pt;" height="1258.3" overflow="visible" transform="matrix(1 0 0 -1 0 1254.84)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A10.F8.pic1.2.1" class="ltx_p"><span id="A10.F8.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Context<span id="A10.F8.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.2" class="ltx_p"><span id="A10.F8.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">You previously determined if a question is answerable based on a privacy policy, and selected a group of relevant sentences when the question was answerable.
+
+<br class="ltx_break"></span></span>
+<span id="A10.F8.pic1.2.3" class="ltx_p"><span id="A10.F8.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task<span id="A10.F8.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.4" class="ltx_p"><span id="A10.F8.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Perform gap analysis and revise decision and/or selection.
+
+<br class="ltx_break"></span></span>
+<span id="A10.F8.pic1.2.5" class="ltx_p"><span id="A10.F8.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input<span id="A10.F8.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.6" class="ltx_p"><span id="A10.F8.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Privacy Policy Text:<span id="A10.F8.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.7" class="ltx_p"><span id="A10.F8.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Below is a JSON object containing a list of items. Each item is a sentence from the privacy policy and contains an <code id="A10.F8.pic1.2.7.1.1" class="ltx_verbatim ltx_font_typewriter">id</code> (the identifier) and the <code id="A10.F8.pic1.2.7.1.2" class="ltx_verbatim ltx_font_typewriter">text</code> of the sentence.
+
+<br class="ltx_break"></span></span>
+<span id="A10.F8.pic1.2.8" class="ltx_p"><span id="A10.F8.pic1.2.8.1" class="ltx_text ltx_font_sansserif" style="--ltx-fg-color:#000000;">[Privacy Policy Sentences]<span id="A10.F8.pic1.2.8.1.1" class="ltx_text ltx_font_serif">
+
+<br class="ltx_break"></span></span></span>
+<span id="A10.F8.pic1.2.9" class="ltx_p"><span id="A10.F8.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Question:<span id="A10.F8.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.10" class="ltx_p"><span id="A10.F8.pic1.2.10.1" class="ltx_text ltx_font_sansserif" style="--ltx-fg-color:#000000;">[Question]<span id="A10.F8.pic1.2.10.1.1" class="ltx_text ltx_font_serif">
+
+<br class="ltx_break"></span></span></span>
+<span id="A10.F8.pic1.2.11" class="ltx_p"><span id="A10.F8.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your Previous Gap Analyses:<span id="A10.F8.pic1.2.11.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.12" class="ltx_p"><span id="A10.F8.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">Here are the answerability decisions, selected sentence identifiers, and scores of your previous revisions in JSON format. Review and consider this history during revision.
+
+<br class="ltx_break"></span></span>
+<span id="A10.F8.pic1.2.13" class="ltx_p"><span id="A10.F8.pic1.2.13.1" class="ltx_text ltx_font_sansserif" style="--ltx-fg-color:#000000;">[All Previous Responses]<span id="A10.F8.pic1.2.13.1.1" class="ltx_text ltx_font_serif">
+
+<br class="ltx_break"></span></span></span>
+<span id="A10.F8.pic1.2.14" class="ltx_p"><span id="A10.F8.pic1.2.14.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your Most Recent Answerability Decision:<span id="A10.F8.pic1.2.14.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.15" class="ltx_p"><span id="A10.F8.pic1.2.15.1" class="ltx_text ltx_font_sansserif" style="--ltx-fg-color:#000000;">[Most Recent Decision]<span id="A10.F8.pic1.2.15.1.1" class="ltx_text ltx_font_serif">
+
+<br class="ltx_break"></span></span></span>
+<span id="A10.F8.pic1.2.16" class="ltx_p"><span id="A10.F8.pic1.2.16.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your Most Recent Sentence Selections:<span id="A10.F8.pic1.2.16.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.17" class="ltx_p"><span id="A10.F8.pic1.2.17.1" class="ltx_text ltx_font_sansserif" style="--ltx-fg-color:#000000;">[Most Recent Selections]<span id="A10.F8.pic1.2.17.1.1" class="ltx_text ltx_font_serif">
+
+<br class="ltx_break"></span></span></span>
+<span id="A10.F8.pic1.2.18" class="ltx_p"><span id="A10.F8.pic1.2.18.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Gaps<span id="A10.F8.pic1.2.18.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.19" class="ltx_p"><span id="A10.F8.pic1.2.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">Carefully consider the following <span id="A10.F8.pic1.2.19.1.1" class="ltx_text ltx_font_sansserif">[Gap Count]</span> gap definitions. These gaps may or may not be present in your analysis. You will be asked to use them in a subsequent instruction.
+
+<br class="ltx_break"></span></span>
+<span id="A10.F8.pic1.2.20" class="ltx_p"><span id="A10.F8.pic1.2.20.1" class="ltx_text ltx_font_sansserif" style="--ltx-fg-color:#000000;">[Enumerated List of Gap Definitions]<span id="A10.F8.pic1.2.20.1.1" class="ltx_text ltx_font_serif">
+
+<br class="ltx_break"></span></span></span>
+<span id="A10.F8.pic1.2.21" class="ltx_p"><span id="A10.F8.pic1.2.21.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions<span id="A10.F8.pic1.2.21.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.22" class="ltx_p"><span id="A10.F8.pic1.2.22.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Important:<span id="A10.F8.pic1.2.22.1.1" class="ltx_text ltx_font_medium"> Each gap is equally important and should be addressed with the same level of attention. Do not prioritize one gap over another. Carefully consider each gap when performing your analysis and revision.</span></span></span>
+<span id="A10.F8.pic1.2.23" class="ltx_p"><span id="A10.F8.pic1.2.23.1" class="ltx_text" style="--ltx-fg-color:#000000;">Follow these steps:</span></span>
+<span id="A10.F8.pic1.2.24" class="ltx_p"><span id="A10.F8.pic1.2.24.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. <span id="A10.F8.pic1.2.24.1.1" class="ltx_text ltx_font_bold">Gap Analysis Of Most Recent Selections:</span> For each of the <span id="A10.F8.pic1.2.24.1.2" class="ltx_text ltx_font_sansserif">[Gap Count]</span> gaps listed above:</span></span>
+<span id="A10.F8.pic1.2.25" class="ltx_p"><span id="A10.F8.pic1.2.25.1" class="ltx_text" style="--ltx-fg-color:#000000;">– Assign a score between 0 and 10 using the following scale:</span></span>
+<span id="A10.F8.pic1.2.26" class="ltx_p"><span id="A10.F8.pic1.2.26.1" class="ltx_text" style="--ltx-fg-color:#000000;">– 0: Your selections entirely fail to address the gap. No attempt is made to meet the criterion.</span></span>
+<span id="A10.F8.pic1.2.27" class="ltx_p"><span id="A10.F8.pic1.2.27.1" class="ltx_text" style="--ltx-fg-color:#000000;">– 1–3: Your selections show minimal effort to close the gap. The issue is prominent, with several major problems remaining.</span></span>
+<span id="A10.F8.pic1.2.28" class="ltx_p"><span id="A10.F8.pic1.2.28.1" class="ltx_text" style="--ltx-fg-color:#000000;">– 4–6: Your selections attempt to address the gap, but inconsistently or insufficiently. Significant room for improvement remains.</span></span>
+<span id="A10.F8.pic1.2.29" class="ltx_p"><span id="A10.F8.pic1.2.29.1" class="ltx_text" style="--ltx-fg-color:#000000;">– 7–9: Your selections mostly address the gap, with only minor or occasional lapses that could be refined.</span></span>
+<span id="A10.F8.pic1.2.30" class="ltx_p"><span id="A10.F8.pic1.2.30.1" class="ltx_text" style="--ltx-fg-color:#000000;">– 10: Your selections have absolutely no room for improvement with respect to the gap.</span></span>
+<span id="A10.F8.pic1.2.31" class="ltx_p"><span id="A10.F8.pic1.2.31.1" class="ltx_text" style="--ltx-fg-color:#000000;">– Write a short explanation evaluating your selections based on the gap. If applicable, identify specific improvements that could be made.</span></span>
+<span id="A10.F8.pic1.2.32" class="ltx_p"><span id="A10.F8.pic1.2.32.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. <span id="A10.F8.pic1.2.32.1.1" class="ltx_text ltx_font_bold">Compare Current Analysis With Previous</span>: Review the decisions, selections, and explanations in your current and previous analyses. For each gap:</span></span>
+<span id="A10.F8.pic1.2.33" class="ltx_p"><span id="A10.F8.pic1.2.33.1" class="ltx_text" style="--ltx-fg-color:#000000;">– Identify areas where your most recent decision and selections improve, regress, or stagnate compared to earlier attempts.</span></span>
+<span id="A10.F8.pic1.2.34" class="ltx_p"><span id="A10.F8.pic1.2.34.1" class="ltx_text" style="--ltx-fg-color:#000000;">– If a previous decision and selections handled something better, try to retain or reintroduce that improvement.</span></span>
+<span id="A10.F8.pic1.2.35" class="ltx_p"><span id="A10.F8.pic1.2.35.1" class="ltx_text" style="--ltx-fg-color:#000000;">– Avoid repeating flaws that were previously identified and addressed.</span></span>
+<span id="A10.F8.pic1.2.36" class="ltx_p"><span id="A10.F8.pic1.2.36.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. <span id="A10.F8.pic1.2.36.1.1" class="ltx_text ltx_font_bold">Consolidate Across Iterations</span>: Write a consolidated explanation of how you intend to integrate insights from previous iterations and your current analysis.</span></span>
+<span id="A10.F8.pic1.2.37" class="ltx_p"><span id="A10.F8.pic1.2.37.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. <span id="A10.F8.pic1.2.37.1.1" class="ltx_text ltx_font_bold">Revise Decision and Selection</span>: Based on the insights from Steps 1, 2, and 3, revise your answerability decision (<code id="A10.F8.pic1.2.37.1.2" class="ltx_verbatim ltx_font_typewriter">true</code> or <code id="A10.F8.pic1.2.37.1.3" class="ltx_verbatim ltx_font_typewriter">false</code>) and the list of selected sentence <code id="A10.F8.pic1.2.37.1.4" class="ltx_verbatim ltx_font_typewriter">id</code>s, improving the output with respect to the gaps, if necessary.
+
+<br class="ltx_break"></span></span>
+<span id="A10.F8.pic1.2.38" class="ltx_p"><span id="A10.F8.pic1.2.38.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format<span id="A10.F8.pic1.2.38.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F8.pic1.2.39" class="ltx_p"><span id="A10.F8.pic1.2.39.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Important<span id="A10.F8.pic1.2.39.1.1" class="ltx_text ltx_font_medium">: Any deviation from this format (e.g., missing or extra commas, unquoted text, etc.) will make the output invalid. Only provide the valid JSON response, with no additional explanations or comments.</span></span></span>
+<span id="A10.F8.pic1.2.40" class="ltx_p"><span id="A10.F8.pic1.2.40.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return your output in <span id="A10.F8.pic1.2.40.1.1" class="ltx_text ltx_font_bold">JSON format</span> using the following template.</span></span><pre id="A10.F8.pic1.2.41" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">‘‘‘json
+{
+  &quot;gap_analysis&quot;: {
+    &quot;Coverage&quot;: {&quot;score&quot;: X, &quot;explanation&quot;: &quot;...&quot; },
+    &quot;Thematic Overreach&quot;: {&quot;score&quot;: X, &quot;explanation&quot;: &quot;...&quot; }
+  },
+  &quot;consolidated_explanation&quot;: &quot;...&quot;,
+  &quot;revised_answerable&quot;: true or false,
+  &quot;revised_selected_sentence_ids&quot;: [&quot;id_0001&quot;, &quot;id_0002&quot;, ...]
+}
+</pre>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,18 @@
+<svg id="A6.F16.pic1" class="ltx_picture ltx_centering" height="128.14" overflow="visible" version="1.1" viewbox="0 0 700 128.14" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,128.14) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.53 L 0 123.61 C 0 126.11 2.03 128.14 4.53 128.14 L 695.47 128.14 C 697.97 128.14 700 126.11 700 123.61 L 700 4.53 C 700 2.03 697.97 0 695.47 0 L 4.53 0 C 2.03 0 0 2.03 0 4.53 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 4.53 L 1.57 104.82 L 698.43 104.82 L 698.43 4.53 C 698.43 2.9 697.1 1.57 695.47 1.57 L 4.53 1.57 C 2.9 1.57 1.57 2.9 1.57 4.53 Z" /></g><g style="--ltx-fill-color:#595959;" fill="#595959" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 106.39 L 1.57 123.61 C 1.57 125.24 2.9 126.57 4.53 126.57 L 695.47 126.57 C 697.1 126.57 698.43 125.24 698.43 123.61 L 698.43 106.39 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.39 113.02)"><foreignobject style="--ltx-fo-width:48.65em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="673.18"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F16.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.65em;">
+<span id="A6.F16.pic1.1.1" class="ltx_p"><span id="A6.F16.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Test-time prompt used for multiple-choice QA task.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.39 6.5)"><foreignobject style="--ltx-fo-width:48.65em;--ltx-fo-height:6.75em;--ltx-fo-depth:0em;font-size:10pt;" height="93.4" overflow="visible" transform="matrix(1 0 0 -1 0 93.4)" width="673.18"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F16.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:48.65em;">
+<span id="A6.F16.pic1.2.1" class="ltx_p"><span id="A6.F16.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Passages: {} 
+<br class="ltx_break"></span></span>
+<span id="A6.F16.pic1.2.2" class="ltx_p"><span id="A6.F16.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Refer to the passages above and answer the following question with just a few words. 
+<br class="ltx_break"></span></span>
+<span id="A6.F16.pic1.2.3" class="ltx_p"><span id="A6.F16.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: {} 
+<br class="ltx_break"></span></span>
+<span id="A6.F16.pic1.2.4" class="ltx_p"><span id="A6.F16.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please select the correct option according to the question, and output the option letter (e.g. A/B/C/D): 
+<br class="ltx_break"></span></span>
+<span id="A6.F16.pic1.2.5" class="ltx_p"><span id="A6.F16.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Options: {} 
+<br class="ltx_break"></span></span>
+<span id="A6.F16.pic1.2.6" class="ltx_p"><span id="A6.F16.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer: 
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>
