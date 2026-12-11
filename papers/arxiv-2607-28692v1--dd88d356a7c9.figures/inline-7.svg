@@ -1,0 +1,98 @@
+<svg id="A9.p3.pic1" class="ltx_picture" height="1340.29" overflow="visible" version="1.1" viewbox="0 0 700 1340.29" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1340.29) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 1331.73 C 0 1336.46 3.84 1340.29 8.57 1340.29 L 691.43 1340.29 C 696.16 1340.29 700 1336.46 700 1331.73 L 700 8.57 C 700 3.84 696.16 0 691.43 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 1312.77 L 699.31 1312.77 L 699.31 8.57 C 699.31 4.22 695.78 0.69 691.43 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.45 1323.08)"><foreignobject style="--ltx-fo-width:41.3em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="571.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.3em;">
+<span id="A9.p3.pic1.1.1" class="ltx_p"><span id="A9.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for Rerank and Score</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.45 18.94)"><foreignobject style="--ltx-fo-width:47.49em;--ltx-fo-height:92.44em;--ltx-fo-depth:0.25em;font-size:10pt;" height="1282.51" overflow="visible" transform="matrix(1 0 0 -1 0 1279.05)" width="657.13"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.49em;">
+<span id="A9.p3.pic1.2.1" class="ltx_p"><span id="A9.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt:<span id="A9.p3.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.2" class="ltx_p"><span id="A9.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a science expert.</span></span>
+<span id="A9.p3.pic1.2.3" class="ltx_p"><span id="A9.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt:<span id="A9.p3.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.4" class="ltx_p"><span id="A9.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Complete the following two-step task.</span></span>
+<span id="A9.p3.pic1.2.5" class="ltx_p"><span id="A9.p3.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Requirement:<span id="A9.p3.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.6" class="ltx_p"><span id="A9.p3.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">{tool_request}</span></span>
+<span id="A9.p3.pic1.2.7" class="ltx_p"><span id="A9.p3.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task Constraints:<span id="A9.p3.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.8" class="ltx_p"><span id="A9.p3.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Category={target_category}{expected_input}</span></span>
+<span id="A9.p3.pic1.2.9" class="ltx_p"><span id="A9.p3.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Candidate Tools:<span id="A9.p3.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.10" class="ltx_p"><span id="A9.p3.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">{candidates_text}</span></span>
+<span id="A9.p3.pic1.2.11" class="ltx_p"><span id="A9.p3.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Step 1:<span id="A9.p3.pic1.2.11.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.12" class="ltx_p"><span id="A9.p3.pic1.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analyze each candidate tool based on its Function description, Input type, Output type, and Category. Select the best-matching tool as top-1 and the second-best tool as top-2.</span></span>
+<span id="A9.p3.pic1.2.13" class="ltx_p"><span id="A9.p3.pic1.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Step 2:<span id="A9.p3.pic1.2.13.1.1" class="ltx_text"></span></span></span>
+<span id="A9.p3.pic1.2.14" class="ltx_p"><span id="A9.p3.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Score the selected top-1 and top-2 tools according to the following criteria:</span></span>
+<span id="A9.p3.pic1.2.15" class="ltx_p"><span id="A9.p3.pic1.2.15.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. known_top1_feasibility<span id="A9.p3.pic1.2.15.1.1" class="ltx_text ltx_font_medium"> <math id="A9.p3.pic1.m1" class="ltx_Math" alttext="(0.0" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.0</mn><mo style="--ltx-fg-color:#000000;" fence="true" lspace="0em" mathcolor="#000000">CLOSE</mo></mrow><annotation encoding="application/x-tex">(0.0</annotation></semantics></math>–<math id="A9.p3.pic1.m2" class="ltx_Math" alttext="1.0)" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" fence="true" mathcolor="#000000" rspace="0em">OPEN</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.0</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">1.0)</annotation></semantics></math>: the overall feasibility of top-1.</span></span></span>
+<span id="A9.I1" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A9.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i1.p1" class="ltx_para">
+<span id="A9.I1.i1.p1.1" class="ltx_p"><math id="A9.I1.i1.p1.m1" class="ltx_Math" alttext="1.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.0</mn><annotation encoding="application/x-tex">1.0</annotation></semantics></math><span id="A9.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Function fully matches, with aligned I/O and Category.</span></span>
+</span></span>
+<span id="A9.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i2.p1" class="ltx_para">
+<span id="A9.I1.i2.p1.1" class="ltx_p"><math id="A9.I1.i2.p1.m1" class="ltx_Math" alttext="0.75" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.75</mn><annotation encoding="application/x-tex">0.75</annotation></semantics></math><span id="A9.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Function strongly matches, with minor I/O or Category mismatch.</span></span>
+</span></span>
+<span id="A9.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i3.p1" class="ltx_para">
+<span id="A9.I1.i3.p1.1" class="ltx_p"><math id="A9.I1.i3.p1.m1" class="ltx_Math" alttext="0.5" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math><span id="A9.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Function partially matches, with moderate I/O or Category mismatch.</span></span>
+</span></span>
+<span id="A9.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i4.p1" class="ltx_para">
+<span id="A9.I1.i4.p1.1" class="ltx_p"><math id="A9.I1.i4.p1.m1" class="ltx_Math" alttext="0.25" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.25</mn><annotation encoding="application/x-tex">0.25</annotation></semantics></math><span id="A9.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Function is weakly relevant, with clear I/O or Category mismatch.</span></span>
+</span></span>
+<span id="A9.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I1.i5.p1" class="ltx_para">
+<span id="A9.I1.i5.p1.1" class="ltx_p"><math id="A9.I1.i5.p1.m1" class="ltx_Math" alttext="0.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.0</mn><annotation encoding="application/x-tex">0.0</annotation></semantics></math><span id="A9.I1.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Function is completely mismatched.</span></span>
+</span></span>
+</span>
+<span id="A9.p3.pic1.2.16" class="ltx_p"><span id="A9.p3.pic1.2.16.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. known_margin<span id="A9.p3.pic1.2.16.1.1" class="ltx_text ltx_font_medium">: the rationale for prioritizing top-1 over top-2.</span></span></span>
+<span id="A9.I2" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A9.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i1.p1" class="ltx_para">
+<span id="A9.I2.i1.p1.1" class="ltx_p"><math id="A9.I2.i1.p1.m1" class="ltx_Math" alttext="1.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.0</mn><annotation encoding="application/x-tex">1.0</annotation></semantics></math><span id="A9.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: top-1 is clearly better than top-2.</span></span>
+</span></span>
+<span id="A9.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i2.p1" class="ltx_para">
+<span id="A9.I2.i2.p1.1" class="ltx_p"><math id="A9.I2.i2.p1.m1" class="ltx_Math" alttext="0.75" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.75</mn><annotation encoding="application/x-tex">0.75</annotation></semantics></math><span id="A9.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: top-1 is slightly better than top-2.</span></span>
+</span></span>
+<span id="A9.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i3.p1" class="ltx_para">
+<span id="A9.I2.i3.p1.1" class="ltx_p"><math id="A9.I2.i3.p1.m1" class="ltx_Math" alttext="0.5" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math><span id="A9.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: top-1 and top-2 are comparable.</span></span>
+</span></span>
+<span id="A9.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i4.p1" class="ltx_para">
+<span id="A9.I2.i4.p1.1" class="ltx_p"><math id="A9.I2.i4.p1.m1" class="ltx_Math" alttext="0.25" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.25</mn><annotation encoding="application/x-tex">0.25</annotation></semantics></math><span id="A9.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: top-2 is slightly better than top-1.</span></span>
+</span></span>
+<span id="A9.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I2.i5.p1" class="ltx_para">
+<span id="A9.I2.i5.p1.1" class="ltx_p"><math id="A9.I2.i5.p1.m1" class="ltx_Math" alttext="0.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.0</mn><annotation encoding="application/x-tex">0.0</annotation></semantics></math><span id="A9.I2.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: top-2 is clearly better than top-1.</span></span>
+</span></span>
+</span>
+<span id="A9.p3.pic1.2.17" class="ltx_p"><span id="A9.p3.pic1.2.17.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. ontology_alignment_score<span id="A9.p3.pic1.2.17.1.1" class="ltx_text ltx_font_medium"> <math id="A9.p3.pic1.m3" class="ltx_Math" alttext="(0.0" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.0</mn><mo style="--ltx-fg-color:#000000;" fence="true" lspace="0em" mathcolor="#000000">CLOSE</mo></mrow><annotation encoding="application/x-tex">(0.0</annotation></semantics></math>–<math id="A9.p3.pic1.m4" class="ltx_Math" alttext="1.0)" display="inline" intent=":literal"><semantics><mrow><mo style="--ltx-fg-color:#000000;" fence="true" mathcolor="#000000" rspace="0em">OPEN</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.0</mn><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">1.0)</annotation></semantics></math>: the overall ontology-level alignment between top-1 and the task.</span></span></span>
+<span id="A9.I3" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A9.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i1.p1" class="ltx_para">
+<span id="A9.I3.i1.p1.1" class="ltx_p"><math id="A9.I3.i1.p1.m1" class="ltx_Math" alttext="1.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">1.0</mn><annotation encoding="application/x-tex">1.0</annotation></semantics></math><span id="A9.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Category and I/O types are fully aligned.</span></span>
+</span></span>
+<span id="A9.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i2.p1" class="ltx_para">
+<span id="A9.I3.i2.p1.1" class="ltx_p"><math id="A9.I3.i2.p1.m1" class="ltx_Math" alttext="0.75" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.75</mn><annotation encoding="application/x-tex">0.75</annotation></semantics></math><span id="A9.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Category matches, with minor I/O type mismatch.</span></span>
+</span></span>
+<span id="A9.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i3.p1" class="ltx_para">
+<span id="A9.I3.i3.p1.1" class="ltx_p"><math id="A9.I3.i3.p1.m1" class="ltx_Math" alttext="0.5" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math><span id="A9.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Category matches but I/O types differ, or I/O matches but Category differs.</span></span>
+</span></span>
+<span id="A9.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i4.p1" class="ltx_para">
+<span id="A9.I3.i4.p1.1" class="ltx_p"><math id="A9.I3.i4.p1.m1" class="ltx_Math" alttext="0.25" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.25</mn><annotation encoding="application/x-tex">0.25</annotation></semantics></math><span id="A9.I3.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Category and I/O both differ but remain partially relevant.</span></span>
+</span></span>
+<span id="A9.I3.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A9.I3.i5.p1" class="ltx_para">
+<span id="A9.I3.i5.p1.1" class="ltx_p"><math id="A9.I3.i5.p1.m1" class="ltx_Math" alttext="0.0" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">0.0</mn><annotation encoding="application/x-tex">0.0</annotation></semantics></math><span id="A9.I3.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">: Category or I/O types are completely mismatched.</span></span>
+</span></span>
+</span>
+<span id="A9.p3.pic1.2.18" class="ltx_p"><span id="A9.p3.pic1.2.18.1" class="ltx_text" style="--ltx-fg-color:#000000;">Strictly output the response in <span id="A9.p3.pic1.2.18.1.1" class="ltx_text ltx_font_bold">valid JSON</span> format only.
+The required <span id="A9.p3.pic1.2.18.1.2" class="ltx_text ltx_font_bold">JSON</span> format is as follows:</span></span>
+<span id="A9.p3.pic1.2.19" class="ltx_p"><span id="A9.p3.pic1.2.19.1" class="ltx_text" style="--ltx-fg-color:#000000;">{
+<br class="ltx_break"> &quot;top1&quot;: &quot;ToolName1&quot;, 
+<br class="ltx_break">  &quot;top2&quot;: &quot;ToolName2&quot;, 
+<br class="ltx_break">  &quot;known_top1_feasibility&quot;: F, 
+<br class="ltx_break">  &quot;known_margin&quot;: M, 
+<br class="ltx_break">  &quot;ontology_alignment_score&quot;: O 
+<br class="ltx_break">}</span></span>
+</span></span></span></foreignobject></g></g></svg>

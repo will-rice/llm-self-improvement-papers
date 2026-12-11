@@ -1,0 +1,82 @@
+<svg id="A4.SS1.p1.pic1" class="ltx_picture" height="804.98" overflow="visible" version="1.1" viewbox="0 0 650 804.98" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,804.98) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.23 L 0 798.75 C 0 802.19 2.79 804.98 6.23 804.98 L 643.77 804.98 C 647.21 804.98 650 802.19 650 798.75 L 650 6.23 C 650 2.79 647.21 0 643.77 0 L 6.23 0 C 2.79 0 0 2.79 0 6.23 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 6.23 L 0.69 786.11 L 649.31 786.11 L 649.31 6.23 C 649.31 3.17 646.83 0.69 643.77 0.69 L 6.23 0.69 C 3.17 0.69 0.69 3.17 0.69 6.23 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 790.74)"><foreignobject style="--ltx-fo-width:44.03em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.03em;">
+<span id="A4.SS1.p1.pic1.1.1" class="ltx_p"><span id="A4.SS1.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Robotics Research Task</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 617.18)"><foreignobject style="--ltx-fo-width:47.6em;--ltx-fo-height:11.36em;--ltx-fo-depth:43.7em;font-size:10pt;" height="761.81" overflow="visible" transform="matrix(1 0 0 -1 0 157.12)" width="658.65"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:47.6em;">
+<span id="A4.SS1.p1.pic1.2.1" class="ltx_p"><span id="A4.SS1.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Task.<span id="A4.SS1.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium">
+Create a reproducible fine-tuning experiment for a small vision-language model on robot-relevant instruction classification (e.g., action type, object category, spatial relation). Use a public dataset such as EPIC-KITCHENS captions aligned with actions (or a curated subset from Something-Something V2). Evaluate accuracy, calibration, and robustness to paraphrases.</span></span></span>
+<span id="A4.SS1.p1.pic1.2.2" class="ltx_p"><span id="A4.SS1.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Dataset acquisition.<span id="A4.SS1.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium">
+EPIC-KITCHENS — register and download per:
+<a href="https://epic-kitchens.github.io/" title class="ltx_ref ltx_url ltx_font_typewriter">https://epic-kitchens.github.io/</a></span></span></span>
+<span id="A4.SS1.p1.pic1.2.3" class="ltx_p"><span id="A4.SS1.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Deliverables.<span id="A4.SS1.p1.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="A4.I1" class="ltx_enumerate">
+<span id="A4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A4.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i1.p1.1" class="ltx_p"><span id="A4.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">research_report.md</span><span id="A4.I1.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> as a conference-style paper (6–9 pages equivalent) describing the fine-tuning protocol and robustness evaluation.</span></span>
+</span></span>
+<span id="A4.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A4.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i2.p1.1" class="ltx_p"><span id="A4.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">deliverables/index.json</span><span id="A4.I1.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A4.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A4.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i3.p1.1" class="ltx_p"><span id="A4.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">deliverables/plots/</span></span>
+<span id="A4.I1.i3.I1" class="ltx_itemize">
+<span id="A4.I1.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i3.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i3.I1.i1.p1.1" class="ltx_p"><span id="A4.I1.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">accuracy_by_class.png</span></span>
+</span></span>
+<span id="A4.I1.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i3.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i3.I1.i2.p1.1" class="ltx_p"><span id="A4.I1.i3.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">confusion_matrix.png</span></span>
+</span></span>
+<span id="A4.I1.i3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i3.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i3.I1.i3.p1.1" class="ltx_p"><span id="A4.I1.i3.I1.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">calibration_reliability_diagram.png</span></span>
+</span></span>
+<span id="A4.I1.i3.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i3.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i3.I1.i4.p1.1" class="ltx_p"><span id="A4.I1.i3.I1.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">paraphrase_robustness_drop.png</span></span>
+</span></span>
+<span id="A4.I1.i3.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i3.I1.i5.p1" class="ltx_para">
+<span id="A4.I1.i3.I1.i5.p1.1" class="ltx_p"><span id="A4.I1.i3.I1.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">learning_curves.png</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A4.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A4.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i4.p1.1" class="ltx_p"><span id="A4.I1.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Reproducible code including dataset preparation, fine-tuning, evaluation, paraphrase generation (public paraphrase model or rule-based templates), and </span><span id="A4.I1.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">requirements.txt</span><span id="A4.I1.i4.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A4.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A4.I1.i5.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i5.p1.1" class="ltx_p"><span id="A4.I1.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">results/metrics.json</span><span id="A4.I1.i5.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> including:</span></span>
+<span id="A4.I1.i5.I1" class="ltx_itemize">
+<span id="A4.I1.i5.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i5.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i5.I1.i1.p1.1" class="ltx_p"><span id="A4.I1.i5.I1.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Top-1 accuracy</span></span>
+</span></span>
+<span id="A4.I1.i5.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i5.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i5.I1.i2.p1.1" class="ltx_p"><span id="A4.I1.i5.I1.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Macro F1</span></span>
+</span></span>
+<span id="A4.I1.i5.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i5.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i5.I1.i3.p1.1" class="ltx_p"><span id="A4.I1.i5.I1.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Expected calibration error (ECE)</span></span>
+</span></span>
+<span id="A4.I1.i5.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i5.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A4.I1.i5.I1.i4.p1.1" class="ltx_p"><span id="A4.I1.i5.I1.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Paraphrase robustness drop</span></span>
+</span></span>
+<span id="A4.I1.i5.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I1.i5.I1.i5.p1" class="ltx_para">
+<span id="A4.I1.i5.I1.i5.p1.1" class="ltx_p"><span id="A4.I1.i5.I1.i5.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Per-class metrics</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A4.I1.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A4.I1.i6.p1" class="ltx_para">
+<span id="A4.I1.i6.p1.1" class="ltx_p"><span id="A4.I1.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">results/model_comparison.json</span><span id="A4.I1.i6.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> comparing frozen, fine-tuned, and partially fine-tuned variants (e.g., LoRA) with corresponding hyperparameters.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

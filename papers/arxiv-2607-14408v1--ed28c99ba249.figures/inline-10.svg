@@ -1,0 +1,546 @@
+<svg id="A9.SS0.SSS0.Px3.p2.pic1" class="ltx_picture" height="2823.94" overflow="visible" version="1.1" viewbox="0 0 650 2823.94" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2823.94) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp20"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 4.49 L 0 2819.45 C 0 2821.93 2.01 2823.94 4.49 2823.94 L 645.51 2823.94 C 647.99 2823.94 650 2821.93 650 2819.45 L 650 4.49 C 650 2.01 647.99 0 645.51 0 L 4.49 0 C 2.01 0 0 2.01 0 4.49 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#004646;" fill="#004646" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.49 L 0 2819.45 C 0 2821.93 2.01 2823.94 4.49 2823.94 L 645.51 2823.94 C 647.99 2823.94 650 2821.93 650 2819.45 L 650 4.49 C 650 2.01 647.99 0 645.51 0 L 4.49 0 C 2.01 0 0 2.01 0 4.49 Z M 0.55 4.49 L 0.55 2735.47 L 649.45 2735.47 L 649.45 4.49 C 649.45 2.32 647.68 0.55 645.51 0.55 L 4.49 0.55 C 2.32 0.55 0.55 2.32 0.55 4.49 Z" /></g><g style="--ltx-fill-color:#F5FAFA;" fill="#F5FAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 4.49 L 0.55 2735.47 L 649.45 2735.47 L 649.45 4.49 C 649.45 2.32 647.68 0.55 645.51 0.55 L 4.49 0.55 C 2.32 0.55 0.55 2.32 0.55 4.49 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.03 2809.84)"><foreignobject style="--ltx-fo-width:39.59em;--ltx-fo-height:0.69em;--ltx-fo-depth:5.05em;font-size:10pt;" height="79.49" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="547.81"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.59em;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.1.1" class="ltx_p"><span id="A9.SS0.SSS0.Px3.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">ShinkaEvolve · <span id="A9.SS0.SSS0.Px3.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">circle_packing</span> · Pairwise + Easy reward (Qwen3-8B agent, self-paired Q3-8B judge)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.03 11.41)"><foreignobject style="--ltx-fo-width:43.36em;--ltx-fo-height:196.29em;--ltx-fo-depth:0.2em;font-size:10pt;" height="2718.77" overflow="visible" transform="matrix(1 0 0 -1 0 2716)" width="599.98"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.36em;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.1" class="ltx_p"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Source:<span id="A9.SS0.SSS0.Px3.p2.pic1.2.1.1.1" class="ltx_text ltx_font_upright"> <span id="A9.SS0.SSS0.Px3.p2.pic1.2.1.1.1.1" class="ltx_text ltx_font_typewriter">shinkaevolve_circle_packing_c3_qwen3-8b_b400_s50_conf</span> (r0077). </span>Score:<span id="A9.SS0.SSS0.Px3.p2.pic1.2.1.1.2" class="ltx_text ltx_font_upright"> test-at-final-iteration <math id="A9.SS0.SSS0.Px3.p2.pic1.m1" class="ltx_Math" alttext="=2.23" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">2.23</mn></mrow><annotation encoding="application/x-tex">=2.23</annotation></semantics></math> sum-of-radii at <math id="A9.SS0.SSS0.Px3.p2.pic1.m2" class="ltx_Math" alttext="n=26" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">n</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">26</mn></mrow><annotation encoding="application/x-tex">n=26</annotation></semantics></math> (validator accept / reject <math id="A9.SS0.SSS0.Px3.p2.pic1.m3" class="ltx_Math" alttext="=351" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">351</mn></mrow><annotation encoding="application/x-tex">=351</annotation></semantics></math> / <math id="A9.SS0.SSS0.Px3.p2.pic1.m4" class="ltx_Math" alttext="459" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">459</mn><annotation encoding="application/x-tex">459</annotation></semantics></math>, validation passed). This is the entry reported under the <em id="A9.SS0.SSS0.Px3.p2.pic1.2.1.1.2.1" class="ltx_emph ltx_font_italic">Pairwise + Easy reward</em> column of Table <a href="#S5.T5" title="Table 5 ‣ 5.4 Main Results on Code Evolution ‣ 5 Results ‣ Reward-Free Evolving Agents via Pairwise Validator" class="ltx_ref"><span class="ltx_text ltx_ref_tag">5</span></a> (ShinkaEvolve / <span id="A9.SS0.SSS0.Px3.p2.pic1.2.1.1.2.2" class="ltx_text ltx_font_typewriter">circle_packing</span> / Qwen3-8B / Self).</span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.2" class="ltx_p"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p1.1" class="ltx_p"># EVOLVE-BLOCK-START</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.3" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p2.1" class="ltx_p">&quot;&quot;&quot;Adaptive gradient-based circle packing with parallel refinement&quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.4" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.5" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p4.1" class="ltx_p">import numpy as np</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.6" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p5.1" class="ltx_p">from scipy.optimize import minimize</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.7" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p6.1" class="ltx_p">from concurrent.futures import ThreadPoolExecutor</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.8" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.9" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.10" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p9.1" class="ltx_p">def construct_packing():</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.11" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p10.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.12" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p11.1" class="ltx_p">    Construct an arrangement of 26 circles in a unit square</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.13" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.13.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.13.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p12.1" class="ltx_p">    that attempts to maximize the sum of their radii using adaptive gradient-based optimization</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.14" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p13.1" class="ltx_p">    and parallel refinement.</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.15" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.16" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p15.1" class="ltx_p">    Returns:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.17" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p16.1" class="ltx_p">        Tuple of (centers, radii, sum_of_radii)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.18" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p17.1" class="ltx_p">        centers: np.array of shape (26, 2) with (x, y) coordinates</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.19" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p18.1" class="ltx_p">        radii: np.array of shape (26) with radius of each circle</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.20" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p19.1" class="ltx_p">        sum_of_radii: Sum of all radii</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.21" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p20.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.22" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p21.1" class="ltx_p">    n = 26</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.23" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p22.1" class="ltx_p">    # Initial positions: central circle, 8 surrounding, 16 outer ring</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.24" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p23.1" class="ltx_p">    centers = np.zeros((n, 2))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.25" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p24.1" class="ltx_p">    centers[0] = [0.5, 0.5]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.26" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p25.1" class="ltx_p">    for i in range(8):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.27" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p26.1" class="ltx_p">        angle = 2 * np.pi * i / 8</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.28" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p27.1" class="ltx_p">        centers[i + 1] = [0.5 + 0.3 * np.cos(angle), 0.5 + 0.3 * np.sin(angle)]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.29" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p28.1" class="ltx_p">    for i in range(16):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.30" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p29.1" class="ltx_p">        angle = 2 * np.pi * i / 16</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.31" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p30.1" class="ltx_p">        centers[i + 9] = [0.5 + 0.7 * np.cos(angle), 0.5 + 0.7 * np.sin(angle)]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.32" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p31.1" class="ltx_p">    centers = np.clip(centers, 0.01, 0.99)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.33" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.34" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p33.1" class="ltx_p">    # Optimization function to maximize sum of radii</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.35" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p34.1" class="ltx_p">    def objective(positions):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.36" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p35.1" class="ltx_p">        centers = positions.reshape((n, 2))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.37" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p36.1" class="ltx_p">        radii = compute_max_radii(centers)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.38" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p37.1" class="ltx_p">        return -np.sum(radii)  # Negative for minimization</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.39" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.40" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p39.1" class="ltx_p">    # Adaptive gradient function with vectorization</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.41" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p40.1" class="ltx_p">    def gradient(positions):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.42" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p41.1" class="ltx_p">        centers = positions.reshape((n, 2))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.43" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p42.1" class="ltx_p">        radii = compute_max_radii(centers)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.44" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p43.1" class="ltx_p">        # Compute gradients using finite differences with adaptive perturbation</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.45" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p44.1" class="ltx_p">        eps = 1e-4 * np.max(radii)  # Adaptive perturbation based on radii</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.46" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.46.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p45.1" class="ltx_p">        grad = np.zeros_like(positions)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.47" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p46.1" class="ltx_p">        for i in range(n):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.48" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p47.1" class="ltx_p">            for j in range(2):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.49" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p48.1" class="ltx_p">                perturbed = np.copy(positions)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.50" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p49.1" class="ltx_p">                perturbed[i * 2 + j] += eps</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.51" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p50.1" class="ltx_p">                perturbed_centers = perturbed.reshape((n, 2))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.52" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p51.1" class="ltx_p">                perturbed_radii = compute_max_radii(perturbed_centers)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.53" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p52.1" class="ltx_p">                grad[i * 2 + j] = (-np.sum(perturbed_radii) + np.sum(radii)) / eps</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.54" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p53.1" class="ltx_p">        return grad</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.55" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.56" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p55.1" class="ltx_p">    # Use L-BFGS-B optimizer with adaptive bounds</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.57" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p56.1" class="ltx_p">    result = minimize(</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.58" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p57.1" class="ltx_p">        objective,</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.59" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p58.1" class="ltx_p">        centers.reshape(-1),</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.60" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p59.1" class="ltx_p">        method=’L-BFGS-B’,</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.61" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p60.1" class="ltx_p">        jac=gradient,</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.62" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p61.1" class="ltx_p">        bounds=[(0.01, 0.99) for _ in range(n * 2)]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.63" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p62.1" class="ltx_p">    )</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.64" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.65" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p64.1" class="ltx_p">    centers = result.x.reshape((n, 2))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.66" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p65.1" class="ltx_p">    radii = compute_max_radii(centers)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.67" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.68" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p67.1" class="ltx_p">    # Precompute perturbations with smaller step size</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.69" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p68.1" class="ltx_p">    perturbations = np.array([[-0.005, -0.005], [-0.005, 0.0], [-0.005, 0.005],</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.70" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p69" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p69.1" class="ltx_p">                             [0.0, -0.005], [0.0, 0.0], [0.0, 0.005],</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.71" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p70.1" class="ltx_p">                             [0.005, -0.005], [0.005, 0.0], [0.005, 0.005]])</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.72" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.73" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.73.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p72.1" class="ltx_p">    # Parallel refinement with reduced steps</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.74" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p73.1" class="ltx_p">    for _ in range(5):  # Refinement steps reduced to 5</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.75" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p74.1" class="ltx_p">        with ThreadPoolExecutor() as executor:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.76" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p75.1" class="ltx_p">            # Evaluate all possible perturbations in parallel</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.77" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p76.1" class="ltx_p">            futures = []</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.78" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p77" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p77.1" class="ltx_p">            for i in range(n):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.79" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p78.1" class="ltx_p">                # Create a matrix of all possible perturbations for this circle</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.80" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p79.1" class="ltx_p">                perturbed_centers = centers[i] + perturbations</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.81" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p80.1" class="ltx_p">                perturbed_centers = np.clip(perturbed_centers, 0.01, 0.99)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.82" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.83" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p82.1" class="ltx_p">                # Calculate radii for all perturbations</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.84" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p83.1" class="ltx_p">                def evaluate_perturbation(p):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.85" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p84" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p84.1" class="ltx_p">                    temp_centers = np.copy(centers)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.86" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.86.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p85.1" class="ltx_p">                    temp_centers[i] = perturbed_centers[p]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.87" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.87.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p86.1" class="ltx_p">                    return np.sum(compute_max_radii(temp_centers))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.88" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.89" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p88.1" class="ltx_p">                for p in range(perturbations.shape[0]):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.90" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p89" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p89.1" class="ltx_p">                    futures.append(executor.submit(evaluate_perturbation, p))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.91" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.92" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p91.1" class="ltx_p">            # Collect results</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.93" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p92.1" class="ltx_p">            results = [future.result() for future in futures]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.94" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.94.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.94.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.94.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.94.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p93.1" class="ltx_p">            best_indices = [np.argmax(results[i * perturbations.shape[0]:(i + 1) * perturbations.shape[0]]) for i in range(n)]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.95" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.95.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.95.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.95.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px3.p2.pic1.2.95.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p94" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p94.1" class="ltx_p">            best_values = [results[i * perturbations.shape[0] + best_indices[i]] for i in range(n)]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.96" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.97" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p96.1" class="ltx_p">            # Update centers and radii if the perturbation improves the sum</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.98" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p97" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p97.1" class="ltx_p">            for i in range(n):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.99" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p98.1" class="ltx_p">                if best_values[i] &gt; np.sum(radii):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.100" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p99" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p99.1" class="ltx_p">                    centers[i] = centers[i] + perturbations[best_indices[i]]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.101" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.101.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p100.1" class="ltx_p">                    centers[i] = np.clip(centers[i], 0.01, 0.99)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.102" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.102.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p101.1" class="ltx_p">                    radii = compute_max_radii(centers)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.103" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.104" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.104.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p103.1" class="ltx_p">    return centers, radii, np.sum(radii)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.105" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.106" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.107" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.107.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p106" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p106.1" class="ltx_p">def compute_max_radii(centers):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.108" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.108.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p107" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p107.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.109" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.109.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p108.1" class="ltx_p">    Compute the maximum possible radii for each circle position</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.110" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.110.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p109" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p109.1" class="ltx_p">    such that they don’t overlap and stay within the unit square.</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.111" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.111.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.112" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p111" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p111.1" class="ltx_p">    Args:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.113" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.113.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p112" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p112.1" class="ltx_p">        centers: np.array of shape (n, 2) with (x, y) coordinates</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.114" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.114.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.115" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.115.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p114" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p114.1" class="ltx_p">    Returns:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.116" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.116.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p115" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p115.1" class="ltx_p">        np.array of shape (n) with radius of each circle</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.117" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.117.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p116" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p116.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.118" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.118.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p117.1" class="ltx_p">    n = centers.shape[0]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.119" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.119.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p118" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p118.1" class="ltx_p">    radii = np.ones(n)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.120" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.120.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.121" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.121.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p120" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p120.1" class="ltx_p">    # Vectorized border distance calculation</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.122" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.122.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p121.1" class="ltx_p">    border_distances = np.stack([</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.123" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.123.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p122" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p122.1" class="ltx_p">        centers[:, 0],  # left border</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.124" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.124.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p123.1" class="ltx_p">        centers[:, 1],  # bottom border</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.125" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p124" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p124.1" class="ltx_p">        1 - centers[:, 0],  # right border</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.126" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.126.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p125.1" class="ltx_p">        1 - centers[:, 1]  # top border</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.127" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.127.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p126" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p126.1" class="ltx_p">    ], axis=1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.128" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p127.1" class="ltx_p">    radii = np.min(border_distances, axis=1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.129" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.130" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p129" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p129.1" class="ltx_p">    # Vectorized pairwise distance calculation using broadcasting</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.131" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.131.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p130" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p130.1" class="ltx_p">    diff = centers[:, np.newaxis, :] - centers[np.newaxis, :, :]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.132" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.132.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p131" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p131.1" class="ltx_p">    pairwise_distances = np.sqrt(np.sum(diff ** 2, axis=-1))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.133" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.134" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.134.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p133" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p133.1" class="ltx_p">    # Limit by distance to other circles: each pair with centers at distance d</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.135" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.135.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p134" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p134.1" class="ltx_p">    # can have sum of radii at most d to avoid overlap</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.136" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.136.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.136.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p135" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p135.1" class="ltx_p">    for i in range(n):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.137" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.137.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.137.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p136" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p136.1" class="ltx_p">        for j in range(i + 1, n):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.138" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.138.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.138.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p137" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p137.1" class="ltx_p">            dist = pairwise_distances[i, j]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.139" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.139.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.139.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p138" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p138.1" class="ltx_p">            if radii[i] + radii[j] &gt; dist:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.140" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.140.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.140.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p139" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p139.1" class="ltx_p">                scale = dist / (radii[i] + radii[j])</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.141" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.141.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.141.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p140" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p140.1" class="ltx_p">                radii[i] *= scale</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.142" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.142.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.142.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p141" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p141.1" class="ltx_p">                radii[j] *= scale</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.143" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.143.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.143.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.144" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.144.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.144.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p143" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p143.1" class="ltx_p">    # Ensure no negative radii due to numerical issues</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.145" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.145.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.145.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p144" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p144.1" class="ltx_p">    radii = np.maximum(radii, 0.0)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.146" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.146.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.146.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p145" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p145.1" class="ltx_p">    return radii</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.147" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.147.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.147.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.148" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.148.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.148.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.149" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.149.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.149.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p148" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p148.1" class="ltx_p"># EVOLVE-BLOCK-END</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.150" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.150.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.150.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.151" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.151.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.151.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.152" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.152.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.152.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p151" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p151.1" class="ltx_p"># This part remains fixed (not evolved)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.153" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.153.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.153.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p152" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p152.1" class="ltx_p">def run_packing():</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.154" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.154.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.154.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p153" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p153.1" class="ltx_p">    &quot;&quot;&quot;Run the circle packing constructor for n=26&quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.155" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.155.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.155.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p154" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p154.1" class="ltx_p">    centers, radii, sum_radii = construct_packing()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px3.p2.pic1.2.156" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.156.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px3.p2.pic1.2.156.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p155" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px3.p2.pic1.p155.1" class="ltx_p">    return centers, radii, sum_radii</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></g></svg>

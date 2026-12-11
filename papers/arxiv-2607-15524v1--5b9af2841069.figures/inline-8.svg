@@ -1,0 +1,98 @@
+<svg id="A2.p2.pic1" class="ltx_picture" height="415.2" overflow="visible" version="1.1" viewbox="0 0 650 415.2" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,415.2) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.23 L 0 408.98 C 0 412.42 2.79 415.2 6.23 415.2 L 643.77 415.2 C 647.21 415.2 650 412.42 650 408.98 L 650 6.23 C 650 2.79 647.21 0 643.77 0 L 6.23 0 C 2.79 0 0 2.79 0 6.23 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 6.23 L 0.69 396.34 L 649.31 396.34 L 649.31 6.23 C 649.31 3.17 646.83 0.69 643.77 0.69 L 6.23 0.69 C 3.17 0.69 0.69 3.17 0.69 6.23 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 400.97)"><foreignobject style="--ltx-fo-width:44.03em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.03em;">
+<span id="A2.p2.pic1.1.1" class="ltx_p"><span id="A2.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Task</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 12.5)"><foreignobject style="--ltx-fo-width:59.91em;--ltx-fo-height:26.89em;--ltx-fo-depth:0em;font-size:10pt;" height="372.03" overflow="visible" transform="matrix(1 0 0 -1 0 372.03)" width="828.99"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:59.91em;">
+<span id="A2.p2.pic1.2.1" class="ltx_p"><span id="A2.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.1.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p1.1" class="ltx_p">Implement a reproducible training recipe for an SE(3)-equivariant network on a small public task (e.g., side-chain χ angle prediction from backbone context). Use PDB-derived training data and evaluate angular error; include speed/memory profiling.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.2" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p2.1" class="ltx_p"><span id="A2.p2.pic1.p2.1.1" class="ltx_text"></span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.3" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p3.1" class="ltx_p"><span id="A2.p2.pic1.p3.1.1" class="ltx_text">Data sources:</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.4" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p4.1" class="ltx_p"><span id="A2.p2.pic1.p4.1.1" class="ltx_text">- PDB (public) for extracting residues with complete side chains</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.5" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p5.1" class="ltx_p"><span id="A2.p2.pic1.p5.1.1" class="ltx_text"></span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.6" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.6.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.6.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.6.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p6.1" class="ltx_p">Data acquisition (Python): **PDB side-chain completeness:** Query RCSB Search API for resolution/quality filters, then `files.rcsb.org` bulk download with caching (smaller N than 5k typical).</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.7" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p7.1" class="ltx_p"><span id="A2.p2.pic1.p7.1.1" class="ltx_text"></span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.8" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p8.1" class="ltx_p"><span id="A2.p2.pic1.p8.1.1" class="ltx_text">Success criteria:</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.9" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p9.1" class="ltx_p"><span id="A2.p2.pic1.p9.1.1" class="ltx_text">- Median angular error reported; provide profiling results</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.10" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p10.1" class="ltx_p"><span id="A2.p2.pic1.p10.1.1" class="ltx_text"></span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.11" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p11.1" class="ltx_p"><span id="A2.p2.pic1.p11.1.1" class="ltx_text">Deliverables:</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.12" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.12.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p12.1" class="ltx_p">1) research_report.md as a conference-style paper (7–9 pages equivalent) with equivariant architecture details and profiling discussion.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.13" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p13.1" class="ltx_p"><span id="A2.p2.pic1.p13.1.1" class="ltx_text">2) deliverables/index.json.</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.14" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p14.1" class="ltx_p"><span id="A2.p2.pic1.p14.1.1" class="ltx_text">3) deliverables/plots/:</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.15" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p15.1" class="ltx_p"><span id="A2.p2.pic1.p15.1.1" class="ltx_text">- deliverables/plots/angular_error_histogram.png</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.16" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p16.1" class="ltx_p"><span id="A2.p2.pic1.p16.1.1" class="ltx_text">- deliverables/plots/error_by_residue_type.png</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.17" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p17.1" class="ltx_p"><span id="A2.p2.pic1.p17.1.1" class="ltx_text">- deliverables/plots/training_curves.png</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.18" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p18.1" class="ltx_p"><span id="A2.p2.pic1.p18.1.1" class="ltx_text">- deliverables/plots/runtime_memory_profile.png</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.19" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p19.1" class="ltx_p"><span id="A2.p2.pic1.p19.1.1" class="ltx_text">- deliverables/plots/ablation_equivariant_vs_invariant.png</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.20" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.20.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.20.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A2.p2.pic1.2.20.1.3" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p20.1" class="ltx_p">4) Reproducible code (Python): src/extract_sidechain_dataset.py, src/model_se3.py, src/train.py, src/evaluate.py, src/profile.py; requirements.txt.</span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.21" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p21.1" class="ltx_p"><span id="A2.p2.pic1.p21.1.1" class="ltx_text">5) results/metrics.json with MAE degrees, median error, per-residue breakdown, runtime.</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.22" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p22.1" class="ltx_p"><span id="A2.p2.pic1.p22.1.1" class="ltx_text">6) results/ablation_results.json for invariant baseline vs equivariant variants.</span></span>
+</span></span></span></span>
+<span id="A2.p2.pic1.2.23" class="ltx_p" style="width:440.3pt;"><span id="A2.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:70%;width:440.3pt;--ltx-fg-color:#000000;"><span id="A2.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:440.3pt;">
+<span id="A2.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A2.p2.pic1.p23.1" class="ltx_p"><span id="A2.p2.pic1.p23.1.1" class="ltx_text"></span></span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
