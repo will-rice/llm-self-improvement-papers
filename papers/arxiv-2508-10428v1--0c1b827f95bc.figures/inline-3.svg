@@ -1,0 +1,33 @@
+<svg id="A2.SS1.p2.pic1" class="ltx_picture" height="301.52" overflow="visible" version="1.1" viewbox="0 0 700 301.52" width="700"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,301.52) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.53 L 0 295.98 C 0 299.04 2.48 301.52 5.53 301.52 L 694.47 301.52 C 697.52 301.52 700 299.04 700 295.98 L 700 5.53 C 700 2.48 697.52 0 694.47 0 L 5.53 0 C 2.48 0 0 2.48 0 5.53 Z" /></g><g style="--ltx-fill-color:#FFF7EC;" fill="#FFF7EC" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 5.53 L 1.38 278.57 L 698.62 278.57 L 698.62 5.53 C 698.62 3.24 696.76 1.38 694.47 1.38 L 5.53 1.38 C 3.24 1.38 1.38 3.24 1.38 5.53 Z" /></g><g style="--ltx-fill-color:#FFF7EC;" fill="#FFF7EC" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 279.96 L 1.38 295.98 C 1.38 298.27 3.24 300.13 5.53 300.13 L 694.47 300.13 C 696.76 300.13 698.62 298.27 698.62 295.98 L 698.62 279.96 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.19 286.59)"><foreignobject style="--ltx-fo-width:42.33em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="585.73"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:42.33em;">
+<span id="A2.SS1.p2.pic1.1.1" class="ltx_p"><span id="A2.SS1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt Template of Planner</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.19 12.03)"><foreignobject style="--ltx-fo-width:46.36em;--ltx-fo-height:18.69em;--ltx-fo-depth:0.2em;font-size:10pt;" height="261.45" overflow="visible" transform="matrix(1 0 0 -1 0 258.68)" width="641.49"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.36em;">
+<span id="A2.SS1.p2.pic1.2.1" class="ltx_p"><span id="A2.SS1.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">As a top-tier StarCraft II strategist, your task is to give one or more commands based on the current game state. Only give commands which can be executed immediately, instead of waiting for certain events.
+<br class="ltx_break"></span></span>
+<span id="A2.SS1.p2.pic1.2.2" class="ltx_p"><span id="A2.SS1.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Aim
+<br class="ltx_break"><span id="A2.SS1.p2.pic1.2.2.1.1" class="ltx_text ltx_font_medium">Our final aim: destroy all enemies as soon as possible.
+<br class="ltx_break">Our strategy:
+<br class="ltx_break">- Resource collection: produce workers and gather minerals and gas
+<br class="ltx_break">- Development: build attacking units and structures
+<br class="ltx_break">- Attacking: concentrate forces to search and destroy enemies proactively
+<br class="ltx_break"></span></span></span>
+<span id="A2.SS1.p2.pic1.2.3" class="ltx_p"><span id="A2.SS1.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Current Game State
+<br class="ltx_break"><span id="A2.SS1.p2.pic1.2.3.1.1" class="ltx_text ltx_font_medium">{obs_text}
+<br class="ltx_break"></span></span></span>
+<span id="A2.SS1.p2.pic1.2.4" class="ltx_p"><span id="A2.SS1.p2.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Rules
+<br class="ltx_break"><span id="A2.SS1.p2.pic1.2.4.1.1" class="ltx_text ltx_font_medium">{rules_list}
+<br class="ltx_break"></span></span></span>
+<span id="A2.SS1.p2.pic1.2.5" class="ltx_p"><span id="A2.SS1.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Examples
+<br class="ltx_break"><span id="A2.SS1.p2.pic1.2.5.1.1" class="ltx_text ltx_font_medium">{plan_example}
+<br class="ltx_break"></span></span></span>
+<span id="A2.SS1.p2.pic1.2.6" class="ltx_p"><span id="A2.SS1.p2.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Think step by step, and then give commands as a list JSON in the following format wrapped with triple backticks:</span></span><pre id="A2.SS1.p2.pic1.2.7" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+‘‘‘
+[
+    &quot;&lt;command_1&gt;&quot;,
+    &quot;&lt;command_2&gt;&quot;,
+    ...
+]
+‘‘‘
+</pre>
+</span></span></span></foreignobject></g></g></svg>

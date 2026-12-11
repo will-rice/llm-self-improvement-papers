@@ -1,0 +1,48 @@
+<svg id="A2.T9.pic1" class="ltx_picture ltx_centering" height="1005.9" overflow="visible" version="1.1" viewbox="0 0 477.38 1005.9" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1005.9) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1000 C 0 1003.26 2.64 1005.9 5.91 1005.9 L 471.47 1005.9 C 474.73 1005.9 477.38 1003.26 477.38 1000 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1000 C 1.97 1002.17 3.73 1003.94 5.91 1003.94 L 471.47 1003.94 C 473.65 1003.94 475.41 1002.17 475.41 1000 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 229.36)"><foreignobject style="--ltx-fo-width:33.91em;--ltx-fo-height:59.6em;--ltx-fo-depth:16.84em;font-size:9.25pt;" height="978.36" overflow="visible" transform="matrix(1 0 0 -1 0 762.77)" width="434.02"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.T9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.91em;">
+<span id="A2.T9.pic1.1.1" class="ltx_p"><span id="A2.T9.pic1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">You are an autonomous intelligent agent tasked with navigating a web browser. You will be given a web GUI-based task. Specifically, you need to predict the next web page observation based on the current observation of the web browser and the given action.
+<br class="ltx_break">Here’s the information you’ll have:</span></span>
+<span id="A2.I4" class="ltx_itemize" style="--ltx-enum-leftmargin:1em;">
+<span id="A2.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i1.p1" class="ltx_para">
+<span id="A2.I4.i1.p1.1" class="ltx_p"><span id="A2.I4.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">The current web </span><span id="A2.I4.i1.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">page observation</span><span id="A2.I4.i1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, which lists the IDs of all interactive elements on the current web page with their text content if any, in the format [id] [tagType] [text content]. tagType is the type of the element, such as button, link, or textbox. text content is the text content of the element. For example, [1234] [button] [’Add to Cart’] means that there is a button with id 1234 and text content ’Add to Cart’ on the current web page. [] [StaticText] [text] means that the element is of some text that is not interactive.</span></span>
+</span></span>
+<span id="A2.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i2.p1" class="ltx_para">
+<span id="A2.I4.i2.p1.1" class="ltx_p"><span id="A2.I4.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">The given </span><span id="A2.I4.i2.p1.1.2" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">action</span><span id="A2.I4.i2.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">: This is the action you have already performed. The actions you have performed fall into several categories:</span></span>
+</span></span>
+</span>
+<span id="A2.T9.pic1.1.2" class="ltx_p"><span id="A2.T9.pic1.1.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">## <span id="A2.T9.pic1.1.2.1.1" class="ltx_text ltx_font_bold">Action Space
+<br class="ltx_break"></span>The actions you can perform fall into several categories:</span></span>
+<span id="A2.T9.pic1.1.3" class="ltx_p"><span id="A2.T9.pic1.1.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">### <span id="A2.T9.pic1.1.3.1.1" class="ltx_text ltx_font_bold">Page Operation Actions</span>:
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.2" class="ltx_text">click</span> [id]: This action clicks on an element with a specific id on the webpage.
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.3" class="ltx_text">type</span> [id] [content] [press_enter_after=0|1]: Use this to type the content into the field with id. By default, the &quot;Enter&quot; key is pressed after typing unless press_enter_after is set to 0.
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.4" class="ltx_text">hover</span> [id]: Hover over an element with id, this action may display hidden information about the element.
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.5" class="ltx_text">scroll</span> [direction=down|up]: Scroll the page up or down. This action will provide new or previously appeared page information.
+<br class="ltx_break">### <span id="A2.T9.pic1.1.3.1.6" class="ltx_text ltx_font_bold">URL Navigation Actions</span>:
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.7" class="ltx_text">goto</span> [url]: Navigate to a specific url.
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.8" class="ltx_text">go_back</span>: Navigate to the previously viewed page. 
+<br class="ltx_break">### <span id="A2.T9.pic1.1.3.1.9" class="ltx_text ltx_font_bold">Completion Action</span>:
+<br class="ltx_break"><span id="A2.T9.pic1.1.3.1.10" class="ltx_text">stop</span> [answer]: Issue this action when you believe the task is complete. If the objective is to find a text-based answer, provide the answer in the bracket. If you believe the task is impossible to complete, provide the answer as &quot;N/A&quot; in the bracket.
+<br class="ltx_break"></span></span>
+<span id="A2.T9.pic1.1.4" class="ltx_p"><span id="A2.T9.pic1.1.4.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">*IMPORTANT*
+<br class="ltx_break">To be successful, it is very important to follow the following rules:</span></span>
+<span id="A2.I5" class="ltx_enumerate" style="--ltx-enum-leftmargin:1em;">
+<span id="A2.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I5.i1.p1" class="ltx_para">
+<span id="A2.I5.i1.p1.1" class="ltx_p"><span id="A2.I5.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Please think step by step based on the current page observation and the actions taken, and give the maximum possible next page observation.</span></span>
+</span></span>
+<span id="A2.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I5.i2.p1" class="ltx_para">
+<span id="A2.I5.i2.p1.1" class="ltx_p"><span id="A2.I5.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">You should ensure the richness of the observations of the web page to be predicted and support the continuous operation process.</span></span>
+</span></span>
+<span id="A2.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I5.i3.p1" class="ltx_para">
+<span id="A2.I5.i3.p1.1" class="ltx_p"><span id="A2.I5.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Please generate the content of the next page in the correct format. Start with the phrase &quot;In summary, the next web page observation is&quot; and then add supplements within “‘&lt;your generated contents&gt;“‘. For example, &quot;In summary, the next web page observation is “‘Tab 0 (current): Projects ““&quot;.</span></span>
+</span></span>
+<span id="A2.I5.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I5.i4.p1" class="ltx_para">
+<span id="A2.I5.i4.p1.1" class="ltx_p"><span id="A2.I5.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">When you think you have achieved the full content prediction of the next page, issue a stop operation with [END]. Do not generate any content after stopping.&quot;&quot;&quot;,</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

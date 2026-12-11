@@ -1,0 +1,22 @@
+<svg id="A5.T5.pic1" class="ltx_picture ltx_centering" height="489.88" overflow="visible" version="1.1" viewbox="0 0 550 489.88" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,489.88) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#29297A;" fill="#29297A" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 481.32 C 0 486.05 3.84 489.88 8.57 489.88 L 541.43 489.88 C 546.16 489.88 550 486.05 550 481.32 L 550 8.57 C 550 3.84 546.16 0 541.43 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#EBEBF5;" fill="#EBEBF5" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 468.33 L 549.31 468.33 L 549.31 8.57 C 549.31 4.22 545.78 0.69 541.43 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g style="--ltx-fill-color:#6666B3;" fill="#6666B3" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 469.02 L 0.69 481.32 C 0.69 485.67 4.22 489.19 8.57 489.19 L 541.43 489.19 C 545.78 489.19 549.31 485.67 549.31 481.32 L 549.31 469.02 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 475.65)"><foreignobject style="--ltx-fo-width:32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="442.79"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.T5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32em;">
+<span id="A5.T5.pic1.1.1" class="ltx_p"><span id="A5.T5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">LLM Judge Prompt for Multi-Hop QA Tasks.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 15.19)"><foreignobject style="--ltx-fo-width:36.8em;--ltx-fo-height:31.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="444.02" overflow="visible" transform="matrix(1 0 0 -1 0 441.33)" width="509.21"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.T5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.8em;">
+<span id="A5.T5.pic1.2.1" class="ltx_p"><span id="A5.T5.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## <span id="A5.T5.pic1.2.1.1.1" class="ltx_text ltx_font_bold">TASK</span> 
+<br class="ltx_break">I need your help in evaluating an answer provided by an LLM against a ground truth answer. Your task is to determine if the ground truth answer is present in the LLM’s response. Please analyze the provided data and make a decision. 
+<br class="ltx_break">## <span id="A5.T5.pic1.2.1.1.2" class="ltx_text ltx_font_bold">Instruction</span> 
+<br class="ltx_break">1. Carefully compare the “Predicted Answer” with the “Ground Truth Answer”. 
+<br class="ltx_break">2. Consider the substance of the answers - look for equivalent information or correct answers. Do not focus on exact wording unless the exact wording is crucial to the meaning. 
+<br class="ltx_break">3. Your final decision should be based on whether the meaning and the vital facts of the “Ground Truth Answer” are present in the “Predicted Answer”. 
+<br class="ltx_break">4. Your decision <span id="A5.T5.pic1.2.1.1.3" class="ltx_text ltx_font_bold">must be</span> one of the “[[YES]]” or “[[NO]]”. 
+<br class="ltx_break">## <span id="A5.T5.pic1.2.1.1.4" class="ltx_text ltx_font_bold">Input Data</span> 
+<br class="ltx_break">- Question: {question} 
+<br class="ltx_break">- Predicted Answer: {predicted answer} 
+<br class="ltx_break">- Ground Truth Answer: {ground truth} 
+<br class="ltx_break">## <span id="A5.T5.pic1.2.1.1.5" class="ltx_text ltx_font_bold">Output Format</span> 
+<br class="ltx_break">Provide your final evaluation in the following format: 
+<br class="ltx_break">“Explanation:” “How you made the decision” 
+<br class="ltx_break">“Decision:” “[[YES]]” or “[[NO]]” 
+<br class="ltx_break">Please proceed with the evaluation.</span></span>
+</span></span></span></foreignobject></g></g></svg>
