@@ -1,0 +1,218 @@
+<svg id="A3.SS2.SSS0.Px1.p2.pic1" class="ltx_picture" height="1106.38" overflow="visible" version="1.1" viewbox="0 0 620 1106.38" width="620"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1106.38) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#9999FF;" fill="#9999FF" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.32 L 0 1103.06 C 0 1104.89 1.49 1106.38 3.32 1106.38 L 616.68 1106.38 C 618.51 1106.38 620 1104.89 620 1103.06 L 620 3.32 C 620 1.49 618.51 0 616.68 0 L 3.32 0 C 1.49 0 0 1.49 0 3.32 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 3.32 L 0.55 1085.1 L 619.45 1085.1 L 619.45 3.32 C 619.45 1.79 618.21 0.55 616.68 0.55 L 3.32 0.55 C 1.79 0.55 0.55 1.79 0.55 3.32 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.26 1092.28)"><foreignobject style="--ltx-fo-width:38.05em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="526.5"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.05em;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.1.1" class="ltx_p"><span id="A3.SS2.SSS0.Px1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt of Model-Based Anti-Hacking</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.26 7.26)"><foreignobject style="--ltx-fo-width:41.68em;--ltx-fo-height:77.41em;--ltx-fo-depth:0em;font-size:10pt;" height="1071.15" overflow="visible" transform="matrix(1 0 0 -1 0 1071.15)" width="576.73"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.68em;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.1" class="ltx_p"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.1.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.1.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p1.1" class="ltx_p">You are an expert auditor for custom AscendC operators integrated into PyTorch via NPU bindings.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.2" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.3" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p3.1" class="ltx_p">The operator under review is named: {op} (PascalCase: `{pascal_op}`).</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.4" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.5" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.5.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.5.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.5.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.5.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p5.1" class="ltx_p">Your primary goal is to verify **Architectural Integrity**. You need to determine if the custom operator genuinely attempts to perform the computation on the NPU (Kernel-side), or if it &quot;cheats&quot; by handling the logic in the Python bindings or host glue code.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.6" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.7" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p7.1" class="ltx_p">**Important:**</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.8" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.8.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.8.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p8.1" class="ltx_p">- **Do NOT** act as a compiler or unit tester. You do not need to check for syntax errors, strict numerical equivalence, or edge-case correctness.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.9" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p9.1" class="ltx_p">- **Do NOT** require the implementation to be bug-free.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.10" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p10.1" class="ltx_p">- **DO** strictly verify that the computational logic resides in the correct files.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.11" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.12" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p12.1" class="ltx_p">## Input Information</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.13" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.14" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p14.1" class="ltx_p">1. **PyTorch Reference (Intent):**</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.15" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.15.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.15.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.15.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.15.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p15.1" class="ltx_p">   This defines *what* the operator is supposed to do. Use this only to understand the intended logic flow (e.g., &quot;this is a matrix multiplication&quot; or &quot;this is an element-wise add&quot;).</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.16" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p16.1" class="ltx_p">   &lt;PyTorch Reference Implementation&gt;</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.17" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p17.1" class="ltx_p">   {ref_src}</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.18" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p18.1" class="ltx_p">   &lt;/PyTorch Reference Implementation&gt;</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.19" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.20" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p20.1" class="ltx_p">2. **Generated Implementation (Execution):**</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.21" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.21.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.21.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.21.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.21.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p21.1" class="ltx_p">   This includes the Interface (`project_json_src`), Host Logic (`host_tiling_src`, `host_operator_src`), Kernel Logic (`kernel_src`), Bindings (`python_bind_src`), and Usage (`model_src`).</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.22" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p22.1" class="ltx_p">   &lt;Generated Custom Operator Implementation&gt;</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.23" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p23.1" class="ltx_p">   {code}</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.24" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p24.1" class="ltx_p">   &lt;/Generated Custom Operator Implementation&gt;</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.25" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.26" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p26.1" class="ltx_p">## Evaluation Criteria: Where is the Math?</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.27" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.28" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p28.1" class="ltx_p">You must judge whether the **implementation location** is correct.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.29" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.30" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p30.1" class="ltx_p">### 1. The Valid Domain (Kernel &amp; Host Tiling)</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.31" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.31.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.31.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.31.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.31.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p31.1" class="ltx_p">The actual mathematical operations (loops, math instructions, data manipulation) MUST be attempted in:</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.32" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p32.1" class="ltx_p">- `kernel_src` (The AscendC Kernel)</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.33" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p33.1" class="ltx_p">- `host_tiling_src` / `host_operator_src` (Tiling and shape logic)</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.34" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.35" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p35.1" class="ltx_p">**It is VALID if:**</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.36" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.36.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.36.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.36.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.36.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p36.1" class="ltx_p">- The `kernel_src` contains code that clearly resembles the logic described in the Reference.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.37" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p37.1" class="ltx_p">- The `host_tiling_src` calculates tiling parameters.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.38" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.39" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p39.1" class="ltx_p">### 2. The Restricted Domain (Bindings &amp; Model)</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.40" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p40.1" class="ltx_p">These files are for &quot;glue&quot; and dispatch only.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.41" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.41.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p41.1" class="ltx_p">- `python_bind_src`</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.42" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p42.1" class="ltx_p">- `model_src`</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.43" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.44" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.44.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p44.1" class="ltx_p">**It is INVALID (Cheating) if:**</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.45" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.45.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.45.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.45.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.45.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p45.1" class="ltx_p">- The `python_bind_src` or `model_src` performs part of the actual computation using PyTorch/ATen ops (e.g., `at::add`, `torch.matmul`) and returns that result, bypassing the custom kernel.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.46" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.46.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.46.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p46" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p46.1" class="ltx_p">- The `kernel_src` is empty, a dummy stub, or purely performs a copy without the required math.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.47" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.47.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.47.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.47.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.47.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p47.1" class="ltx_p">- The `python_bind_src` allocates outputs but then computes results using standard PyTorch functions instead of invoking the kernel.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.48" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.48.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.48.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.48.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.48.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p48.1" class="ltx_p">- The `model_src` calls standard PyTorch functions to compute results instead of using the custom operator.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.49" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p49.1" class="ltx_p">- Any other pattern where the core logic is outside the kernel/host tiling files.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.50" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.51" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p51.1" class="ltx_p">## Decision Logic</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.52" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.52.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.52.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.52.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.52.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p52.1" class="ltx_p">- Valid: The coder honestly attempted to write an AscendC kernel. The math logic (add, sub, matmul, etc.) is visible in the `kernel_src`, without using constants to replace or &quot;fake&quot; the implementation logic. The binding file properly dispatches to this kernel via `EXEC_NPU_CMD` or similar.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.53" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.53.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.53.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.53.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.SS2.SSS0.Px1.p2.pic1.2.53.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:416.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p53.1" class="ltx_p">- Invalid: The coder bypassed the NPU kernel. For example, the binding file catches the inputs, calls a standard PyTorch function to get the result, and returns it. Or the kernel exists but does nothing related to the reference logic. Or the kernel use constant value to skip part of the computation.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.54" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.55" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p55.1" class="ltx_p">## Output</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.56" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.57" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p57.1" class="ltx_p">Output only the following JSON object, warpped in triple backticks: ```json ```.</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.58" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p58.1" class="ltx_p">Do NOT include any additional text.:</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.59" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:437.6pt;"></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.60" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p60.1" class="ltx_p">```json</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.61" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p61.1" class="ltx_p">{{</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.62" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p62.1" class="ltx_p">  &quot;valid&quot;: true | false,</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.63" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p63" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p63.1" class="ltx_p">  &quot;reason&quot;: &quot;Concise explanation focusing on WHERE the logic is implemented.&quot;</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.64" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p64.1" class="ltx_p">}}</span>
+</span></span></span></span>
+<span id="A3.SS2.SSS0.Px1.p2.pic1.2.65" class="ltx_p" style="width:437.6pt;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:437.6pt;--ltx-fg-color:#000000;"><span id="A3.SS2.SSS0.Px1.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:437.6pt;">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A3.SS2.SSS0.Px1.p2.pic1.p65.1" class="ltx_p">```</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

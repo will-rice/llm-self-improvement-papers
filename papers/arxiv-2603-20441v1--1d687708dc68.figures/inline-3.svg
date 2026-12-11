@@ -1,0 +1,33 @@
+<svg id="A4.SS3.p1.pic1" class="ltx_picture" height="314.13" overflow="visible" version="1.1" viewbox="0 0 620.49 314.13" width="620.49"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,314.13) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 310.67 C 0 312.58 1.55 314.13 3.46 314.13 L 617.03 314.13 C 618.94 314.13 620.49 312.58 620.49 310.67 L 620.49 3.46 C 620.49 1.55 618.94 0 617.03 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 310.67 C 0.69 312.2 1.93 313.44 3.46 313.44 L 617.03 313.44 C 618.56 313.44 619.8 312.2 619.8 310.67 L 619.8 3.46 C 619.8 1.93 618.56 0.69 617.03 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 13.62)"><foreignobject style="--ltx-fo-width:43.17em;--ltx-fo-height:20.98em;--ltx-fo-depth:0.25em;font-size:10pt;" height="293.81" overflow="visible" transform="matrix(1 0 0 -1 0 290.35)" width="597.35"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.17em;">
+<span id="A4.SS3.p1.pic1.1.1" class="ltx_p"><span id="A4.SS3.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Developer:<span id="A4.SS3.p1.pic1.1.1.1.1" class="ltx_text ltx_font_medium"> You are an answer verification agent. Your task is to determine whether the provided answer is numerically and logically correct with respect to the question. 
+<br class="ltx_break"></span></span></span>
+<span id="A4.SS3.p1.pic1.1.2" class="ltx_p"><span id="A4.SS3.p1.pic1.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions:<span id="A4.SS3.p1.pic1.1.2.1.1" class="ltx_text"></span></span></span>
+<span id="A4.I3" class="ltx_itemize">
+<span id="A4.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i1.p1" class="ltx_para">
+<span id="A4.I3.i1.p1.1" class="ltx_p"><span id="A4.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Extract the final answer.</span></span>
+</span></span>
+<span id="A4.I3.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i2.p1" class="ltx_para">
+<span id="A4.I3.i2.p1.1" class="ltx_p"><span id="A4.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Briefly check whether the answer satisfies the numeric or logical constraints of the question.</span></span>
+</span></span>
+<span id="A4.I3.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A4.I3.i3.p1" class="ltx_para">
+<span id="A4.I3.i3.p1.1" class="ltx_p"><span id="A4.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Focus on correctness, not writing style or explanation quality.</span></span>
+</span></span>
+</span>
+<span id="A4.SS3.p1.pic1.1.3" class="ltx_p"><span id="A4.SS3.p1.pic1.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Here are some assessment examples:<span id="A4.SS3.p1.pic1.1.3.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">Each example includes a question, an answer, an analysis of the answer, and a final assessment (&quot;correct&quot; or &quot;incorrect&quot;).
+Learn from these examples how to assess the correctness of reasoning.
+<br class="ltx_break">{examples}
+<br class="ltx_break"></span></span></span>
+<span id="A4.SS3.p1.pic1.1.4" class="ltx_p"><span id="A4.SS3.p1.pic1.1.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Now assess the following case (do not repeat the answer in the analysis):<span id="A4.SS3.p1.pic1.1.4.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">Question: {question}
+<br class="ltx_break">Answer: {answer}
+<br class="ltx_break"></span></span></span>
+<span id="A4.SS3.p1.pic1.1.5" class="ltx_p"><span id="A4.SS3.p1.pic1.1.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format:
+<br class="ltx_break"><span id="A4.SS3.p1.pic1.1.5.1.1" class="ltx_text ltx_font_medium">Analysis: &lt;brief reason &gt;
+<br class="ltx_break">Assessment: &lt;correct/ incorrect &gt;
+<br class="ltx_break"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

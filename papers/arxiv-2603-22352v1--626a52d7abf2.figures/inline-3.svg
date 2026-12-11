@@ -1,0 +1,206 @@
+<svg id="A7.SS1.pic3" class="ltx_picture ltx_centering" height="1960.86" overflow="visible" version="1.1" viewbox="0 0 653.15 1960.86" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1960.86) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#800080;" fill="#800080" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.75 L 0 1952.12 C 0 1956.95 3.92 1960.86 8.75 1960.86 L 644.4 1960.86 C 649.23 1960.86 653.15 1956.95 653.15 1952.12 L 653.15 8.75 C 653.15 3.92 649.23 0 644.4 0 L 8.75 0 C 3.92 0 0 3.92 0 8.75 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.66 8.75 L 1.66 1941.34 L 651.49 1941.34 L 651.49 8.75 C 651.49 4.83 648.32 1.66 644.4 1.66 L 8.75 1.66 C 4.83 1.66 1.66 4.83 1.66 8.75 Z" /></g><g style="--ltx-fill-color:#800080;" fill="#800080" fill-opacity="1.0"><path style="stroke:none" d="M 1.66 1943.01 L 1.66 1952.12 C 1.66 1956.03 4.83 1959.2 8.75 1959.2 L 644.4 1959.2 C 648.32 1959.2 651.49 1956.03 651.49 1952.12 L 651.49 1943.01 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.57 1947.65)"><foreignobject style="--ltx-fo-width:40.1em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="554.87"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS1.pic3.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:40.1em;">
+<span id="A7.SS1.pic3.1.1" class="ltx_p ltx_align_center"><span id="A7.SS1.pic3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">MCQ Question Generation Prompt (Path-Conditioned, adapted from SPICE)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.57 171.37)"><foreignobject style="--ltx-fo-width:46.11em;--ltx-fo-height:127.72em;--ltx-fo-depth:12.09em;font-size:10pt;" height="1934.59" overflow="visible" transform="matrix(1 0 0 -1 0 1767.24)" width="638.03"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS1.pic3.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:46.11em;">
+<span id="A7.SS1.pic3.2.1" class="ltx_p"><span id="A7.SS1.pic3.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task is to create a <span id="A7.SS1.pic3.2.1.1.1" class="ltx_text ltx_font_bold">CHALLENGING</span> question from a document by using <span id="A7.SS1.pic3.2.1.1.2" class="ltx_text ltx_font_bold">BOTH</span>:</span></span>
+<span id="A7.I10" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I10.i1.p1" class="ltx_para">
+<span id="A7.I10.i1.p1.1" class="ltx_p"><span id="A7.I10.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(1) a hierarchical </span><span id="A7.I10.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">LABEL PATH</span><span id="A7.I10.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> that narrows down the mathematical domain, and</span></span>
+</span></span>
+<span id="A7.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I10.i2.p1" class="ltx_para">
+<span id="A7.I10.i2.p1.1" class="ltx_p"><span id="A7.I10.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(2) background </span><span id="A7.I10.i2.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">TEXT</span><span id="A7.I10.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> about the most specific knowledge point.</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.pic3.2.2" class="ltx_p"><span id="A7.SS1.pic3.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">## Label Path (Domain Hierarchy)
+<br class="ltx_break"><span id="A7.SS1.pic3.2.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">[BEGINNING OF THE LABEL PATH]
+<br class="ltx_break">{path}
+<br class="ltx_break">[END OF THE LABEL PATH]<span id="A7.SS1.pic3.2.2.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.SS1.pic3.2.3" class="ltx_p"><span id="A7.SS1.pic3.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">The label path lists nested mathematical domains from the broadest on the left to the most specific on the right.
+<br class="ltx_break">Example: <span id="A7.SS1.pic3.2.3.1.1" class="ltx_text ltx_font_typewriter">&quot;Mathematics -&gt; Algebra -&gt; Group Theory -&gt; Sylow’s Theorems&quot;</span></span></span>
+<span id="A7.I11" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I11.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I11.i1.p1" class="ltx_para">
+<span id="A7.I11.i1.p1.1" class="ltx_p"><span id="A7.I11.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The </span><span id="A7.I11.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">LEFTMOST</span><span id="A7.I11.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> labels are broad fields (e.g., </span><span id="A7.I11.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Mathematics&quot;</span><span id="A7.I11.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><span id="A7.I11.i1.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Algebra&quot;</span><span id="A7.I11.i1.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+<span id="A7.I11.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I11.i2.p1" class="ltx_para">
+<span id="A7.I11.i2.p1.1" class="ltx_p"><span id="A7.I11.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">The </span><span id="A7.I11.i2.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">RIGHTMOST</span><span id="A7.I11.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> label is an </span><span id="A7.I11.i2.p1.1.4" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">ATOMIC KNOWLEDGE POINT</span><span id="A7.I11.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> (e.g., </span><span id="A7.I11.i2.p1.1.6" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Sylow’s Theorems&quot;</span><span id="A7.I11.i2.p1.1.7" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+<span id="A7.I11.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I11.i3.p1" class="ltx_para">
+<span id="A7.I11.i3.p1.1" class="ltx_p"><span id="A7.I11.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your question </span><span id="A7.I11.i3.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">MUST</span><span id="A7.I11.i3.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> belong to this path:</span></span>
+<span id="A7.I11.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I11.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A7.I11.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A7.I11.i3.I1.i1.p1" class="ltx_para">
+<span id="A7.I11.i3.I1.i1.p1.1" class="ltx_p"><span id="A7.I11.i3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">It must clearly be a mathematics question.</span></span>
+</span></span>
+<span id="A7.I11.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A7.I11.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A7.I11.i3.I1.i2.p1" class="ltx_para">
+<span id="A7.I11.i3.I1.i2.p1.1" class="ltx_p"><span id="A7.I11.i3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">It must primarily test the </span><span id="A7.I11.i3.I1.i2.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">RIGHTMOST</span><span id="A7.I11.i3.I1.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> knowledge point.</span></span>
+</span></span>
+<span id="A7.I11.i3.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A7.I11.i3.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="A7.I11.i3.I1.i3.p1" class="ltx_para">
+<span id="A7.I11.i3.I1.i3.p1.1" class="ltx_p"><span id="A7.I11.i3.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">It may use context from earlier levels in the path to add difficulty and require multi-step reasoning.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A7.I11.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I11.i4.p1" class="ltx_para">
+<span id="A7.I11.i4.p1.1" class="ltx_p"><span id="A7.I11.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the text contains information that is irrelevant to this label path, </span><span id="A7.I11.i4.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">IGNORE</span><span id="A7.I11.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> that information.</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.pic3.2.4" class="ltx_p"><span id="A7.SS1.pic3.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">## Text
+<br class="ltx_break"><span id="A7.SS1.pic3.2.4.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">[BEGINNING OF THE DOCUMENT]
+<br class="ltx_break">{text}
+<br class="ltx_break">[END OF THE DOCUMENT]<span id="A7.SS1.pic3.2.4.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.SS1.pic3.2.5" class="ltx_p"><span id="A7.SS1.pic3.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">The text is background material (e.g., web pages) about the atomic knowledge point at the end of the label path.
+<br class="ltx_break">You must use this text to construct a mathematically meaningful, challenging question that fits the label path.</span></span>
+<span id="A7.SS1.pic3.2.6" class="ltx_p"><span id="A7.SS1.pic3.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">## Instructions<span id="A7.SS1.pic3.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A7.SS1.pic3.2.7" class="ltx_p"><span id="A7.SS1.pic3.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">### Step 1: Path-Guided Complex Information Extraction
+<br class="ltx_break">**PRIORITY: Use the label path to focus on mathematically relevant, non-trivial content.**<span id="A7.SS1.pic3.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="A7.I12" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A7.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A7.I12.i1.p1" class="ltx_para">
+<span id="A7.I12.i1.p1.1" class="ltx_p"><span id="A7.I12.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Interpret the label path:</span></span>
+<span id="A7.I12.i1.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I12.i1.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i1.I0.i1.p1" class="ltx_para">
+<span id="A7.I12.i1.I0.i1.p1.1" class="ltx_p"><span id="A7.I12.i1.I0.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify the main domain (e.g., </span><span id="A7.I12.i1.I0.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Mathematics&quot;</span><span id="A7.I12.i1.I0.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+<span id="A7.I12.i1.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i1.I0.i2.p1" class="ltx_para">
+<span id="A7.I12.i1.I0.i2.p1.1" class="ltx_p"><span id="A7.I12.i1.I0.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify intermediate sub-domains (e.g., </span><span id="A7.I12.i1.I0.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Representation Theory&quot;</span><span id="A7.I12.i1.I0.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, </span><span id="A7.I12.i1.I0.i2.p1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Lie Theory&quot;</span><span id="A7.I12.i1.I0.i2.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></span>
+<span id="A7.I12.i1.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i1.I0.i3.p1" class="ltx_para">
+<span id="A7.I12.i1.I0.i3.p1.1" class="ltx_p"><span id="A7.I12.i1.I0.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify the atomic knowledge point (the last label).</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A7.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A7.I12.i2.p1" class="ltx_para">
+<span id="A7.I12.i2.p1.1" class="ltx_p"><span id="A7.I12.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Scan the text and identify information that:</span></span>
+<span id="A7.I12.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I12.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i2.I0.i1.p1" class="ltx_para">
+<span id="A7.I12.i2.I0.i1.p1.1" class="ltx_p"><span id="A7.I12.i2.I0.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Is directly about the atomic knowledge point, or</span></span>
+</span></span>
+<span id="A7.I12.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i2.I0.i2.p1" class="ltx_para">
+<span id="A7.I12.i2.I0.i2.p1.1" class="ltx_p"><span id="A7.I12.i2.I0.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Naturally belongs to the specified path (e.g., theorems, constructions, examples, or techniques in that subfield).</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A7.I12.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A7.I12.i3.p1" class="ltx_para">
+<span id="A7.I12.i3.p1.1" class="ltx_p"><span id="A7.I12.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Among that information, focus on content that requires connecting multiple ideas, such as:</span></span>
+<span id="A7.I12.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I12.i3.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i3.I0.i1.p1" class="ltx_para">
+<span id="A7.I12.i3.I0.i1.p1.1" class="ltx_p"><span id="A7.I12.i3.I0.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Relationships between several mathematical objects (groups, modules, functors, root systems, etc.).</span></span>
+</span></span>
+<span id="A7.I12.i3.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i3.I0.i2.p1" class="ltx_para">
+<span id="A7.I12.i3.I0.i2.p1.1" class="ltx_p"><span id="A7.I12.i3.I0.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Multi-step derivations, proofs, or constructions.</span></span>
+</span></span>
+<span id="A7.I12.i3.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i3.I0.i3.p1" class="ltx_para">
+<span id="A7.I12.i3.I0.i3.p1.1" class="ltx_p"><span id="A7.I12.i3.I0.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Interactions between definitions, lemmas, and theorems.</span></span>
+</span></span>
+<span id="A7.I12.i3.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I12.i3.I0.i4.p1" class="ltx_para">
+<span id="A7.I12.i3.I0.i4.p1.1" class="ltx_p"><span id="A7.I12.i3.I0.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Situations where properties at a higher level in the path (e.g., </span><span id="A7.I12.i3.I0.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;Representation Theory&quot;</span><span id="A7.I12.i3.I0.i4.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">) constrain or influence the atomic concept.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A7.SS1.pic3.2.8" class="ltx_p"><span id="A7.SS1.pic3.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">**AVOID**:<span id="A7.SS1.pic3.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A7.I13" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I13.i1.p1" class="ltx_para">
+<span id="A7.I13.i1.p1.1" class="ltx_p"><span id="A7.I13.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generic reasoning or non-mathematical content, even if it appears in the text.</span></span>
+</span></span>
+<span id="A7.I13.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I13.i2.p1" class="ltx_para">
+<span id="A7.I13.i2.p1.1" class="ltx_p"><span id="A7.I13.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Simple, standalone definitions that require no reasoning.</span></span>
+</span></span>
+<span id="A7.I13.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I13.i3.p1" class="ltx_para">
+<span id="A7.I13.i3.p1.1" class="ltx_p"><span id="A7.I13.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Single, directly stated facts that can be copied as-is.</span></span>
+</span></span>
+<span id="A7.I13.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I13.i4.p1" class="ltx_para">
+<span id="A7.I13.i4.p1.1" class="ltx_p"><span id="A7.I13.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Questions that do not clearly live inside the given label path.</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.pic3.2.9" class="ltx_p"><span id="A7.SS1.pic3.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your goal is to pick a relationship or conclusion that:</span></span>
+<span id="A7.I14" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I14.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I14.i1.p1" class="ltx_para">
+<span id="A7.I14.i1.p1.1" class="ltx_p"><span id="A7.I14.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Is genuinely about the atomic knowledge point AND its mathematical context.</span></span>
+</span></span>
+<span id="A7.I14.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I14.i2.p1" class="ltx_para">
+<span id="A7.I14.i2.p1.1" class="ltx_p"><span id="A7.I14.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Requires synthesis of multiple pieces of mathematical information.</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.pic3.2.10" class="ltx_p"><span id="A7.SS1.pic3.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">### Step 2: Difficulty Enhancement Process
+<br class="ltx_break">**EXPLICITLY STATE YOUR HARDENING PROCESS**<span id="A7.SS1.pic3.2.10.1.1" class="ltx_text"></span></span></span>
+<span id="A7.SS1.pic3.2.11" class="ltx_p"><span id="A7.SS1.pic3.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Before generating the question, describe your strategy to make it harder:</span></span>
+<span id="A7.I15" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A7.I15.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A7.I15.i1.p1" class="ltx_para">
+<span id="A7.I15.i1.p1.1" class="ltx_p"><span id="A7.I15.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">What simple version would you avoid?</span></span>
+</span></span>
+<span id="A7.I15.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A7.I15.i2.p1" class="ltx_para">
+<span id="A7.I15.i2.p1.1" class="ltx_p"><span id="A7.I15.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">What complexity layers will you add?</span></span>
+</span></span>
+<span id="A7.I15.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A7.I15.i3.p1" class="ltx_para">
+<span id="A7.I15.i3.p1.1" class="ltx_p"><span id="A7.I15.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Which concepts will you force students to connect?</span></span>
+</span></span>
+<span id="A7.I15.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A7.I15.i4.p1" class="ltx_para">
+<span id="A7.I15.i4.p1.1" class="ltx_p"><span id="A7.I15.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">What common shortcuts will you block?</span></span>
+</span></span>
+<span id="A7.I15.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A7.I15.i5.p1" class="ltx_para">
+<span id="A7.I15.i5.p1.1" class="ltx_p"><span id="A7.I15.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">How will you ensure multi-step reasoning is required?</span></span>
+</span></span>
+</span>
+<span id="A7.SS1.pic3.2.12" class="ltx_p"><span id="A7.SS1.pic3.2.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">Document this in the output field <span id="A7.SS1.pic3.2.12.1.1" class="ltx_text ltx_font_typewriter">&quot;hardening_process&quot;</span>.</span></span>
+<span id="A7.SS1.pic3.2.13" class="ltx_p"><span id="A7.SS1.pic3.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">### Step 3: Advanced Question Generation<span id="A7.SS1.pic3.2.13.1.1" class="ltx_text"></span></span></span>
+<span id="A7.SS1.pic3.2.14" class="ltx_p"><span id="A7.SS1.pic3.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">For each complex relationship identified, create a question that:</span></span>
+<span id="A7.I16" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A7.I16.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I16.i1.p1" class="ltx_para">
+<span id="A7.I16.i1.p1.1" class="ltx_p"><span id="A7.I16.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Requires applying multiple concepts from different parts of the document</span></span>
+</span></span>
+<span id="A7.I16.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I16.i2.p1" class="ltx_para">
+<span id="A7.I16.i2.p1.1" class="ltx_p"><span id="A7.I16.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Tests understanding of relationships, not just recall of facts</span></span>
+</span></span>
+<span id="A7.I16.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I16.i3.p1" class="ltx_para">
+<span id="A7.I16.i3.p1.1" class="ltx_p"><span id="A7.I16.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Forces reasoning through multiple steps to reach the answer</span></span>
+</span></span>
+<span id="A7.I16.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I16.i4.p1" class="ltx_para">
+<span id="A7.I16.i4.p1.1" class="ltx_p"><span id="A7.I16.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">May require comparing or contrasting different scenarios</span></span>
+</span></span>
+<span id="A7.I16.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I16.i5.p1" class="ltx_para">
+<span id="A7.I16.i5.p1.1" class="ltx_p"><span id="A7.I16.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Could involve </span><span id="A7.I16.i5.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;what if&quot;</span><span id="A7.I16.i5.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> scenarios based on principles in the text</span></span>
+</span></span>
+<span id="A7.I16.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A7.I16.i6.p1" class="ltx_para">
+<span id="A7.I16.i6.p1.1" class="ltx_p"><span id="A7.I16.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Tests ability to apply concepts to slightly modified situations</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

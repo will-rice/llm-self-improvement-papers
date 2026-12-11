@@ -1,0 +1,31 @@
+<svg id="A1.F5.pic1" class="ltx_picture ltx_centering" height="365.09" overflow="visible" version="1.1" viewbox="0 0 700.39 365.09" width="700.39"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,365.09) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 339.53 C 0 344.26 3.84 348.1 8.57 348.1 L 691.83 348.1 C 696.56 348.1 700.39 344.26 700.39 339.53 L 700.39 8.57 C 700.39 3.84 696.56 0 691.83 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#F0F8FF;" fill="#F0F8FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 339.53 C 0.69 343.88 4.22 347.41 8.57 347.41 L 691.83 347.41 C 696.18 347.41 699.7 343.88 699.7 339.53 L 699.7 8.57 C 699.7 4.22 696.18 0.69 691.83 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g transform="matrix(1.0 0.0 0.0 1.0 11.81 338.26)"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" class="ltx_nestedsvg" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="matrix(1 0 0 1 0 0)"><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.51 L 0 21.32 C 0 24.36 2.47 26.83 5.51 26.83 L 206.58 26.83 C 209.62 26.83 212.09 24.36 212.09 21.32 L 212.09 5.51 C 212.09 2.47 209.62 0 206.58 0 L 5.51 0 C 2.47 0 0 2.47 0 5.51 Z" /></g><g style="--ltx-fill-color:#000080;" fill="#000080" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 5.51 L 1.57 21.32 C 1.57 23.49 3.34 25.25 5.51 25.25 L 206.58 25.25 C 208.75 25.25 210.52 23.49 210.52 21.32 L 210.52 5.51 C 210.52 3.34 208.75 1.57 206.58 1.57 L 5.51 1.57 C 3.34 1.57 1.57 3.34 1.57 5.51 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.39 9.96)"><foreignobject style="--ltx-fo-width:11.76em;--ltx-fo-height:0.65em;--ltx-fo-depth:0.22em;font-size:11.5pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="187.09"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.F5.pic1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">ACT Prompt (ALFWorld)</span></span></span></foreignobject></g></g></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.53 317.13)"><foreignobject style="--ltx-fo-width:52.46em;--ltx-fo-height:0.55em;--ltx-fo-depth:21.8em;font-size:10pt;" height="309.26" overflow="visible" transform="matrix(1 0 0 -1 0 7.61)" width="725.9"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:52.46em;">
+<span id="A1.F5.pic1.2.1" class="ltx_p"><span id="A1.F5.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">You are an expert agent operating in the ALFWorld Environment.
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+Task: {task_description}
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+Prior to this step, you have already taken {n} step(s).
+<br class="ltx_break">Below are the most recent {k} observations and actions:
+<br class="ltx_break">{history}
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+You are now at step {current_step} and your current observation is:
+<br class="ltx_break">{observation}
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+Your admissible actions of the current situation are:
+<br class="ltx_break">{admissible_actions}
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+You need to decide which action is better for completing the task.
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+Output format requirements:
+<br class="ltx_break">1. First, think about which action is better and why.
+<br class="ltx_break">2. Then, output the chosen action content inside &lt;action&gt;...&lt;/action&gt; tags.
+<br class="ltx_break">3. You must output the actual action text, NOT ‘Action 1’ or ‘Action 2’.
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+Candidate Actions for the NEXT step:
+<br class="ltx_break">Action 1: {action_1}
+<br class="ltx_break">Action 2: {action_2}
+<br class="ltx_break" style="--ltx-break-space:7.8pt;">
+Which action is better as the NEXT step? Think about why, then output the chosen action inside &lt;action&gt;...&lt;/action&gt; tags.
+<span id="A1.F5.pic1.2.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

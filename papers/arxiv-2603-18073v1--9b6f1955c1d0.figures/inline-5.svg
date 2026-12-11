@@ -1,0 +1,23 @@
+<svg id="A1.S6.SS1.SSS0.Px1.p2.pic1" class="ltx_picture" height="237.54" overflow="visible" version="1.1" viewbox="0 0 600 237.54" width="600"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,237.54) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#D9D9D9;" fill="#D9D9D9" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 232.91 C 0 235.46 2.07 237.54 4.63 237.54 L 595.37 237.54 C 597.93 237.54 600 235.46 600 232.91 L 600 4.63 C 600 2.07 597.93 0 595.37 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 232.91 C 0.69 235.08 2.45 236.84 4.63 236.84 L 595.37 236.84 C 597.55 236.84 599.31 235.08 599.31 232.91 L 599.31 4.63 C 599.31 2.45 597.55 0.69 595.37 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.45 216.24)"><foreignobject style="--ltx-fo-width:40.26em;--ltx-fo-height:0.49em;--ltx-fo-depth:14.58em;font-size:10pt;" class="ltx_minipage" height="208.48" overflow="visible" transform="matrix(1 0 0 -1 0 6.76)" width="40.26em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A1.S6.SS1.SSS0.Px1.p2.pic1.1" class="ltx_verbatim ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">As a knowledge analyzer, your task is to dissect and understand an article provided by the user.
+You are required to perform the following steps:
+1. Summarize the Article: Provide a concise summary of the entire article, capturing the main
+points and themes.
+2. Extract Entities: Identify and list all significant &quot;nouns&quot; or entities mentioned within the
+article. These entities should include but not limited to:
+    * People: Any individuals mentioned in the article, using the names or references provided.
+    * Places: Both specific locations and abstract spaces relevant to the content.
+    * Object: Any concrete object that is referenced by the provided content.
+    * Concepts: Any significant abstract ideas or themes that are central to the article’s
+      discussion.
+
+Try to exhaust as many entities as possible. Your response should be  structured in a JSON format
+to organize the information effectively. Ensure that the summary is brief yet comprehensive, and
+the list of entities is detailed and accurate.
+
+Here is the format you should use for your response:
+
+{
+  &quot;summary&quot;:  &quot;&lt;A concise summary of the article&gt;&quot;,
+  &quot;entities&quot;: [&quot;entity1&quot;, &quot;entity2&quot;, ...]
+}
+</pre></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,47 @@
+<svg id="A8.T13.pic1" class="ltx_picture" height="486.46" overflow="visible" version="1.1" viewbox="0 0 653.15 486.46" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,486.46) matrix(1 0 0 -1 0 0)"><g style="--ltx-stroke-color:#B3B3B3;--ltx-fill-color:#B3B3B3;--ltx-fg-color:#B3B3B3;" color="#B3B3B3" fill="#B3B3B3" fill-opacity="0.5" stroke="#B3B3B3" stroke-opacity="0.5"><path style="stroke:none" d="M 3.54 10.87 L 3.54 468.5 C 3.54 476.46 10 482.91 17.96 482.91 L 642.28 482.91 C 650.24 482.91 656.69 476.46 656.69 468.5 L 656.69 10.87 C 656.69 2.91 650.24 -3.54 642.28 -3.54 L 17.96 -3.54 C 10 -3.54 3.54 2.91 3.54 10.87 Z" /></g><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 12.64 L 0 473.82 C 0 480.8 5.66 486.46 12.64 486.46 L 640.51 486.46 C 647.49 486.46 653.15 480.8 653.15 473.82 L 653.15 12.64 C 653.15 5.66 647.49 0 640.51 0 L 12.64 0 C 5.66 0 0 5.66 0 12.64 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 12.64 L 0.83 463.09 L 652.32 463.09 L 652.32 12.64 C 652.32 6.12 647.03 0.83 640.51 0.83 L 12.64 0.83 C 6.12 0.83 0.83 6.12 0.83 12.64 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.58 471.31)"><foreignobject style="--ltx-fo-width:38.97em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="539.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.T13.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.97em;">
+<span id="A8.T13.pic1.1.1" class="ltx_p"><span id="A8.T13.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Meta-Thinker Answerability Checking Prompt (Part 1)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 16.58 105.27)"><foreignobject style="--ltx-fo-width:44.81em;--ltx-fo-height:25.01em;--ltx-fo-depth:6.69em;font-size:10pt;" height="438.64" overflow="visible" transform="matrix(1 0 0 -1 0 346.01)" width="620.04"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A8.T13.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:44.81em;">
+<span id="A8.T13.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A8.T13.pic1.p1.1" class="ltx_p"><span id="A8.T13.pic1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role:</span><span id="A8.T13.pic1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> You are a Meta-Thinker agent for answerability checking in a memory-augmented QA system.</span></span>
+</span>
+<span id="A8.T13.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A8.T13.pic1.p2.1" class="ltx_p"><span id="A8.T13.pic1.p2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Inputs:</span></span>
+<span id="A8.I2" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A8.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I2.i1.p1" class="ltx_para">
+<span id="A8.I2.i1.p1.1" class="ltx_p"><span id="A8.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question</span></span>
+</span></span>
+<span id="A8.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I2.i2.p1" class="ltx_para">
+<span id="A8.I2.i2.p1.1" class="ltx_p"><span id="A8.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Retrieved memories grouped by speaker (memory_id, timestamp, snippet)</span></span>
+</span></span>
+<span id="A8.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I2.i3.p1" class="ltx_para">
+<span id="A8.I2.i3.p1.1" class="ltx_p"><span id="A8.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Previous queries</span></span>
+</span></span>
+</span>
+</span>
+<span id="A8.T13.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A8.T13.pic1.p3.1" class="ltx_p"><span id="A8.T13.pic1.p3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Goal:</span><span id="A8.T13.pic1.p3.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Minimize false </span><span id="A8.T13.pic1.p3.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">NOT_ANSWERABLE</span><span id="A8.T13.pic1.p3.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> while staying evidence-grounded.</span></span>
+</span>
+<span id="A8.T13.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A8.T13.pic1.p4.1" class="ltx_p"><span id="A8.T13.pic1.p4.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Blocking-gap test:</span><span id="A8.T13.pic1.p4.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Return </span><span id="A8.T13.pic1.p4.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">NOT_ANSWERABLE</span><span id="A8.T13.pic1.p4.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> only if a missing fact or unresolved contradiction would CHANGE the final short answer. If a best-supported answer is already stable, return </span><span id="A8.T13.pic1.p4.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">ANSWERABLE</span><span id="A8.T13.pic1.p4.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span>
+<span id="A8.T13.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A8.T13.pic1.p5.1" class="ltx_p"><span id="A8.T13.pic1.p5.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Granularity policy:</span></span>
+<span id="A8.I3" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A8.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i1.p1" class="ltx_para">
+<span id="A8.I3.i1.p1.1" class="ltx_p"><span id="A8.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Time questions: require exact day/date only if the question explicitly asks for it; otherwise accept the best unambiguous granularity.</span></span>
+</span></span>
+<span id="A8.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i2.p1" class="ltx_para">
+<span id="A8.I3.i2.p1.1" class="ltx_p"><span id="A8.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Who/what/which: one clearly supported entity is enough unless the question explicitly requests exhaustive output.</span></span>
+</span></span>
+<span id="A8.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I3.i3.p1" class="ltx_para">
+<span id="A8.I3.i3.p1.1" class="ltx_p"><span id="A8.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Contradictions: only contradictions that change the final answer are blocking.</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>
