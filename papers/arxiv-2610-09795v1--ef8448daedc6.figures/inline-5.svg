@@ -1,0 +1,53 @@
+<svg id="A1.SS6.SSS2.Px3.p2.pic1" class="ltx_picture" height="688.68" overflow="visible" version="1.1" viewbox="0 0 550 688.68" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,688.68) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#8C8C8C;" fill="#8C8C8C" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 682.77 C 0 686.03 2.64 688.68 5.91 688.68 L 544.09 688.68 C 547.36 688.68 550 686.03 550 682.77 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 664.57 L 548.03 664.57 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.06 673.16)"><foreignobject style="--ltx-fo-width:38.3em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="529.96"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS6.SSS2.Px3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.3em;">
+<span id="A1.SS6.SSS2.Px3.p2.pic1.1.1" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Reference-free G-Eval prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.06 10.6)"><foreignobject style="--ltx-fo-width:38.3em;--ltx-fo-height:46.68em;--ltx-fo-depth:0.04em;font-size:10pt;" height="646.43" overflow="visible" transform="matrix(1 0 0 -1 0 645.89)" width="529.96"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.3em;">
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.1" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">System:<span id="A1.SS6.SSS2.Px3.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You are a meticulous, impartial NLG evaluation judge.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.1.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.2" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.2.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">User:</span><span id="A1.SS6.SSS2.Px3.p2.pic1.2.2.2" class="ltx_text"></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.3" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You will be given one CANDIDATE text written for a task. Your job is to rate the candidate on four metrics. Read these instructions carefully and keep them open while reviewing.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.3.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.4" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{TASK_FORM}<span id="A1.SS6.SSS2.Px3.p2.pic1.2.4.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.5" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Evaluation Criteria:<span id="A1.SS6.SSS2.Px3.p2.pic1.2.5.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.6" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Coherence (1--5): the collective quality of the response. It should be well-structured and well-organized, not just a heap of related sentences.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.6.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.7" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Consistency (1--5): factual alignment between the response and the given source input. A consistent response contains only statements that are entailed by or faithful to the source; penalize hallucinated or unsupported facts.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.7.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.8" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Fluency (1--5): the quality of the response in terms of grammar, spelling, word choice, punctuation, and overall readability.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.8.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.9" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Relevance (1--5): selection of the important, on-topic content from the source. The response should include salient and pertinent information and exclude redundant or off-topic content.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.9.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.10" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.10.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Evaluation Steps:<span id="A1.SS6.SSS2.Px3.p2.pic1.2.10.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.11" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.11.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. Read the SOURCE INPUT carefully.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.11.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.12" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.12.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">2. Read the CANDIDATE and compare it against the source input.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.12.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.13" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.13.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">3. Assign an integer score from 1 (worst) to 5 (best) for each metric.<span id="A1.SS6.SSS2.Px3.p2.pic1.2.13.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.14" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.14.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SOURCE INPUT:<span id="A1.SS6.SSS2.Px3.p2.pic1.2.14.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.15" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.15.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;&quot;&quot;
+<br class="ltx_break">{SOURCE_INPUT}
+<br class="ltx_break">&quot;&quot;&quot;<span id="A1.SS6.SSS2.Px3.p2.pic1.2.15.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.16" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.16.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CANDIDATE:<span id="A1.SS6.SSS2.Px3.p2.pic1.2.16.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.17" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.17.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;&quot;&quot;
+<br class="ltx_break">{CANDIDATE}
+<br class="ltx_break">&quot;&quot;&quot;<span id="A1.SS6.SSS2.Px3.p2.pic1.2.17.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.18" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.18.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Do not use any external reference answer. Give a one or two sentence justification, then end with exactly four lines:<span id="A1.SS6.SSS2.Px3.p2.pic1.2.18.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.19" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.19.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">COHERENCE: &lt;1--5&gt;<span id="A1.SS6.SSS2.Px3.p2.pic1.2.19.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.20" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.20.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CONSISTENCY: &lt;1--5&gt;<span id="A1.SS6.SSS2.Px3.p2.pic1.2.20.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.21" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.21.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">FLUENCY: &lt;1--5&gt;<span id="A1.SS6.SSS2.Px3.p2.pic1.2.21.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A1.SS6.SSS2.Px3.p2.pic1.2.22" class="ltx_p"><span id="A1.SS6.SSS2.Px3.p2.pic1.2.22.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">RELEVANCE: &lt;1--5&gt;<span id="A1.SS6.SSS2.Px3.p2.pic1.2.22.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

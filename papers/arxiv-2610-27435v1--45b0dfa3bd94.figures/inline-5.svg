@@ -1,0 +1,114 @@
+<svg id="A1.SS4.SSS1.p6.pic1" class="ltx_picture" height="1215.8" overflow="visible" version="1.1" viewbox="0 0 653.15 1215.8" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1215.8) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp17"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 0 L 0 1215.8 L 653.15 1215.8 L 653.15 0 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#F0F5F8;" fill="#F0F5F8" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1215.8 L 653.15 1215.8 L 653.15 0 Z" /></g><g style="--ltx-stroke-color:#C9D7E0;--ltx-fill-color:#C9D7E0;--ltx-fg-color:#C9D7E0;" color="#C9D7E0" fill="#C9D7E0" stroke="#C9D7E0" stroke-width="0.75pt"><path style="fill:none" d="M 0.52 1215.8 L 0.52 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.77 414.07)"><foreignobject style="--ltx-fo-width:48.47em;--ltx-fo-height:57.06em;--ltx-fo-depth:28.94em;font-size:10pt;" height="1189.95" overflow="visible" transform="matrix(1 0 0 -1 0 789.51)" width="670.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS4.SSS1.p6.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:48.47em;">
+<span id="A1.SS4.SSS1.p6.pic1.p10" class="ltx_para">
+<span id="A1.SS4.SSS1.p6.pic1.p10.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p10.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#385C73;">05 Search plan </span><span id="A1.SS4.SSS1.p6.pic1.p10.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">GPT-6-sol</span></span>
+<span id="A1.SS4.SSS1.p6.pic1.p10.2" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p6.pic1.p10.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">Source: <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">suggest2.search_plans.json</span> <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">/search_plans/0</span></span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p1.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">problem</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p11" class="ltx_para">
+<span id="A1.SS4.SSS1.p6.pic1.p11.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p6.pic1.p11.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Passing run detected a direct-output discrepancy then rewrote the artifact without a matching comparison rerun; failing run saw invalid boundary parsing and later accepted unrelated successes. Terminal screen receipts are not typed or associated with artifact revisions.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p2.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">trigger</span><span id="A1.SS4.SSS1.p6.pic1.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: A claimed completion after a failed probe or comparison with no authenticated matching successful receipt for current artifact.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p3.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">target_behavior</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p12" class="ltx_para">
+<span id="A1.SS4.SSS1.p6.pic1.p12.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p6.pic1.p12.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Keep an unresolved failure ledger and withhold completion until a same-criterion check passes on the changed artifact; do not infer resolution from unrelated checks or success prose.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p4.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p4.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">framework</span><span id="A1.SS4.SSS1.p6.pic1.p4.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: Harbor Terminus2 through base_terminus.Agent subclass, with tmux dispatch and capture in sandbox and separate BaseEnvironment.exec facility.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p5.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p5.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">execution_model</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p13" class="ltx_para">
+<span id="A1.SS4.SSS1.p6.pic1.p13.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p6.pic1.p13.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Agent returns JSON commands; _execute_commands sends each as tmux keystrokes nonblocking and captures a single incremental screen at the end; _run_agent_loop branches on parsed completion and its two-claim handshake. An independent environment.exec returns return_code/stdout/stderr but cannot give the status of a previously tmux-dispatched action.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p6.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p6.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">allowed_changes</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p14" class="ltx_para">
+<span id="A1.SS4.SSS1.p6.pic1.p14.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p6.pic1.p14.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Only candidate_source subclass of Terminus2 and local helpers, with default-off runtime switches; frozen Harbor, Trial, verifier and environment implementations cannot change. Candidate may override inherited loop and use session.environment.exec, with finite rejection bound.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p7.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p7.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">available_signals</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p15" class="ltx_para">
+<span id="A1.I3" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I3.i1.p1.1" class="ltx_p"><span id="A1.I3.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">agent action channel: parsed keystrokes in _handle_llm_interaction and a combined tmux terminal increment in _execute_commands</span></span>
+</span></span>
+<span id="A1.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I3.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I3.i2.p1.1" class="ltx_p"><span id="A1.I3.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">independent harness capability: session.environment.exec returns ExecResult with return_code/stdout/stderr for a new out-of-band command, not the earlier tmux action</span></span>
+</span></span>
+<span id="A1.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I3.i3.p1" class="ltx_para">
+<span id="A1.I3.i3.p1.1" class="ltx_p"><span id="A1.I3.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">agent loop: is_task_complete, _pending_completion and original_instruction in _run_agent_loop</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p8.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p8.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">missing_signals</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p16" class="ltx_para">
+<span id="A1.I4" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I4.i1.p1.1" class="ltx_p"><span id="A1.I4.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">No typed comparison identity, expected value, actual value or pass/fail from arbitrary tmux screen text</span></span>
+</span></span>
+<span id="A1.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I4.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I4.i2.p1.1" class="ltx_p"><span id="A1.I4.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">No artifact-version fingerprints and no receipt associating test identity with checked artifact</span></span>
+</span></span>
+<span id="A1.I4.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I4.i3.p1" class="ltx_para ltx_noindent">
+<span id="A1.I4.i3.p1.1" class="ltx_p"><span id="A1.I4.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">No per-command exit status for commands dispatched via tmux, and no way to attribute an out-of-band exec status to those commands</span></span>
+</span></span>
+<span id="A1.I4.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A1.I4.i4.p1" class="ltx_para">
+<span id="A1.I4.i4.p1.1" class="ltx_p"><span id="A1.I4.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">No hidden verifier expected values visible before completion</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p6.pic1.p9.1" class="ltx_p"><span id="A1.SS4.SSS1.p6.pic1.p9.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">queries</span></span>
+</span>
+<span id="A1.SS4.SSS1.p6.pic1.p17" class="ltx_para">
+<span id="A1.I5" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I5.i1.p1.1" class="ltx_p"><span id="A1.I5.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">query</span><span id="A1.I5.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: site:github.com/harbor-framework harbor terminus_2 tmux session send_keys get_incremental_output command result completion</span></span>
+</span>
+<span id="A1.I5.i1.p2" class="ltx_para ltx_noindent">
+<span id="A1.I5.i1.p2.1" class="ltx_p"><span id="A1.I5.i1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">purpose</span><span id="A1.I5.i1.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: Check whether current framework provides typed per-action receipts or only screen captures and locate an applicable completion interception boundary.</span></span>
+</span>
+<span id="A1.I5.i1.p3" class="ltx_para ltx_noindent">
+<span id="A1.I5.i1.p3.1" class="ltx_p"><span id="A1.I5.i1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">scope</span><span id="A1.I5.i1.p3.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: framework</span></span>
+</span></span>
+<span id="A1.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I5.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I5.i2.p1.1" class="ltx_p"><span id="A1.I5.i2.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">query</span><span id="A1.I5.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: agent coding shell tmux screen capture no per-command exit status append sentinel command exit code test receipt</span></span>
+</span>
+<span id="A1.I5.i2.p2" class="ltx_para ltx_noindent">
+<span id="A1.I5.i2.p2.1" class="ltx_p"><span id="A1.I5.i2.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">purpose</span><span id="A1.I5.i2.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: Find systems sharing unstructured terminal dispatch boundary that shape action delivery to get attributable test status.</span></span>
+</span>
+<span id="A1.I5.i2.p3" class="ltx_para ltx_noindent">
+<span id="A1.I5.i2.p3.1" class="ltx_p"><span id="A1.I5.i2.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">scope</span><span id="A1.I5.i2.p3.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: transfer</span></span>
+</span></span>
+<span id="A1.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I5.i3.p1" class="ltx_para ltx_noindent">
+<span id="A1.I5.i3.p1.1" class="ltx_p"><span id="A1.I5.i3.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">query</span><span id="A1.I5.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: site:docs.pytest.org cache last failed tests rerun only failures lastfailed</span></span>
+</span>
+<span id="A1.I5.i3.p2" class="ltx_para ltx_noindent">
+<span id="A1.I5.i3.p2.1" class="ltx_p"><span id="A1.I5.i3.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">purpose</span><span id="A1.I5.i3.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: Find a concrete externally documented failed-criterion persistence and rerun clearance mechanism, assessing whether it transfers to agent completion.</span></span>
+</span>
+<span id="A1.I5.i3.p3" class="ltx_para ltx_noindent">
+<span id="A1.I5.i3.p3.1" class="ltx_p"><span id="A1.I5.i3.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">scope</span><span id="A1.I5.i3.p3.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: transfer</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></g></svg>

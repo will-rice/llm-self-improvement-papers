@@ -1,0 +1,61 @@
+<svg id="A1.SS4.SSS1.p9.pic1" class="ltx_picture" height="835.39" overflow="visible" version="1.1" viewbox="0 0 653.15 835.39" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,835.39) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp20"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 0 L 0 835.39 L 653.15 835.39 L 653.15 0 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#F0F5F8;" fill="#F0F5F8" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 835.39 L 653.15 835.39 L 653.15 0 Z" /></g><g style="--ltx-stroke-color:#C9D7E0;--ltx-fill-color:#C9D7E0;--ltx-fg-color:#C9D7E0;" color="#C9D7E0" fill="#C9D7E0" stroke="#C9D7E0" stroke-width="0.75pt"><path style="fill:none" d="M 0.52 835.39 L 0.52 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.77 13.62)"><foreignobject style="--ltx-fo-width:48.47em;--ltx-fo-height:58.51em;--ltx-fo-depth:0em;font-size:10pt;" height="809.54" overflow="visible" transform="matrix(1 0 0 -1 0 809.54)" width="670.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS4.SSS1.p9.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:48.47em;">
+<span id="A1.SS4.SSS1.p9.pic1.p15" class="ltx_para">
+<span id="A1.SS4.SSS1.p9.pic1.p15.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p15.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#385C73;">08 Implementation and evaluation records </span><span id="A1.SS4.SSS1.p9.pic1.p15.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">GPT-6-sol</span></span>
+<span id="A1.SS4.SSS1.p9.pic1.p15.2" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p9.pic1.p15.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">Source: <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">implementation.report.json</span>; <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">conformance.json</span>; <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">experiments/confirm/decision.json</span></span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p1.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">status</span><span id="A1.SS4.SSS1.p9.pic1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: complete</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p2.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">implemented_arms</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p16" class="ltx_para">
+<span id="A1.I9" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I9.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I9.i1.p1" class="ltx_para">
+<span id="A1.I9.i1.p1.1" class="ltx_p"><span id="A1.I9.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">spec_check_failure_ledger</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p3.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">deviations</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p17" class="ltx_para">
+<span id="A1.SS4.SSS1.p9.pic1.p17.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p9.pic1.p17.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#252D34;">[]</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p4.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p4.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">summary</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p18" class="ltx_para">
+<span id="A1.SS4.SSS1.p9.pic1.p18.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p9.pic1.p18.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Repaired missing Harbor trajectory, chat, path, and datetime imports so the candidate resolves its referenced names. Parsed the module and embedded independent-check scripts locally; benchmark and recorder were not run.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p5.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p5.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">Independent-check receipt:</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p6.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p6.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">status</span><span id="A1.SS4.SSS1.p9.pic1.p6.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: not_run</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p7.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p7.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">scope</span><span id="A1.SS4.SSS1.p9.pic1.p7.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: behavior checks disabled; arms are judged by trial performance</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p8.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p8.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">Full-confirmation receipt:</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p9.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p9.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">status</span><span id="A1.SS4.SSS1.p9.pic1.p9.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: promotion_ready</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p10" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p10.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p10.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">scored_counts</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p11" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p11.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p11.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">reference</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p12" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p12.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p12.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">passed</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 201 </span><span id="A1.SS4.SSS1.p9.pic1.p12.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.SS4.SSS1.p9.pic1.p12.1.5" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">failed</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 199 </span><span id="A1.SS4.SSS1.p9.pic1.p12.1.7" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.8" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.SS4.SSS1.p9.pic1.p12.1.9" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">runtime_failures</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.10" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 15 </span><span id="A1.SS4.SSS1.p9.pic1.p12.1.11" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.12" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.SS4.SSS1.p9.pic1.p12.1.13" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">trials</span><span id="A1.SS4.SSS1.p9.pic1.p12.1.14" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 400</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p13" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p13.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p13.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">candidate</span></span>
+</span>
+<span id="A1.SS4.SSS1.p9.pic1.p14" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p9.pic1.p14.1" class="ltx_p"><span id="A1.SS4.SSS1.p9.pic1.p14.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">passed</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 222 </span><span id="A1.SS4.SSS1.p9.pic1.p14.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.SS4.SSS1.p9.pic1.p14.1.5" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">failed</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 178 </span><span id="A1.SS4.SSS1.p9.pic1.p14.1.7" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.8" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.SS4.SSS1.p9.pic1.p14.1.9" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">runtime_failures</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.10" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 2 </span><span id="A1.SS4.SSS1.p9.pic1.p14.1.11" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.12" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.SS4.SSS1.p9.pic1.p14.1.13" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">trials</span><span id="A1.SS4.SSS1.p9.pic1.p14.1.14" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 400</span></span>
+</span></span></span></span></foreignobject></g></g></g></svg>

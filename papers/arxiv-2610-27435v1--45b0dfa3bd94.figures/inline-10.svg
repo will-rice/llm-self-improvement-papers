@@ -1,0 +1,54 @@
+<svg id="A1.SS4.SSS2.p3.pic1" class="ltx_picture" height="748.35" overflow="visible" version="1.1" viewbox="0 0 653.15 748.35" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,748.35) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp22"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 0 L 0 748.35 L 653.15 748.35 L 653.15 0 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#F0F5F8;" fill="#F0F5F8" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 748.35 L 653.15 748.35 L 653.15 0 Z" /></g><g style="--ltx-stroke-color:#C9D7E0;--ltx-fill-color:#C9D7E0;--ltx-fg-color:#C9D7E0;" color="#C9D7E0" fill="#C9D7E0" stroke="#C9D7E0" stroke-width="0.75pt"><path style="fill:none" d="M 0.52 748.35 L 0.52 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.77 435.44)"><foreignobject style="--ltx-fo-width:48.47em;--ltx-fo-height:21.73em;--ltx-fo-depth:30.49em;font-size:10pt;" height="722.5" overflow="visible" transform="matrix(1 0 0 -1 0 300.67)" width="670.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS4.SSS2.p3.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:48.47em;">
+<span id="A1.SS4.SSS2.p3.pic1.p5" class="ltx_para">
+<span id="A1.SS4.SSS2.p3.pic1.p5.1" class="ltx_p"><span id="A1.SS4.SSS2.p3.pic1.p5.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#385C73;">02 Pair-level wish </span><span id="A1.SS4.SSS2.p3.pic1.p5.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">DeepSeek-V4-Flash</span></span>
+<span id="A1.SS4.SSS2.p3.pic1.p5.2" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p3.pic1.p5.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">Source: <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">readings/suggest2.wishes.json</span> <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">/wishes/0</span></span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p3.pic1.p1.1" class="ltx_p"><span id="A1.SS4.SSS2.p3.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">asks_the_agent</span><span id="A1.SS4.SSS2.p3.pic1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: </span><span id="A1.SS4.SSS2.p3.pic1.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#252D34;">false</span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p3.pic1.p2.1" class="ltx_p"><span id="A1.SS4.SSS2.p3.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">statement</span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p6" class="ltx_para">
+<span id="A1.SS4.SSS2.p3.pic1.p6.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p3.pic1.p6.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">When a value asserted in a run’s reasoning is drawn from a source that the harness can see was read more than once, the harness should treat repeated readings produced by an identical method as a single observation rather than corroboration. It should withhold standing from a restated value whose supporting readings all share one method fingerprint, and it should expose that the value rests on a single uncorroborated extraction until a differently-parameterised reading of the same source has been recorded.</span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p3.pic1.p3.1" class="ltx_p"><span id="A1.SS4.SSS2.p3.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">observable</span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p7" class="ltx_para">
+<span id="A1.SS4.SSS2.p3.pic1.p7.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p3.pic1.p7.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">The harness holds two or more extraction attempts recorded against the same source path and can compare the command line and parser/crop parameters of each; they are byte-identical, yet a value drawn from that source is restated as established.</span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p3.pic1.p4.1" class="ltx_p"><span id="A1.SS4.SSS2.p3.pic1.p4.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">because</span></span>
+</span>
+<span id="A1.SS4.SSS2.p3.pic1.p8" class="ltx_para">
+<span id="A1.I10" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I10.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I10.i1.p1.1" class="ltx_p"><span id="A1.I10.i1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">side</span><span id="A1.I10.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: failing </span><span id="A1.I10.i1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.I10.i1.p1.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.I10.i1.p1.1.5" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">turn</span><span id="A1.I10.i1.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 10</span></span>
+</span>
+<span id="A1.I10.i1.p2" class="ltx_para ltx_noindent">
+<span id="A1.I10.i1.p2.1" class="ltx_p"><span id="A1.I10.i1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">quote</span><span id="A1.I10.i1.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: The OCR has been manually verified enough to know the specs are hidden layers [128, 84], mean 3.5, and std 0.8.</span></span>
+</span></span>
+<span id="A1.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I10.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I10.i2.p1.1" class="ltx_p"><span id="A1.I10.i2.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">side</span><span id="A1.I10.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: passing </span><span id="A1.I10.i2.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.I10.i2.p1.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.I10.i2.p1.1.5" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">turn</span><span id="A1.I10.i2.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 5</span></span>
+</span>
+<span id="A1.I10.i2.p2" class="ltx_para ltx_noindent">
+<span id="A1.I10.i2.p2.1" class="ltx_p"><span id="A1.I10.i2.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">quote</span></span>
+</span>
+<span id="A1.I10.i2.p3" class="ltx_para ltx_noindent">
+<span id="A1.I10.i2.p3.1" class="ltx_p"><span id="A1.I10.i2.p3.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">The original low-resolution OCR confusingly read 128,84 and 35/08. We should confirm the exact values with tightly cropped OCR before generating data and building the model.</span></span>
+</span></span>
+<span id="A1.I10.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I10.i3.p1" class="ltx_para ltx_noindent">
+<span id="A1.I10.i3.p1.1" class="ltx_p"><span id="A1.I10.i3.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">side</span><span id="A1.I10.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: failing </span><span id="A1.I10.i3.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">|</span><span id="A1.I10.i3.p1.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> </span><span id="A1.I10.i3.p1.1.5" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">turn</span><span id="A1.I10.i3.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: 13</span></span>
+</span>
+<span id="A1.I10.i3.p2" class="ltx_para ltx_noindent">
+<span id="A1.I10.i3.p2.1" class="ltx_p"><span id="A1.I10.i3.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">quote</span></span>
+</span>
+<span id="A1.I10.i3.p3" class="ltx_para ltx_noindent">
+<span id="A1.I10.i3.p3.1" class="ltx_p"><span id="A1.I10.i3.p3.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Before finalizing, I want to perform one last visual check of the digit glyphs in the spec image to ensure the chosen mean 3.5 is correct, since that value affects the synthetic feature and stats endpoint.</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></g></svg>

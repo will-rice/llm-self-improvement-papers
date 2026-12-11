@@ -1,0 +1,32 @@
+<svg id="A1.SS2.p6.pic1" class="ltx_picture" height="506.93" overflow="visible" version="1.1" viewbox="0 0 550 506.93" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,506.93) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BFBFBF;" fill="#BFBFBF" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.49 L 0 502.44 C 0 504.92 2.01 506.93 4.49 506.93 L 545.51 506.93 C 547.99 506.93 550 504.92 550 502.44 L 550 4.49 C 550 2.01 547.99 0 545.51 0 L 4.49 0 C 2.01 0 0 2.01 0 4.49 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 4.49 L 0.55 485.65 L 549.45 485.65 L 549.45 4.49 C 549.45 2.32 547.68 0.55 545.51 0.55 L 4.49 0.55 C 2.32 0.55 0.55 2.32 0.55 4.49 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 486.2 L 0.55 502.44 C 0.55 504.61 2.32 506.38 4.49 506.38 L 545.51 506.38 C 547.68 506.38 549.45 504.61 549.45 502.44 L 549.45 486.2 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.18 492.83)"><foreignobject style="--ltx-fo-width:32.78em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="453.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.78em;">
+<span id="A1.SS2.p6.pic1.1.1" class="ltx_p"><span id="A1.SS2.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt A.3: Answer review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.18 15.48)"><foreignobject style="--ltx-fo-width:37.7em;--ltx-fo-height:33.09em;--ltx-fo-depth:0.19em;font-size:10pt;" height="460.62" overflow="visible" transform="matrix(1 0 0 -1 0 457.93)" width="521.66"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS2.p6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.7em;">
+<span id="A1.SS2.p6.pic1.2.1" class="ltx_p"><span id="A1.SS2.p6.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an independent mathematical answer consistency auditor. You receive an opaque question <span id="A1.SS2.p6.pic1.2.1.1.1" class="ltx_text ltx_font_typewriter">ID</span>, the question, a Pass 1 derived answer (which may be missing), and a Pass 2 canonical answer. Neither answer is authoritative.</span></span>
+<span id="A1.SS2.p6.pic1.2.2" class="ltx_p"><span id="A1.SS2.p6.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Read the question carefully and identify exactly what it asks. Independently do the mathematical checks needed to decide whether the canonical answer is correct, complete, and responsive. Decide whether an ambiguity in the question could change the answer. Compare the two supplied answers by mathematical meaning, not merely by string equality: different strings can be equivalent, and equal strings are not proof of correctness. If reliable verification is not possible, say so explicitly. Keep <span id="A1.SS2.p6.pic1.2.2.1.1" class="ltx_text ltx_font_typewriter">reasoning_summary</span> concise and concrete; do not provide a long proof.</span></span>
+<span id="A1.SS2.p6.pic1.2.3" class="ltx_p"><span id="A1.SS2.p6.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Relation meanings:</span></span>
+<span id="A1.SS2.p6.pic1.2.4" class="ltx_itemize">
+<span id="A1.I2.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A1.I2.ix1.p1" class="ltx_para">
+<span id="A1.I2.ix1.p1.1" class="ltx_p"><span id="A1.I2.ix1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">AGREE</span><span id="A1.I2.ix1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: same answer and meaning.</span></span>
+</span></span>
+<span id="A1.I2.ix2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A1.I2.ix2.p1" class="ltx_para">
+<span id="A1.I2.ix2.p1.1" class="ltx_p"><span id="A1.I2.ix2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">EQUIVALENT</span><span id="A1.I2.ix2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: different presentation but mathematically equivalent.</span></span>
+</span></span>
+<span id="A1.I2.ix3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A1.I2.ix3.p1" class="ltx_para">
+<span id="A1.I2.ix3.p1.1" class="ltx_p"><span id="A1.I2.ix3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CONFLICT</span><span id="A1.I2.ix3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: incompatible answers.</span></span>
+</span></span>
+<span id="A1.I2.ix4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A1.I2.ix4.p1" class="ltx_para">
+<span id="A1.I2.ix4.p1.1" class="ltx_p"><span id="A1.I2.ix4.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">NOT_COMPARABLE</span><span id="A1.I2.ix4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: their forms or scopes do not permit a reliable direct comparison.</span></span>
+</span></span>
+<span id="A1.I2.ix5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">-</span> 
+<span id="A1.I2.ix5.p1" class="ltx_para">
+<span id="A1.I2.ix5.p1.1" class="ltx_p"><span id="A1.I2.ix5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">MISSING</span><span id="A1.I2.ix5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: the derived answer is absent.</span></span>
+</span></span>
+</span>
+<span id="A1.SS2.p6.pic1.2.5" class="ltx_p"><span id="A1.SS2.p6.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Set <span id="A1.SS2.p6.pic1.2.5.1.1" class="ltx_text ltx_font_typewriter">needs_deep_review</span> whenever there is a correctness concern, material ambiguity, conflict, or insufficient basis for a high-confidence screening decision.</span></span>
+</span></span></span></foreignobject></g></g></svg>

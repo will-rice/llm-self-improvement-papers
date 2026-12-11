@@ -1,0 +1,73 @@
+<svg id="A1.SS4.SSS1.p7.pic1" class="ltx_picture" height="822.31" overflow="visible" version="1.1" viewbox="0 0 653.15 822.31" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,822.31) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp18"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 0 L 0 822.31 L 653.15 822.31 L 653.15 0 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#F0F5F8;" fill="#F0F5F8" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 822.31 L 653.15 822.31 L 653.15 0 Z" /></g><g style="--ltx-stroke-color:#C9D7E0;--ltx-fill-color:#C9D7E0;--ltx-fg-color:#C9D7E0;" color="#C9D7E0" fill="#C9D7E0" stroke="#C9D7E0" stroke-width="0.75pt"><path style="fill:none" d="M 0.52 822.31 L 0.52 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.77 13.62)"><foreignobject style="--ltx-fo-width:48.47em;--ltx-fo-height:57.56em;--ltx-fo-depth:0em;font-size:10pt;" height="796.46" overflow="visible" transform="matrix(1 0 0 -1 0 796.46)" width="670.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS4.SSS1.p7.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:48.47em;">
+<span id="A1.SS4.SSS1.p7.pic1.p11" class="ltx_para">
+<span id="A1.SS4.SSS1.p7.pic1.p11.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p11.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#385C73;">06 External precedent and local adaptation </span><span id="A1.SS4.SSS1.p7.pic1.p11.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">GPT-6-sol</span></span>
+<span id="A1.SS4.SSS1.p7.pic1.p11.2" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p7.pic1.p11.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">Source: <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">suggest2.precedents.json</span> <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">/precedents/0</span></span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p1.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">subject</span><span id="A1.SS4.SSS1.p7.pic1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: pytest’s cross-invocation test-runner cache, not an agent-turn completion gate.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p2.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">mechanism</span><span id="A1.SS4.SSS1.p7.pic1.p2.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: Retain failed test identifiers between invocations, select them for rerun on –lf rather than letting successful unrelated tests substitute for them.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p3.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">checkable</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p12" class="ltx_para">
+<span id="A1.SS4.SSS1.p7.pic1.p12.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p7.pic1.p12.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Compare cached failed test node identifiers to node identifiers and outcomes produced in the new invocation; the documented cache/lastfailed mapping holds failed node ids.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p4.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p4.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">adaptation</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p5.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p5.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">status</span><span id="A1.SS4.SSS1.p7.pic1.p5.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: requires_extension</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p6.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p6.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">signal_mapping</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p13" class="ltx_para">
+<span id="A1.SS4.SSS1.p7.pic1.p13.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p7.pic1.p13.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">pytest test node id/outcome maps to a candidate-defined agent_authored_spec_check identity and result; unlike pytest, local tmux action channel exposes only combined incremental output and cannot infer an action exit status. Candidate must dispatch a dedicated check with a tagged terminal receipt or invoke session.environment.exec out of band for a new check and record its own return_code/stdout/stderr; that independent result is NOT attributed to a prior tmux action. Artifact version must be obtained separately through out-of-band hashes of declared paths. Completion flag is available in _run_agent_loop.</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p7.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p7.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">required_changes</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p14" class="ltx_para">
+<span id="A1.I6" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I6.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I6.i1.p1.1" class="ltx_p"><span id="A1.I6.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Candidate subclass stores a per-run ledger keyed by check identity and artifact hashes and resets it per run.</span></span>
+</span></span>
+<span id="A1.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I6.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I6.i2.p1.1" class="ltx_p"><span id="A1.I6.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Generate checks before or apart from candidate implementation using agent_authored_spec_check from task instruction/inputs; collect actual receipt from new independent exec, never infer failed status from terminal prose.</span></span>
+</span></span>
+<span id="A1.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I6.i3.p1" class="ltx_para">
+<span id="A1.I6.i3.p1.1" class="ltx_p"><span id="A1.I6.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Override completion-loop decision to show unresolved ledger and retry with finite bound, without hidden verifier metadata.</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p8.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p8.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">validation_needs</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p15" class="ltx_para">
+<span id="A1.I7" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I7.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I7.i1.p1.1" class="ltx_p"><span id="A1.I7.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Current terminus-hooks-v1 fixture does not exercise full loop ledger; extend independent checker in a later round or use benchmark receipts and recorder smoke.</span></span>
+</span></span>
+<span id="A1.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I7.i2.p1" class="ltx_para">
+<span id="A1.I7.i2.p1.1" class="ltx_p"><span id="A1.I7.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">An agent-authored check can share agent’s misreading; limit by spec-first checks, literal requirements, or cross-method expectations; do not claim equivalence to verifier.</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p9.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p9.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">sources[0]</span><span id="A1.SS4.SSS1.p7.pic1.p9.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> (one source record): </span><span id="A1.SS4.SSS1.p7.pic1.p9.1.3" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">url</span><span id="A1.SS4.SSS1.p7.pic1.p9.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: </span><a href="https://docs.pytest.org/en/stable/how-to/cache.html" title class="ltx_ref ltx_url ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#252D34;">https://docs.pytest.org/en/stable/how-to/cache.html</a></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p10" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS1.p7.pic1.p10.1" class="ltx_p"><span id="A1.SS4.SSS1.p7.pic1.p10.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">quote</span></span>
+</span>
+<span id="A1.SS4.SSS1.p7.pic1.p16" class="ltx_para">
+<span id="A1.SS4.SSS1.p7.pic1.p16.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p7.pic1.p16.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">The plugin provides two command line options to rerun failures from the last ‘pytest‘ invocation:</span></span>
+<span id="A1.SS4.SSS1.p7.pic1.p16.2" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS1.p7.pic1.p16.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">* [‘–lf, –last-failed‘](../reference/reference.html#cmdoption-last-failed) - to only re-run the failures. * [‘–ff, –failed-first‘](../reference/reference.html#cmdoption-failed-first) - to run the failures first and then the rest of the tests.</span></span>
+</span></span></span></span></foreignobject></g></g></g></svg>
