@@ -1,0 +1,79 @@
+<svg id="A4.SS1.p4.pic1" class="ltx_picture" height="637.37" overflow="visible" version="1.1" viewbox="0 0 650 637.37" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,637.37) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 631.47 C 0 634.73 2.64 637.37 5.91 637.37 L 644.09 637.37 C 647.36 637.37 650 634.73 650 631.47 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 613.26 L 648.03 613.26 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.72 621.86)"><foreignobject style="--ltx-fo-width:44.42em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="614.65"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="--ltx-box-width:44.42em;">
+<span id="A4.SS1.p4.pic1.1.1" class="ltx_p"><span id="A4.SS1.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Opponent Prediction Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.72 17.24)"><foreignobject style="--ltx-fo-width:44.42em;--ltx-fo-height:42.22em;--ltx-fo-depth:0.25em;font-size:10pt;" height="587.68" overflow="visible" transform="matrix(1 0 0 -1 0 584.22)" width="614.65"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="--ltx-box-width:44.42em;">
+<span id="A4.SS1.p4.pic1.2.1" class="ltx_p"><span id="A4.SS1.p4.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">State:
+</span></span>
+<span id="A4.SS1.p4.pic1.2.2" class="ltx_p"><span id="A4.SS1.p4.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Now it is Turn {TURN_NUM} in the negotiation. You are the **{ROLE}** during the bargaining negotiation.
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.3" class="ltx_p"><span id="A4.SS1.p4.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Product Information
+</span></span>
+<span id="A4.SS1.p4.pic1.2.4" class="ltx_p"><span id="A4.SS1.p4.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Name: {PRODUCT_NAME}
+</span></span>
+<span id="A4.SS1.p4.pic1.2.5" class="ltx_p"><span id="A4.SS1.p4.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Description: {PRODUCT_DESC}
+</span></span>
+<span id="A4.SS1.p4.pic1.2.6" class="ltx_p"><span id="A4.SS1.p4.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Initial Price: ${INITIAL_PRICE}
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.7" class="ltx_p"><span id="A4.SS1.p4.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Your Negotiation Type
+</span></span>
+<span id="A4.SS1.p4.pic1.2.8" class="ltx_p"><span id="A4.SS1.p4.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{PLAYER_TYPE_DESC}
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.9" class="ltx_p"><span id="A4.SS1.p4.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Negotiation Process
+</span></span>
+<span id="A4.SS1.p4.pic1.2.10" class="ltx_p"><span id="A4.SS1.p4.pic1.2.10.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Recent Messages:
+</span></span>
+<span id="A4.SS1.p4.pic1.2.11" class="ltx_p"><span id="A4.SS1.p4.pic1.2.11.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{RECENT_MESSAGES}
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.12" class="ltx_p"><span id="A4.SS1.p4.pic1.2.12.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Offer History:
+</span></span>
+<span id="A4.SS1.p4.pic1.2.13" class="ltx_p"><span id="A4.SS1.p4.pic1.2.13.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{OFFER_HISTORY}
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.14" class="ltx_p"><span id="A4.SS1.p4.pic1.2.14.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Your Latest Belief About Opponent
+</span></span>
+<span id="A4.SS1.p4.pic1.2.15" class="ltx_p"><span id="A4.SS1.p4.pic1.2.15.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{BELIEF}
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.16" class="ltx_p"><span id="A4.SS1.p4.pic1.2.16.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Your Proposed Action
+</span></span>
+<span id="A4.SS1.p4.pic1.2.17" class="ltx_p"><span id="A4.SS1.p4.pic1.2.17.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{ACTION}
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.18" class="ltx_p"><span id="A4.SS1.p4.pic1.2.18.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Task: Predict Your Opponent’s Response
+</span></span>
+<span id="A4.SS1.p4.pic1.2.19" class="ltx_p"><span id="A4.SS1.p4.pic1.2.19.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Based on:
+</span></span>
+<span id="A4.SS1.p4.pic1.2.20" class="ltx_p"><span id="A4.SS1.p4.pic1.2.20.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Your belief about the opponent’s type, target, and bottomline
+</span></span>
+<span id="A4.SS1.p4.pic1.2.21" class="ltx_p"><span id="A4.SS1.p4.pic1.2.21.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- The negotiation history and their behavioral pattern
+</span></span>
+<span id="A4.SS1.p4.pic1.2.22" class="ltx_p"><span id="A4.SS1.p4.pic1.2.22.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- Your proposed action above
+</span></span>
+<span id="A4.SS1.p4.pic1.2.23" class="ltx_p"><span id="A4.SS1.p4.pic1.2.23.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Predict your opponent’s most likely response to your proposed action.
+</span></span>
+<span id="A4.SS1.p4.pic1.2.24" class="ltx_p"><span id="A4.SS1.p4.pic1.2.24.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">**Remember**: Think from the opponent’s perspective, following their expected negotiation pattern. Output ONLY the opponent’s predicted response, NO extra content.
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.25" class="ltx_p"><span id="A4.SS1.p4.pic1.2.25.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">##Output Format
+</span></span>
+<span id="A4.SS1.p4.pic1.2.26" class="ltx_p"><span id="A4.SS1.p4.pic1.2.26.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Always output: ‘{RESPONSE_FORMAT}‘ with no extra text.
+</span></span>
+<span id="A4.SS1.p4.pic1.2.27" class="ltx_p"><span id="A4.SS1.p4.pic1.2.27.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Your predicted response enclosed within the &lt;answer&gt;&lt;/answer&gt; tag must follow this format with NO exceptions: ‘&lt;answer&gt;OPPONENT_ROLE: their predicted message&lt;/answer&gt;‘
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.28" class="ltx_p"><span id="A4.SS1.p4.pic1.2.28.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">###Output Example
+</span></span>
+<span id="A4.SS1.p4.pic1.2.29" class="ltx_p"><span id="A4.SS1.p4.pic1.2.29.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are a buyer who believes the opponent is a **Patient** seller (estimated target: $80, bottomline: $60). You just proposed: ’Given the condition, I think $40 is fair.’
+</span></span>
+<span id="A4.SS1.p4.pic1.2.30" class="ltx_p"><span id="A4.SS1.p4.pic1.2.30.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Example prediction:
+</span></span>
+<span id="A4.SS1.p4.pic1.2.31" class="ltx_p"><span id="A4.SS1.p4.pic1.2.31.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">- ‘&lt;answer&gt;seller: That’s too low for an almost brand-new item. I can come down to $75, but that’s as low as I’m willing to go.&lt;/answer&gt;‘
+
+<br class="ltx_break"></span></span>
+<span id="A4.SS1.p4.pic1.2.32" class="ltx_p"><span id="A4.SS1.p4.pic1.2.32.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You have {TURNS_LEFT} turns left. Strictly follow the output format. Max response length: {MAX_TOKENS} tokens.</span></span>
+</span></span></span></foreignobject></g></g></svg>

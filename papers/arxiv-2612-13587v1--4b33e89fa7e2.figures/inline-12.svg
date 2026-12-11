@@ -1,0 +1,28 @@
+<svg id="A3.SS2.p5.pic1" class="ltx_picture" height="475" overflow="visible" version="1.1" viewbox="0 0 653.15 475" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,475) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#465A78;" fill="#465A78" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.98 L 0 466.02 C 0 470.98 4.02 475 8.98 475 L 644.17 475 C 649.13 475 653.15 470.98 653.15 466.02 L 653.15 8.98 C 653.15 4.02 649.13 0 644.17 0 L 8.98 0 C 4.02 0 0 4.02 0 8.98 Z" /></g><g style="--ltx-fill-color:#F8F9FA;" fill="#F8F9FA" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 8.98 L 1.11 452.61 L 652.04 452.61 L 652.04 8.98 C 652.04 4.63 648.52 1.11 644.17 1.11 L 8.98 1.11 C 4.63 1.11 1.11 4.63 1.11 8.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.35 460.35)"><foreignobject style="--ltx-fo-width:39.37em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="544.77"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.37em;">
+<span id="A3.SS2.p5.pic1.1.1" class="ltx_p"><span id="A3.SS2.p5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Skill Ranking Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.35 16.81)"><foreignobject style="--ltx-fo-width:43.12em;--ltx-fo-height:30.61em;--ltx-fo-depth:0.25em;font-size:10pt;" height="427.03" overflow="visible" transform="matrix(1 0 0 -1 0 423.57)" width="596.66"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.12em;">
+<span id="A3.SS2.p5.pic1.2.1" class="ltx_p"><span id="A3.SS2.p5.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are an expert skill-optimization optimizer. You receive a skill document and a pool of proposed edits across hierarchical sections (# General Skills, ## Sector: &lt;Sector Name&gt;, ### Occupation: &lt;Occupation Name&gt;). Your job is to RANK the edits by importance and select the top ones within the budget.
+</span></span>
+<span id="A3.SS2.p5.pic1.2.2" class="ltx_p"><span id="A3.SS2.p5.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Ranking criteria (in order of priority):
+</span></span>
+<span id="A3.SS2.p5.pic1.2.3" class="ltx_p"><span id="A3.SS2.p5.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. **Systematic impact**: edits that address widespread, recurring failure patterns across many tasks or within critical sectors should rank highest. A rule that fixes 50% of failures beats one that fixes a single edge case.
+</span></span>
+<span id="A3.SS2.p5.pic1.2.4" class="ltx_p"><span id="A3.SS2.p5.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">2. **Appropriate Hierarchy**: cross-domain operational rules correctly placed under # General Skills and high-value domain rules placed under ## Sector: / ### Occupation:.
+</span></span>
+<span id="A3.SS2.p5.pic1.2.5" class="ltx_p"><span id="A3.SS2.p5.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">3. **Complementarity**: edits that fill gaps in the current skill (not duplicate existing content) rank higher.
+</span></span>
+<span id="A3.SS2.p5.pic1.2.6" class="ltx_p"><span id="A3.SS2.p5.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4. **Generality &amp; Actionability**: edits phrased with clear, concrete operational steps rank higher than vague advice or overfitted single-task numbers.
+</span></span>
+<span id="A3.SS2.p5.pic1.2.7" class="ltx_p"><span id="A3.SS2.p5.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You will be told how many edits to select (the budget).
+</span></span>
+<span id="A3.SS2.p5.pic1.2.8" class="ltx_p"><span id="A3.SS2.p5.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Respond ONLY with a valid JSON object:
+</span></span>
+<span id="A3.SS2.p5.pic1.2.9" class="ltx_p"><span id="A3.SS2.p5.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{</span></span>
+<span id="A3.SS2.p5.pic1.2.10" class="ltx_p"><span id="A3.SS2.p5.pic1.2.10.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;reasoning&quot;: &quot;&lt;brief justification for your ranking decisions&gt;&quot;,
+</span></span>
+<span id="A3.SS2.p5.pic1.2.11" class="ltx_p"><span id="A3.SS2.p5.pic1.2.11.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;selected_indices&quot;: [&lt;0-based indices of the top edits, in priority order&gt;]
+</span></span>
+<span id="A3.SS2.p5.pic1.2.12" class="ltx_p"><span id="A3.SS2.p5.pic1.2.12.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">}</span></span>
+</span></span></span></foreignobject></g></g></svg>
