@@ -1,0 +1,31 @@
+<svg id="A8.F8.pic1" class="ltx_picture ltx_centering" height="539.12" overflow="visible" version="1.1" viewbox="0 0 477.38 539.12" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,539.12) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.77 L 0 534.36 C 0 536.99 2.13 539.12 4.77 539.12 L 472.61 539.12 C 475.24 539.12 477.38 536.99 477.38 534.36 L 477.38 4.77 C 477.38 2.13 475.24 0 472.61 0 L 4.77 0 C 2.13 0 0 2.13 0 4.77 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 4.77 L 0.83 534.36 C 0.83 536.53 2.59 538.29 4.77 538.29 L 472.61 538.29 C 474.78 538.29 476.55 536.53 476.55 534.36 L 476.55 4.77 C 476.55 2.59 474.78 0.83 472.61 0.83 L 4.77 0.83 C 2.59 0.83 0.83 2.59 0.83 4.77 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.3 11.22)"><foreignobject style="--ltx-fo-width:38.84em;--ltx-fo-height:37.41em;--ltx-fo-depth:0.07em;font-size:10pt;" height="518.52" overflow="visible" transform="matrix(1 0 0 -1 0 517.6)" width="537.44"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.84em;">
+<span id="A8.F8.pic1.1.1" class="ltx_p ltx_align_left"><span id="A8.F8.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Based on the user’s instruction, choose the most appropriate template from the available options.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A8.F8.pic1.1.2" class="ltx_p ltx_align_left"><span id="A8.F8.pic1.1.2.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Instruction: <span id="A8.F8.pic1.1.2.1.1" class="ltx_text ltx_font_typewriter">[User Instruction]
+<br class="ltx_break" style="--ltx-break-space:1.7pt;"></span>
+Available templates:
+<br class="ltx_break"><span id="A8.F8.pic1.1.2.1.2" class="ltx_text ltx_font_typewriter">[Template Descriptions]
+<br class="ltx_break" style="--ltx-break-space:5.1pt;"></span></span></span>
+<span id="A8.F8.pic1.1.3" class="ltx_p ltx_align_left"><span id="A8.F8.pic1.1.3.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Also decide whether the project is a pure frontend marketing / docs website with no need of a backend. If it is, set <span id="A8.F8.pic1.1.3.1.1" class="ltx_text ltx_font_typewriter">&quot;is_pure_frontend&quot;</span> as <span id="A8.F8.pic1.1.3.1.2" class="ltx_text ltx_font_typewriter">true</span>.
+<br class="ltx_break"></span></span>
+<span id="A8.I1" class="ltx_itemize ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A8.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I1.i1.p1" class="ltx_para">
+<span id="A8.I1.i1.p1.1" class="ltx_p"><span id="A8.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Only set this as </span><span id="A8.I1.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">true</span><span id="A8.I1.i1.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> when you are </span><span id="A8.I1.i1.p1.1.4" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">absolutely certain</span><span id="A8.I1.i1.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> that the website is a marketing / docs site with no need to load data from the backend or submit forms such as contact messages to the backend.</span></span>
+</span></span>
+<span id="A8.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A8.I1.i2.p1" class="ltx_para">
+<span id="A8.I1.i2.p1.1" class="ltx_p"><span id="A8.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Set it as </span><span id="A8.I1.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">false</span><span id="A8.I1.i2.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> in most cases. Even if it is a marketing / docs site, as long as there is a chance that it needs to load data from a database or send a contact form to be stored, you must set </span><span id="A8.I1.i2.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">&quot;is_pure_frontend&quot;</span><span id="A8.I1.i2.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> as </span><span id="A8.I1.i2.p1.1.6" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">false</span><span id="A8.I1.i2.p1.1.7" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+<span id="A8.F8.pic1.1.4" class="ltx_p ltx_align_left"><span id="A8.F8.pic1.1.4.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Respond with a JSON object containing the name of the template you choose and whether the project is pure frontend. The output should strictly follow the format:</span></span><pre id="A8.F8.pic1.1.5" class="ltx_verbatim ltx_align_left ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">
+‘‘‘json
+{
+    &quot;template_name&quot;: [template name (string)],
+    &quot;is_pure_frontend&quot;: [true|false (bool)]
+}
+‘‘‘‘
+
+</pre>
+</span></span></span></foreignobject></g></g></svg>

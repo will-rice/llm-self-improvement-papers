@@ -1,0 +1,55 @@
+<svg id="A10.F21.pic1" class="ltx_picture ltx_centering" height="683.8" overflow="visible" version="1.1" viewbox="0 0 477.38 683.8" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,683.8) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 683.8 L 477.38 683.8 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 1.11 L 1.11 682.69 L 476.27 682.69 L 476.27 1.11 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.35 202.3)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:33.83em;--ltx-fo-depth:13.66em;font-size:10pt;" height="657.11" overflow="visible" transform="matrix(1 0 0 -1 0 468.16)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.F21.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A10.F21.pic1.1.1" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">You are a meticulous software engineer specialised in databases.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A10.F21.pic1.1.2" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.2.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Below is the implemented database schema (tables <math id="A10.F21.pic1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math> columns with a few rows) dumped at runtime.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A10.F21.pic1.1.3" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.3.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">IMPLEMENTED DATABASE SCHEMA:
+<br class="ltx_break"><span id="A10.F21.pic1.1.3.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">‘‘‘json
+<br class="ltx_break">[Database Schema in JSON]
+<br class="ltx_break">‘‘‘
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"><span id="A10.F21.pic1.1.3.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A10.F21.pic1.1.4" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.4.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Answer the following question:
+<br class="ltx_break">Does the database contain <span id="A10.F21.pic1.1.4.1.1" class="ltx_text ltx_font_typewriter">[Test Case Data Description]</span>?
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A10.F21.pic1.1.5" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.5.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Consider whether the implemented database contains a table (or a combination of tables) that can provide the content in the question.
+Answer <span id="A10.F21.pic1.1.5.1.1" class="ltx_text ltx_font_typewriter">&quot;Yes&quot;</span> if:</span></span>
+<span id="A10.I10" class="ltx_itemize ltx_align_left" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I10.i1.p1" class="ltx_para">
+<span id="A10.I10.i1.p1.1" class="ltx_p"><span id="A10.I10.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">a single table matches, OR</span></span>
+</span></span>
+<span id="A10.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I10.i2.p1" class="ltx_para">
+<span id="A10.I10.i2.p1.1" class="ltx_p"><span id="A10.I10.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">several tables together cover the purpose, OR</span></span>
+</span></span>
+<span id="A10.I10.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I10.i3.p1" class="ltx_para">
+<span id="A10.I10.i3.p1.1" class="ltx_p"><span id="A10.I10.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">a superset of a table matches.</span></span>
+</span></span>
+</span>
+<span id="A10.F21.pic1.1.6" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.6.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Otherwise answer <span id="A10.F21.pic1.1.6.1.1" class="ltx_text ltx_font_typewriter">&quot;No&quot;</span>.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A10.F21.pic1.1.7" class="ltx_p ltx_align_left"><span id="A10.F21.pic1.1.7.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Steps for you:<span id="A10.F21.pic1.1.7.1.1" class="ltx_text"></span></span></span>
+<span id="A10.I11" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I11.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A10.I11.i1.p1" class="ltx_para">
+<span id="A10.I11.i1.p1.1" class="ltx_p"><span id="A10.I11.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Think step-by-step. Show your reasoning for each question.</span></span>
+</span></span>
+<span id="A10.I11.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A10.I11.i2.p1" class="ltx_para">
+<span id="A10.I11.i2.p1.1" class="ltx_p"><span id="A10.I11.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">After finishing all reasoning, output ONLY one valid JSON object fenced in </span><span id="A10.I11.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">‘‘‘json …‘‘‘</span><span id="A10.I11.i2.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> with the key </span><span id="A10.I11.i2.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">&quot;answer&quot;</span><span id="A10.I11.i2.p1.1.5" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">.</span></span>
+<span id="A10.I11.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I11.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I11.i2.I0.i1.p1" class="ltx_para">
+<span id="A10.I11.i2.I0.i1.p1.1" class="ltx_p"><span id="A10.I11.i2.I0.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If the answer is yes, output: </span><span id="A10.I11.i2.I0.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">{&quot;answer&quot;: &quot;Yes&quot;}</span></span>
+</span></span>
+<span id="A10.I11.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I11.i2.I0.i2.p1" class="ltx_para">
+<span id="A10.I11.i2.I0.i2.p1.1" class="ltx_p"><span id="A10.I11.i2.I0.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Otherwise, output: </span><span id="A10.I11.i2.I0.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">{&quot;answer&quot;: &quot;No&quot;}</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

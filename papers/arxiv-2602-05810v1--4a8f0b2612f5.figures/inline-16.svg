@@ -1,0 +1,99 @@
+<svg id="A5.SS0.SSS1.p4.pic1" class="ltx_picture" height="954.37" overflow="visible" version="1.1" viewbox="0 0 650 954.37" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,954.37) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#336089;" fill="#336089" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.26 L 0 949.12 C 0 952.02 2.35 954.37 5.26 954.37 L 644.74 954.37 C 647.65 954.37 650 952.02 650 949.12 L 650 5.26 C 650 2.35 647.65 0 644.74 0 L 5.26 0 C 2.35 0 0 2.35 0 5.26 Z" /></g><g style="--ltx-fill-color:#F6F9FC;" fill="#F6F9FC" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 5.26 L 1.11 930.45 L 648.89 930.45 L 648.89 5.26 C 648.89 2.97 647.03 1.11 644.74 1.11 L 5.26 1.11 C 2.97 1.11 1.11 2.97 1.11 5.26 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 938.95)"><foreignobject style="--ltx-fo-width:38.13em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="527.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS0.SSS1.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.13em;">
+<span id="A5.SS0.SSS1.p4.pic1.1.1" class="ltx_p"><span id="A5.SS0.SSS1.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">GSM8K with AQUA in-context examples (Llama-3.2-1B-Instruct)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 888.54)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:1.74em;--ltx-fo-depth:62.85em;font-size:10pt;" height="893.8" overflow="visible" transform="matrix(1 0 0 -1 0 24.14)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS0.SSS1.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A5.I3" class="ltx_enumerate">
+<span id="A5.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A5.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i1.p1.1" class="ltx_p"><span id="A5.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Find out which of the following values is the multiple of X, if it is divisible by 9 and 12? </span>
+<br class="ltx_break"><span id="A5.I3.i1.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+The value that satisfies these conditions is 36.
+Step-by-step reasoning process:
+To find a number that is both a multiple of X and divisible by 9 and 12, we need to identify the least common multiple (LCM) of 9 and 12.
+Multiples of 9: 9, 18, 27, 36, 45, …
+Multiples of 12: 12, 24, 36, 48, …
+The smallest common multiple is 36.
+Therefore, any number divisible by both 9 and 12 is a multiple of 36, so X = 36.
+</span><math id="A5.I3.i1.p1.m1" class="ltx_Math" alttext="\boxed{36}" display="inline" intent=":literal"><semantics><menclose notation="box"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">36</mn></menclose><annotation encoding="application/x-tex">\boxed{36}</annotation></semantics></math></span>
+</span></span>
+<span id="A5.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A5.I3.i2.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i2.p1.1" class="ltx_p"><span id="A5.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Add: +45 and -30 </span>
+<br class="ltx_break"><span id="A5.I3.i2.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+(+45) + (-30) = 45 - 30 = 15
+The result is 15.</span></span>
+</span></span>
+<span id="A5.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A5.I3.i3.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i3.p1.1" class="ltx_p"><span id="A5.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> [5 + ? × 19 - 15 - 7]/[13 × 13 - 156] = 6 </span>
+<br class="ltx_break"><span id="A5.I3.i3.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+Denominator: 13 × 13 - 156 = 169 - 156 = 13
+So the equation becomes:
+(5 + ? × 19 - 15 - 7) / 13 = 6
+(5 + ? × 19 - 22) / 13 = 6
+Multiply both sides by 13:
+5 + ? × 19 - 22 = 78
+? × 19 - 17 = 78
+? × 19 = 95
+? = 95 / 19 = 5
+</span><math id="A5.I3.i3.p1.m1" class="ltx_Math" alttext="\boxed{5}" display="inline" intent=":literal"><semantics><menclose notation="box"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">5</mn></menclose><annotation encoding="application/x-tex">\boxed{5}</annotation></semantics></math></span>
+</span></span>
+<span id="A5.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A5.I3.i4.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i4.p1.1" class="ltx_p"><span id="A5.I3.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> A grocer makes a 25% profit on the selling price for each bag of flour it sells. If he sells each bag for $100 and makes $3,000 in profit, how many bags did he sell? </span>
+<br class="ltx_break"><span id="A5.I3.i4.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i4.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+Profit is 25% of selling price.
+Selling price per bag = $100
+Profit per bag = 25% of 100 = $25
+Total profit = 3,000
+Number of bags = total profit ÷ profit per bag
+= 3000 ÷ 25 = 120
+The grocer sold 120 bags.</span></span>
+</span></span>
+<span id="A5.I3.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A5.I3.i5.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i5.p1.1" class="ltx_p"><span id="A5.I3.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> On a normal day Bill usually averages about 15 mph when riding his bicycle. On a windy day, his speed is reduced by 4 mph. How far can Bill travel on a windy day in 21 minutes? Round to the nearest hundredth. </span>
+<br class="ltx_break"><span id="A5.I3.i5.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i5.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+Normal speed = 15 mph
+Windy day speed = 15 - 4 = 11 mph
+Time = 21 minutes = 21/60 hours = 0.35 hours
+Distance = speed × time = 11 × (21/60) = 231/60 = 3.85 miles
+</span><math id="A5.I3.i5.p1.m1" class="ltx_Math" alttext="\boxed{3.85}" display="inline" intent=":literal"><semantics><menclose notation="box"><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3.85</mn></menclose><annotation encoding="application/x-tex">\boxed{3.85}</annotation></semantics></math></span>
+</span></span>
+<span id="A5.I3.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A5.I3.i6.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i6.p1.1" class="ltx_p"><span id="A5.I3.i6.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> A jeep travels a certain distance taking 6 hours in the forward journey. During the return journey, it increased its speed by 12km/hr and took 4 hours. What is the distance travelled by the jeep? </span>
+<br class="ltx_break"><span id="A5.I3.i6.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i6.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+Let original speed = x km/h
+Distance = speed × time
+Forward: distance = x × 6
+Return: speed = x + 12 km/h, distance = (x + 12) × 4
+Since distance is same:
+6x = 4(x + 12)
+6x = 4x + 48
+2x = 48
+x = 24 km/h
+Distance = 24 × 6 = 144 km
+The distance travelled is 144 km.</span></span>
+</span></span>
+<span id="A5.I3.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="A5.I3.i7.p1" class="ltx_para ltx_noindent">
+<span id="A5.I3.i7.p1.1" class="ltx_p"><span id="A5.I3.i7.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="A5.I3.i7.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> While selling a watch, a shopkeeper gives a discount of 5%. If he gives a discount of 7%, he earns Rs. 15 less as profit. The marked price of the watch is: </span>
+<br class="ltx_break"><span id="A5.I3.i7.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span><span id="A5.I3.i7.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+Let Marked Price = x (assuming cost price is not needed for difference calculation)
+With 5% discount: SP = 0.95x
+With 7% discount: SP = 0.93x
+Profit difference = 0.95x - 0.93x = 0.02x
+Given difference = Rs. 15
+0.02x = 15
+x = 15 / 0.02 = 750
+Marked price = Rs. 750</span></span>
+</span></span>
+<span id="A5.I3.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">8.</span> 
+<span id="A5.I3.i8.p1" class="ltx_para">
+<span id="A5.I3.i8.p1.1" class="ltx_p"><span id="A5.I3.i8.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question: </span><span id="A5.I3.i8.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {question} </span>
+<br class="ltx_break"><span id="A5.I3.i8.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

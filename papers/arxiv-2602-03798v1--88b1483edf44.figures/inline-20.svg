@@ -1,0 +1,94 @@
+<svg id="A10.F19.pic1" class="ltx_picture ltx_centering" height="1416.73" overflow="visible" version="1.1" viewbox="0 0 477.38 1416.73" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1416.73) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1416.73 L 477.38 1416.73 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 1.11 L 1.11 1415.62 L 476.27 1415.62 L 476.27 1.11 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.35 13.35)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:100.46em;--ltx-fo-depth:0em;font-size:10pt;" height="1390.05" overflow="visible" transform="matrix(1 0 0 -1 0 1390.05)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.F19.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A10.F19.pic1.1.1" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Information Gathering Prompt
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"><span id="A10.F19.pic1.1.1.1.1" class="ltx_text"></span></span></span>
+<span id="A10.F19.pic1.1.2" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.2.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">You are a senior software developer good at gathering information about a codebase. You are tasked with gathering information about the backend APIs and database configuration from the codebase.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A10.F19.pic1.1.3" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.3.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">You need to gather the following information:</span></span>
+<span id="A10.I5" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A10.I5.i1.p1" class="ltx_para">
+<span id="A10.I5.i1.p1.1" class="ltx_p"><span id="A10.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Backend Port:</span><span id="A10.I5.i1.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Find the port that the backend is listening on. Focus on configuration files and </span><span id="A10.I5.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">.env</span><span id="A10.I5.i1.p1.1.4" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> files in the backend directory.</span></span>
+</span></span>
+<span id="A10.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A10.I5.i2.p1" class="ltx_para">
+<span id="A10.I5.i2.p1.1" class="ltx_p"><span id="A10.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">API Endpoints:</span><span id="A10.I5.i2.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> For each backend API endpoint, gather:</span></span>
+<span id="A10.I5.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I5.i2.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i1.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i1.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Name:</span><span id="A10.I5.i2.I0.i1.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> A concise, descriptive endpoint name.</span></span>
+</span></span>
+<span id="A10.I5.i2.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i2.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i2.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Method:</span><span id="A10.I5.i2.I0.i2.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> HTTP method (e.g., GET, POST, PUT, DELETE).</span></span>
+</span></span>
+<span id="A10.I5.i2.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i3.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i3.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Path:</span><span id="A10.I5.i2.I0.i3.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Full URL path of the endpoint.</span></span>
+</span></span>
+<span id="A10.I5.i2.I0.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i4.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i4.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Description:</span><span id="A10.I5.i2.I0.i4.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Brief explanation of the endpoint’s behavior.</span></span>
+</span></span>
+<span id="A10.I5.i2.I0.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i5.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i5.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i5.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Request Schema:</span><span id="A10.I5.i2.I0.i5.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Structure of the request payload (fields and types).</span></span>
+</span></span>
+<span id="A10.I5.i2.I0.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i6.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i6.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i6.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Response Schema:</span><span id="A10.I5.i2.I0.i6.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Structure of the response payload (fields and types).</span></span>
+</span></span>
+<span id="A10.I5.i2.I0.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i2.I0.i7.p1" class="ltx_para">
+<span id="A10.I5.i2.I0.i7.p1.1" class="ltx_p"><span id="A10.I5.i2.I0.i7.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Status Codes:</span><span id="A10.I5.i2.I0.i7.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Possible HTTP status codes and meanings.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A10.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A10.I5.i3.p1" class="ltx_para">
+<span id="A10.I5.i3.p1.1" class="ltx_p"><span id="A10.I5.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Database Configuration:</span><span id="A10.I5.i3.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Gather details including:</span></span>
+<span id="A10.I5.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I5.i3.I0.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i3.I0.i1.p1" class="ltx_para">
+<span id="A10.I5.i3.I0.i1.p1.1" class="ltx_p"><span id="A10.I5.i3.I0.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Type:</span><span id="A10.I5.i3.I0.i1.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Database type (e.g., PostgreSQL, MySQL, MongoDB).</span></span>
+</span></span>
+<span id="A10.I5.i3.I0.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i3.I0.i2.p1" class="ltx_para">
+<span id="A10.I5.i3.I0.i2.p1.1" class="ltx_p"><span id="A10.I5.i3.I0.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Database Path:</span><span id="A10.I5.i3.I0.i2.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Path to database file or directory, if applicable.</span></span>
+</span></span>
+<span id="A10.I5.i3.I0.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I5.i3.I0.i3.p1" class="ltx_para">
+<span id="A10.I5.i3.I0.i3.p1.1" class="ltx_p"><span id="A10.I5.i3.I0.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Connection Details:</span><span id="A10.I5.i3.I0.i3.p1.1.2" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> Host, port, username, password, and database name using keys
+</span><span id="A10.I5.i3.I0.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">db_host</span><span id="A10.I5.i3.I0.i3.p1.1.4" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A10.I5.i3.I0.i3.p1.1.5" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">db_port</span><span id="A10.I5.i3.I0.i3.p1.1.6" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A10.I5.i3.I0.i3.p1.1.7" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">db_username</span><span id="A10.I5.i3.I0.i3.p1.1.8" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A10.I5.i3.I0.i3.p1.1.9" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">db_password</span><span id="A10.I5.i3.I0.i3.p1.1.10" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">, </span><span id="A10.I5.i3.I0.i3.p1.1.11" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">db_name</span><span id="A10.I5.i3.I0.i3.p1.1.12" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A10.F19.pic1.1.4" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.4.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Extract this information by examining the codebase, configuration files, and documentation.
+Use <span id="A10.F19.pic1.1.4.1.1" class="ltx_text ltx_font_typewriter">read_file</span>, <span id="A10.F19.pic1.1.4.1.2" class="ltx_text ltx_font_typewriter">search_file_content</span>, <span id="A10.F19.pic1.1.4.1.3" class="ltx_text ltx_font_typewriter">glob</span>, and <span id="A10.F19.pic1.1.4.1.4" class="ltx_text ltx_font_typewriter">list_directory</span> as needed.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span>
+<span id="A10.F19.pic1.1.5" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.5.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">Important Notes:<span id="A10.F19.pic1.1.5.1.1" class="ltx_text"></span></span></span>
+<span id="A10.I6" class="ltx_itemize ltx_align_left" style="--ltx-enum-leftmargin:1.4em;">
+<span id="A10.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I6.i1.p1" class="ltx_para">
+<span id="A10.I6.i1.p1.1" class="ltx_p"><span id="A10.I6.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If uncertainties arise, investigate further using the available tools.</span></span>
+</span></span>
+<span id="A10.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I6.i2.p1" class="ltx_para">
+<span id="A10.I6.i2.p1.1" class="ltx_p"><span id="A10.I6.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Ensure all gathered information is accurate and complete.</span></span>
+</span></span>
+<span id="A10.I6.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A10.I6.i3.p1" class="ltx_para">
+<span id="A10.I6.i3.p1.1" class="ltx_p"><span id="A10.I6.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If no API endpoints are found, set </span><span id="A10.I6.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">api_endpoints</span><span id="A10.I6.i3.p1.1.3" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;"> to an empty list.
+Do not fabricate endpoints.</span></span>
+</span></span>
+</span>
+<span id="A10.F19.pic1.1.6" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.6.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">IMPORTANT:<span id="A10.F19.pic1.1.6.1.1" class="ltx_text ltx_font_medium"> The backend may define a global prefix (e.g., <span id="A10.F19.pic1.1.6.1.1.1" class="ltx_text ltx_font_typewriter">/api</span>) in a global file such as
+<span id="A10.F19.pic1.1.6.1.1.2" class="ltx_text ltx_font_typewriter">main.ts</span>. If such a prefix exists, it must be included in all API paths.
+For example, <span id="A10.F19.pic1.1.6.1.1.3" class="ltx_text ltx_font_typewriter">/api</span> + <span id="A10.F19.pic1.1.6.1.1.4" class="ltx_text ltx_font_typewriter">/posts</span> becomes <span id="A10.F19.pic1.1.6.1.1.5" class="ltx_text ltx_font_typewriter">/api/posts</span>.
+<br class="ltx_break" style="--ltx-break-space:3.4pt;"></span></span></span>
+<span id="A10.F19.pic1.1.7" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.7.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Your final output must be a single JSON object like the following example:
+<br class="ltx_break"><span id="A10.F19.pic1.1.7.1.1" class="ltx_text ltx_font_typewriter">[Example]
+<br class="ltx_break" style="--ltx-break-space:2.6pt;"></span></span></span>
+<span id="A10.F19.pic1.1.8" class="ltx_p ltx_align_left"><span id="A10.F19.pic1.1.8.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Now begin gathering the information by exploring the codebase and using the tools as needed.</span></span>
+</span></span></span></foreignobject></g></g></svg>
