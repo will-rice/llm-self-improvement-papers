@@ -1,0 +1,29 @@
+<svg id="S1.p4.pic1" class="ltx_picture" height="326.19" overflow="visible" version="1.1" viewbox="0 0 550.79 326.19" width="550.79"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,326.19) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.77 L 0 323.42 C 0 324.95 1.24 326.19 2.77 326.19 L 548.02 326.19 C 549.55 326.19 550.79 324.95 550.79 323.42 L 550.79 2.77 C 550.79 1.24 549.55 0 548.02 0 L 2.77 0 C 1.24 0 0 1.24 0 2.77 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 2.77 L 0.69 323.42 C 0.69 324.57 1.62 325.5 2.77 325.5 L 548.02 325.5 C 549.17 325.5 550.1 324.57 550.1 323.42 L 550.1 2.77 C 550.1 1.62 549.17 0.69 548.02 0.69 L 2.77 0.69 C 1.62 0.69 0.69 1.62 0.69 2.77 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.76 270.51)"><foreignobject style="--ltx-fo-width:41.2em;--ltx-fo-height:3.27em;--ltx-fo-depth:18.8em;font-size:10pt;" height="305.44" overflow="visible" transform="matrix(1 0 0 -1 0 45.3)" width="570.09"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S1.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.2em;">
+<span id="S1.p4.pic1.1.1" class="ltx_p"><span id="S1.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:80%;--ltx-fg-color:#000000;">CONTRIBUTIONS</span></span>
+<span id="S1.I1" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="S1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S1.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S1.I1.i1.p1.1" class="ltx_p"><span id="S1.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Population-based asymmetric self-play for RLVR.</span><span id="S1.I1.i1.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> Prior
+work </span><cite class="ltx_cite ltx_citemacro_citep"><span id="S1.I1.i1.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">(</span><a href="#bib.bib39" title class="ltx_ref">Chen et al., 2025</a>; <a href="#bib.bib40" title class="ltx_ref">Jana et al., 2026</a>; <a href="#bib.bib41" title class="ltx_ref">Liu et al., 2025</a>; <a href="#bib.bib45" title class="ltx_ref">Sundaram et al., 2026</a>; <a href="#bib.bib42" title class="ltx_ref">Duan et al., 2026</a>; <a href="#bib.bib43" title class="ltx_ref">Tan et al., 2026</a>; <a href="#bib.bib55" title class="ltx_ref">Ye et al., 2024</a>; <a href="#bib.bib56" title class="ltx_ref">Huang et al., 2025</a>; <a href="#bib.bib44" title class="ltx_ref">Kuba et al., 2025</a><span id="S1.I1.i1.p1.1.5" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">)</span></cite><span id="S1.I1.i1.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">
+is scalar in agent count (</span><math id="S1.I1.i1.p1.m1" class="ltx_Math" alttext="\leq" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" mathsize="0.900em">≤</mo><annotation encoding="application/x-tex">\leq</annotation></semantics></math><span id="S1.I1.i1.p1.1.7" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> 3 agents). PopuLoRA replaces these
+with populations of teacher and student LoRA adapters coupled by
+TrueSkill-weighted cross-evaluation.</span></span>
+</span></span>
+<span id="S1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S1.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S1.I1.i2.p1.1" class="ltx_p"><span id="S1.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">LoRA weight-space evolution operators</span><span id="S1.I1.i2.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> as the PBT
+replacement step. Mutations and crossovers produce rank-matched
+children in seconds; closest is evolutionary model
+merging </span><cite class="ltx_cite ltx_citemacro_citep"><span id="S1.I1.i2.p1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">(</span><a href="#bib.bib46" title class="ltx_ref">Akiba et al., 2025</a><span id="S1.I1.i2.p1.1.5" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">)</span></cite><span id="S1.I1.i2.p1.1.6" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">, applied </span><em id="S1.I1.i2.p1.1.7" class="ltx_emph ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">offline</em><span id="S1.I1.i2.p1.1.8" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> rather
+than inside an online PBT loop.</span></span>
+</span></span>
+<span id="S1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S1.I1.i3.p1" class="ltx_para">
+<span id="S1.I1.i3.p1.1" class="ltx_p"><span id="S1.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Empirical validation</span><span id="S1.I1.i3.p1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;"> on held-out code and math
+benchmarks. The population outperforms a per-adapter compute-matched single-agent
+baseline; diagnostics confirm it avoids the mode-collapse we observe
+in the baseline.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
