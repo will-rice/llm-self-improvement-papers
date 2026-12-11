@@ -1,0 +1,39 @@
+<svg id="A3.F4.pic1" class="ltx_picture ltx_centering" height="372.39" overflow="visible" version="1.1" viewbox="0 0 477.38 372.39" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,372.39) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#BFBFBF;" fill="#BFBFBF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 366.49 C 0 369.75 2.64 372.39 5.91 372.39 L 471.47 372.39 C 474.73 372.39 477.38 369.75 477.38 366.49 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 348.28 L 475.41 348.28 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-stroke-color:#BFBFBF;--ltx-fill-color:#BFBFBF;--ltx-fg-color:#BFBFBF;" color="#BFBFBF" fill="#BFBFBF" stroke="#BFBFBF" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="1.42264pt" stroke-opacity="1.0"><path style="fill:none" d="M 1.97 55.26 L 475.41 55.26" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 356.88)"><foreignobject style="--ltx-fo-width:27.28em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="377.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.28em;">
+<span id="A3.F4.pic1.1.1" class="ltx_p"><span id="A3.F4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt Structure for CWE Risk Node Annotation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 299.46)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:2.68em;--ltx-fo-depth:16.79em;font-size:10pt;" height="269.4" overflow="visible" transform="matrix(1 0 0 -1 0 37.01)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A3.F4.pic1.2.1" class="ltx_p"><span id="A3.F4.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt Summary:<span id="A3.F4.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I2" class="ltx_itemize">
+<span id="A3.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I2.i1.p1" class="ltx_para">
+<span id="A3.I2.i1.p1.1" class="ltx_p"><span id="A3.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role</span><span id="A3.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Assume the persona of a Code Security Analysis Expert.</span></span>
+</span></span>
+<span id="A3.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I2.i2.p1" class="ltx_para">
+<span id="A3.I2.i2.p1.1" class="ltx_p"><span id="A3.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Task</span><span id="A3.I2.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Analyze a secure code snippet to identify locations (CWE Risk Nodes) where vulnerabilities could be introduced in an insecure counterpart.</span></span>
+</span></span>
+<span id="A3.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I2.i3.p1" class="ltx_para">
+<span id="A3.I2.i3.p1.1" class="ltx_p"><span id="A3.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Constraints &amp; Format</span><span id="A3.I2.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: For each identified node, output in a strict, structured format:</span></span><pre id="A3.I2.i3.p1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+[Node_ID] &lt;n&gt;
+[Code Line] &lt;line of code&gt;
+[CWE_ID] CWE-&lt;number&gt;
+[Description] &lt;Vulnerability description...&gt;
+            
+</pre>
+</span></span>
+<span id="A3.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I2.i4.p1" class="ltx_para">
+<span id="A3.I2.i4.p1.1" class="ltx_p"><span id="A3.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Criticality Principle</span><span id="A3.I2.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: If multiple lines are susceptible to the same CWE, highlight only the single most critical line.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:29.88em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.25em;font-size:10pt;" height="29.67" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="413.46"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F4.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:29.88em;">
+<span id="A3.F4.pic1.3.1" class="ltx_p"><span id="A3.F4.pic1.3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt Template:<span id="A3.F4.pic1.3.1.1.1" class="ltx_text"></span></span></span><pre id="A3.F4.pic1.3.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+Description: {description}
+Code:
+{code}
+        
+</pre>
+</span></span></span></foreignobject></g></g></svg>
