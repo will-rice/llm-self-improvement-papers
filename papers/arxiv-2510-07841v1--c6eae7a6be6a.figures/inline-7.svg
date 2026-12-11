@@ -1,0 +1,20 @@
+<svg id="A5.F8.pic1" class="ltx_picture" height="311.07" overflow="visible" version="1.1" viewbox="0 0 550 311.07" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,311.07) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00588B;" fill="#00588B" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 305.16 C 0 308.42 2.64 311.07 5.91 311.07 L 544.09 311.07 C 547.36 311.07 550 308.42 550 305.16 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 286.96 L 548.03 286.96 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 295.55)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A5.F8.pic1.1.1" class="ltx_p"><span id="A5.F8.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Data Generation Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:18.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="261.37" overflow="visible" transform="matrix(1 0 0 -1 0 258.68)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A5.F8.pic1.2.1" class="ltx_p"><span id="A5.F8.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are given an instruction, input, and example sample as seed, but not labeled output. You must generate new synthetic examples that closely match the original uncertain scenario. 
+<br class="ltx_break"></span></span>
+<span id="A5.F8.pic1.2.2" class="ltx_p"><span id="A5.F8.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Create distinct variants of the seed by altering names, context, or wording but no variant may duplicate the original.
+<br class="ltx_break">2. Your response format must be: { &quot;instruction&quot;: &quot;&lt;instruction&gt;&quot;, &quot;input&quot;: &quot;&lt;input&gt;&quot;, &quot;output&quot;: &quot;&lt;output&gt;&quot; } 
+<br class="ltx_break">3. The &quot;output&quot; field must be a function calling JSON object with the following structure: [{&quot;name&quot;: &quot;Tool name&quot;, &quot;parameters&quot;: {&quot;Parameter name&quot;: &quot;Value&quot;,…}},..] 
+<br class="ltx_break"></span></span>
+<span id="A5.F8.pic1.2.3" class="ltx_p"><span id="A5.F8.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">### Number of Examples<span id="A5.F8.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">Generate &lt;number&gt; examples. 
+<br class="ltx_break">
+<br class="ltx_break"></span>### Seed Example<span id="A5.F8.pic1.2.3.1.2" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">&lt;seed_example&gt; 
+<br class="ltx_break">
+<br class="ltx_break"></span>### Generated Examples<span id="A5.F8.pic1.2.3.1.3" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">Your Response:</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

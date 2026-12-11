@@ -1,0 +1,21 @@
+<svg id="A7.SS3.p1.pic1" class="ltx_picture" height="474.42" overflow="visible" version="1.1" viewbox="0 0 550 474.42" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,474.42) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FEC595;" fill="#FEC595" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 474.42 L 550 474.42 L 550 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 450.31 L 548.03 450.31 L 548.03 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 458.91)"><foreignobject style="--ltx-fo-width:31.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="440.58"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.84em;">
+<span id="A7.SS3.p1.pic1.1.1" class="ltx_p"><span id="A7.SS3.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt Template for Checklist Creation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:30.69em;--ltx-fo-depth:0em;font-size:10pt;" height="424.72" overflow="visible" transform="matrix(1 0 0 -1 0 424.72)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.SS3.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A7.SS3.p1.pic1.2.1" class="ltx_p"><span id="A7.SS3.p1.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task is to create a checklist for grading numerous responses that will come in later, based on the given question and reference answer. 
+<br class="ltx_break">
+<br class="ltx_break">### Guidelines: 
+<br class="ltx_break">- The checklist should consist of items that are questions that can only be answered with Yes/No. 
+<br class="ltx_break">- Each item should start with “Does the response” and end with a question mark. 
+<br class="ltx_break">- Think of this as decomposing the key points that made the reference answer good. However, don’t simply create items like “Does XXX appear in the answer?” based on the reference answer content. Instead, think more deeply about what elements made the reference answer worthy of a good evaluation, and create items that can be universally applied to any response. 
+<br class="ltx_break">- The item should be very detailed and specific. For instance, instead of asking if the response is clear, fluent, logically sound, it should ask if it includes a specific element, mentions a specific knowledge, or succeeds at driving a certain intermediate conclusion using a certain logic, which could be found by examining the reference answer. 
+<br class="ltx_break">- The number of items in the checklist should be determined based on the difficulty of the problem and the key points in the reference answer. It shouldn’t be too few or too many, and each item should have minimal correlation with others. 
+<br class="ltx_break">- Generate the checklist in Python list format. Your answer should always start with “[” and end with “]”. Do not include greeting messages or ending remarks. 
+<br class="ltx_break">- Note that there could be multiple reference answers. In this case, examine the common elements in the reference answers when creating the checklist. 
+<br class="ltx_break">
+<br class="ltx_break">### Question: 
+<br class="ltx_break"><span id="A7.SS3.p1.pic1.2.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#0000FF;">{question}</span> 
+<br class="ltx_break">
+<br class="ltx_break">Answer:</span></span>
+</span></span></span></foreignobject></g></g></svg>
