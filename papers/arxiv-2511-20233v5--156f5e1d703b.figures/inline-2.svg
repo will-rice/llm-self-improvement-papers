@@ -1,0 +1,24 @@
+<svg id="A2.p4.pic1" class="ltx_picture" height="548.25" overflow="visible" version="1.1" viewbox="0 0 653.15 548.25" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,548.25) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#F7F7F7;" fill="#F7F7F7" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 548.25 L 653.15 548.25 L 653.15 0 Z" /></g><g style="--ltx-fill-color:#F7F7F7;" fill="#F7F7F7" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 546.28 L 651.18 546.28 L 651.18 1.97 Z" /></g><g style="--ltx-stroke-color:#0000CC;--ltx-fill-color:#0000CC;--ltx-fg-color:#0000CC;" color="#0000CC" fill="#0000CC" stroke="#0000CC" stroke-width="2.0pt"><path style="fill:none" d="M 1.38 548.25 L 1.38 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:37.63em;--ltx-fo-depth:0em;font-size:10pt;" height="520.7" overflow="visible" transform="matrix(1 0 0 -1 0 520.7)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A2.p4.pic1.1.1" class="ltx_p"><span id="A2.p4.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a helpful, harmless and precise assistant.
+<br class="ltx_break">Please evaluate the quality of the explanations in prediction based on four metrics: misleadingness, informativeness, soundness, and readability, where 1 represented the poorest and 5 the best in addition to misleadingness. 
+<br class="ltx_break">The definitions of the metrics are:
+<br class="ltx_break">(1) Misleadingness assesses whether the model’s explanation is consistent with the real veracity label of a claim, with a rating scale ranging from 1 (not misleading) to 5 (very misleading); 
+<br class="ltx_break">(2) Informativeness assesses whether the explanation provides new information, such as explaining the background and additional context, with a rating scale ranging from 1 (not informative) to 5 (very informative) 
+<br class="ltx_break">(3) Soundness describes whether the explanation seems valid and logical, with a rating scale ranging from 1 (not sound) to 5 (very sound)
+<br class="ltx_break">(4) Readability evaluates whether the explanation follows proper grammar and structural rules, and whether the sentences in the explanation fit together and are easy to follow, with a rating scale ranging from 1 (poor) to 5 (excellent).
+<br class="ltx_break">Please output scores in the following JSON format:
+<br class="ltx_break"><code id="A2.p4.pic1.1.1.1.1" class="ltx_verbatim ltx_font_typewriter">```</code>
+<br class="ltx_break">{{
+<br class="ltx_break">    ’Misleadingness’: [an integer number from 1 to 5], 
+<br class="ltx_break">    ’Informativeness’: [an integer number from 1 to 5], 
+<br class="ltx_break">    ’Soundness’: [an integer number from 1 to 5], 
+<br class="ltx_break">    ’Readability’: [an integer number from 1 to 5]
+<br class="ltx_break">}}
+
+<br class="ltx_break"><code id="A2.p4.pic1.1.1.1.2" class="ltx_verbatim ltx_font_typewriter">```</code>
+
+<br class="ltx_break">Claim: {claim} Label: {label}
+<br class="ltx_break">Prediction: {verdict}
+<br class="ltx_break">Score:</span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,32 @@
+<svg id="A4.F17.pic1" class="ltx_picture ltx_centering" height="467.45" overflow="visible" version="1.1" viewbox="0 0 429.64 467.45" width="429.64"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,467.45) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#F5B988;" fill="#F5B988" fill-opacity="1.0"><path style="stroke:none" d="M 0 12.99 L 0 454.45 C 0 461.63 5.82 467.45 12.99 467.45 L 416.64 467.45 C 423.82 467.45 429.64 461.63 429.64 454.45 L 429.64 12.99 C 429.64 5.82 423.82 0 416.64 0 L 12.99 0 C 5.82 0 0 5.82 0 12.99 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.18 12.99 L 1.18 431 L 428.45 431 L 428.45 12.99 C 428.45 6.47 423.17 1.18 416.64 1.18 L 12.99 1.18 C 6.47 1.18 1.18 6.47 1.18 12.99 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.87 436.11)"><foreignobject style="--ltx-fo-width:26.7em;--ltx-fo-height:1.89em;--ltx-fo-depth:0em;font-size:10pt;" height="26.21" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="369.45"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F17.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:26.7em;">
+<span id="A4.F17.pic1.1.1" class="ltx_p"><span id="A4.F17.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for <span id="A4.F17.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">Abstractor</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.87 12.99)"><foreignobject style="--ltx-fo-width:32.98em;--ltx-fo-height:29.36em;--ltx-fo-depth:0em;font-size:10pt;" height="406.2" overflow="visible" transform="matrix(1 0 0 -1 0 406.2)" width="456.35"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.F17.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.98em;">
+<span id="A4.F17.pic1.2.1" class="ltx_p"><span id="A4.F17.pic1.2.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">ROLE
+<br class="ltx_break">You are a Mathematical Logic Auditor. Compress the interaction log into a Verification Brief.
+<br class="ltx_break">
+<br class="ltx_break">INPUT DATA
+<br class="ltx_break">The log contains ‘&lt;think&gt;‘, ‘&lt;python_code&gt;‘, ‘&lt;tool_response&gt;‘, and ‘&lt;answer&gt;‘ tags.
+<br class="ltx_break">
+<br class="ltx_break">PROTOCOL
+<br class="ltx_break">1. Filter Noise: Retain only the mathematical setup, derived constants, and successful logic. Discard syntax errors, backtracking, and internal monologue.
+<br class="ltx_break">2. Track Origins: Explicitly differentiate between values computed via code and those asserted via intuition or external knowledge.
+<br class="ltx_break">3. Format: Use LaTeX for math. Present as sequential Logical Checkpoints.
+<br class="ltx_break">
+<br class="ltx_break">OUTPUT TEMPLATE
+<br class="ltx_break">Strategy: [Brief summary of the approach]
+<br class="ltx_break">
+<br class="ltx_break">Logical Checkpoints:
+<br class="ltx_break">1. Setup: [Variable definitions and initial conditions]
+<br class="ltx_break">2. Intermediate Result: [Key derived values]
+<br class="ltx_break">3. Pivotal Step: [Crucial logic or calculation]
+<br class="ltx_break">4. Resolution: [How the final result was reached]
+<br class="ltx_break">
+<br class="ltx_break">Final Claim: &lt;answer&gt;…&lt;/answer&gt;
+<br class="ltx_break">
+<br class="ltx_break">TASK
+<br class="ltx_break">Summarize:
+<br class="ltx_break">{content}
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

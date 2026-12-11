@@ -1,0 +1,67 @@
+<svg id="S8.SS1.p4.pic1" class="ltx_picture" height="680.82" overflow="visible" version="1.1" viewbox="0 0 653.15 680.82" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,680.82) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 674.92 C 0 678.18 2.64 680.82 5.91 680.82 L 647.24 680.82 C 650.51 680.82 653.15 678.18 653.15 674.92 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 656.71 L 651.18 656.71 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 665.31)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S8.SS1.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="S8.SS1.p4.pic1.1.1" class="ltx_p"><span id="S8.SS1.p4.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Persona Align Score</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.85)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:45.39em;--ltx-fo-depth:0.22em;font-size:10pt;" height="631.13" overflow="visible" transform="matrix(1 0 0 -1 0 628.05)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S8.SS1.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="S8.SS1.p4.pic1.2.1" class="ltx_p"><span id="S8.SS1.p4.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;system_role&gt;
+<br class="ltx_break"><span id="S8.SS1.p4.pic1.2.1.1.1" class="ltx_text ltx_font_serif">You are an experienced user research expert, skilled in analyzing and comparing user personas. Your task is to carefully compare a &quot;Preset User Persona&quot; and a &quot;System Dynamically Learned User Persona&quot;, and identify the key similarities and differences between them.
+<br class="ltx_break"></span>&lt;/system_role&gt;<span id="S8.SS1.p4.pic1.2.1.1.2" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="S8.SS1.p4.pic1.2.2" class="ltx_p"><span id="S8.SS1.p4.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;user_prompt&gt;
+<br class="ltx_break"><span id="S8.SS1.p4.pic1.2.2.1.1" class="ltx_text ltx_font_serif ltx_font_bold">Your analysis must strictly follow these four dimensions:<span id="S8.SS1.p4.pic1.2.2.1.1.1" class="ltx_text ltx_font_medium">
+</span></span></span></span>
+<span id="S8.I8" class="ltx_enumerate">
+<span id="S8.I8.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S8.I8.i1.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i1.p1.1" class="ltx_p"><span id="S8.I8.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">**Basic Attributes &amp; Goals**: Compare similarities and differences in areas such as occupation, identity, core objectives, and usage motivations.</span></span>
+</span></span>
+<span id="S8.I8.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S8.I8.i2.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i2.p1.1" class="ltx_p"><span id="S8.I8.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">**Behavioral Patterns**: Compare similarities and differences in areas such as usage frequency, commonly used features, and interaction depth.</span></span>
+</span></span>
+<span id="S8.I8.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S8.I8.i3.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i3.p1.1" class="ltx_p"><span id="S8.I8.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">**Needs &amp; Preferences**: Compare similarities and differences in areas such as content preferences, feature requirements, and pain points.</span></span>
+</span></span>
+<span id="S8.I8.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="S8.I8.i4.p1" class="ltx_para">
+<span id="S8.I8.i4.p1.1" class="ltx_p"><span id="S8.I8.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">**Overall Image Differences**: Summarize the overall perceptual differences between the two personas (e.g., &quot;Diligent Learner&quot; vs. &quot;Efficient Problem Solver&quot;).</span></span>
+</span></span>
+</span>
+<span id="S8.SS1.p4.pic1.2.3" class="ltx_p"><span id="S8.SS1.p4.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Input Data:</span></span>
+<span id="S8.SS1.p4.pic1.2.4" class="ltx_p"><span id="S8.SS1.p4.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">- **Preset User Persona**:
+{preset_persona_text}</span></span>
+<span id="S8.SS1.p4.pic1.2.5" class="ltx_p"><span id="S8.SS1.p4.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">- **System Learned User Persona**:
+{learned_persona_text}</span></span>
+<span id="S8.SS1.p4.pic1.2.6" class="ltx_p"><span id="S8.SS1.p4.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Output Requirements:</span></span>
+<span id="S8.SS1.p4.pic1.2.7" class="ltx_p"><span id="S8.SS1.p4.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please output your analysis results in **pure JSON format** only, without any additional explanations. The JSON structure should be as follows:</span></span><pre id="S8.SS1.p4.pic1.2.8" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{{
+  &quot;comparison_by_dimension&quot;: {{
+    &quot;Basic Attributes &amp; Goals&quot;: {{
+      &quot;Preset Persona Summary&quot;: &quot;one-sentence summary&quot;,
+      &quot;Learned Persona Summary&quot;: &quot;one-sentence summary&quot;,
+      &quot;Key Similarities&quot;: [&quot;point 1&quot;, &quot;point 2&quot;, ...],
+      &quot;Key Differences&quot;: [&quot;point 1&quot;, &quot;point 2&quot;, ...],
+      &quot;Difference Level&quot;: &quot;High/Medium/Low&quot;
+      // Judge based on the significance of differences
+    }},
+    &quot;Behavioral Patterns&quot;: {{
+      ... // Same structure as above
+    }},
+    &quot;Needs &amp; Preferences&quot;: {{
+      ... // Same structure as above
+    }}
+  }},
+  &quot;overall_summary&quot;: {{
+    &quot;Preset Persona Overall Image&quot;: &quot;a descriptive label or phrase&quot;,
+    &quot;Learned Persona Overall Image&quot;: &quot;a descriptive label or phrase&quot;,
+    &quot;Overall Alignment Score&quot;: &quot;integer from 0-100&quot;, // 100
+    indicates complete alignment
+    &quot;Most Important Insight&quot;: &quot;one or two sentences explaining the
+    most critical insight&quot;
+  }}
+}}
+</pre>
+<span id="S8.SS1.p4.pic1.2.9" class="ltx_p"><span id="S8.SS1.p4.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;/user_prompt&gt;<span id="S8.SS1.p4.pic1.2.9.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
