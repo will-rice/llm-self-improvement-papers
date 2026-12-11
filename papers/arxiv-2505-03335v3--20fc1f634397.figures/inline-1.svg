@@ -1,0 +1,50 @@
+<svg id="p9.pic1" class="ltx_picture" height="408.3" overflow="visible" version="1.1" viewbox="0 0 675 408.3" width="675"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,408.3) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 13.84 L 0 394.47 C 0 402.11 6.19 408.3 13.84 408.3 L 661.16 408.3 C 668.81 408.3 675 402.11 675 394.47 L 675 13.84 C 675 6.19 668.81 0 661.16 0 L 13.84 0 C 6.19 0 0 6.19 0 13.84 Z" /></g><g style="--ltx-fill-color:#F7F7F7;" fill="#F7F7F7" fill-opacity="1.0"><path style="stroke:none" d="M 0 13.84 L 0 394.47 C 0 402.11 6.19 408.3 13.84 408.3 L 661.16 408.3 C 668.81 408.3 675 402.11 675 394.47 L 675 13.84 C 675 6.19 668.81 0 661.16 0 L 13.84 0 C 6.19 0 0 6.19 0 13.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 26.08 20.54)"><foreignobject style="--ltx-fo-width:50.83em;--ltx-fo-height:29.97em;--ltx-fo-depth:0em;font-size:8.85pt;" height="367.22" overflow="visible" transform="matrix(1 0 0 -1 0 367.22)" width="622.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="p9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:50.83em;">
+<span id="p9.pic1.1.1" class="ltx_p"><span id="p9.pic1.1.1.1" class="ltx_text" style="font-size:83%;--ltx-fg-color:#000000;">Reinforcement learning with verifiable rewards (RLVR) has shown promise in enhancing the reasoning capabilities of large language models by learning directly from rule-based outcome rewards. Recent RLVR works that operate under the <em id="p9.pic1.1.1.1.1" class="ltx_emph ltx_font_italic">zero setting</em> avoid supervision in labeling the reasoning process, but still depend on manually curated collections of questions and answers for training. The scarcity of high-quality, human-produced examples raises concerns about the long-term scalability of relying on human supervision, a challenge already evident in the domain of language model pretraining. Furthermore, in a hypothetical future where AI surpasses human intelligence, tasks provided by humans may offer limited learning potential for a superintelligent system. To address these concerns, we propose a new RLVR paradigm called <em id="p9.pic1.1.1.1.2" class="ltx_emph ltx_font_italic">Absolute Zero</em>, in which a single model learns to propose tasks that maximize its own learning progress and improves reasoning by solving them, without relying on any external data. Under this paradigm, we introduce the Absolute Zero Reasoner (AZR), a system that self-evolves its training curriculum and reasoning ability by using a code executor to both validate self-proposed code reasoning tasks and verify answers, serving as an unified source of verifiable feedback to guide open-ended yet grounded learning. Despite being trained entirely <em id="p9.pic1.1.1.1.3" class="ltx_emph ltx_font_italic">without external data</em>, AZR achieves overall SOTA performance on coding and mathematical reasoning tasks, <em id="p9.pic1.1.1.1.4" class="ltx_emph ltx_font_italic">outperforming existing “zero” models</em> that rely on tens of thousands of <em id="p9.pic1.1.1.1.5" class="ltx_emph ltx_font_italic">in-domain human-curated examples</em>. Furthermore, we demonstrate that AZR can be effectively applied across different model scales and is compatible with various model classes.</span></span>
+<span id="p9.pic1.1.2" class="ltx_p"><span id="p9.pic1.1.2.1" class="ltx_text ltx_align_center ltx_inline-block" style="font-size:83%;width:450.1pt;--ltx-fg-color:#000000;">
+
+<span id="p9.pic1.1.2.1.1" class="ltx_text" style="position:relative; bottom:-3.2pt;">
+<span id="p9.pic1.1.2.1.1.1" class="ltx_tabular ltx_align_middle">
+<span class="ltx_tbody">
+<span id="p9.pic1.1.2.1.1.1.1" class="ltx_tr">
+<span id="p9.pic1.1.2.1.1.1.1.1" class="ltx_td ltx_align_center"><a href="https://github.com/LeapLabTHU/Absolute-Zero-Reasoner" title class="ltx_ref ltx_href"><img src="arxiv-2505-03335v3--20fc1f634397.figures/figure-1.webp" class="ltx_graphics ltx_img_square" style="aspect-ratio:22/22;" width="22" height="22" alt="[Uncaptioned image]"></a></span></span>
+<span id="p9.pic1.1.2.1.1.1.2" class="ltx_tr">
+<span id="p9.pic1.1.2.1.1.1.2.1" class="ltx_td ltx_align_center"><a href="https://github.com/LeapLabTHU/Absolute-Zero-Reasoner" title class="ltx_ref ltx_href ltx_font_bold">Code</a></span></span>
+</span>
+</span>
+</span> 
+<br class="ltx_break">
+<span id="p9.pic1.1.2.1.2" class="ltx_text" style="position:relative; bottom:-3.2pt;">
+<span id="p9.pic1.1.2.1.2.1" class="ltx_tabular ltx_align_middle">
+<span class="ltx_tbody">
+<span id="p9.pic1.1.2.1.2.1.1" class="ltx_tr">
+<span id="p9.pic1.1.2.1.2.1.1.1" class="ltx_td ltx_align_center"><a href="https://andrewzh112.github.io/absolute-zero-reasoner/" title class="ltx_ref ltx_href"><img src="arxiv-2505-03335v3--20fc1f634397.figures/figure-2.webp" class="ltx_graphics ltx_img_square" style="aspect-ratio:22/22;" width="22" height="22" alt="[Uncaptioned image]"></a></span></span>
+<span id="p9.pic1.1.2.1.2.1.2" class="ltx_tr">
+<span id="p9.pic1.1.2.1.2.1.2.1" class="ltx_td ltx_align_center"><a href="https://andrewzh112.github.io/absolute-zero-reasoner/" title class="ltx_ref ltx_href ltx_font_bold">Project Page</a></span></span>
+</span>
+</span>
+</span> 
+<br class="ltx_break">
+<span id="p9.pic1.1.2.1.3" class="ltx_text" style="position:relative; bottom:-3.2pt;">
+<span id="p9.pic1.1.2.1.3.1" class="ltx_tabular ltx_align_middle">
+<span class="ltx_tbody">
+<span id="p9.pic1.1.2.1.3.1.1" class="ltx_tr">
+<span id="p9.pic1.1.2.1.3.1.1.1" class="ltx_td ltx_align_center"><a href="https://wandb.ai/andrewzhao112/AbsoluteZeroReasoner" title class="ltx_ref ltx_href"><img src="arxiv-2505-03335v3--20fc1f634397.figures/figure-3.webp" class="ltx_graphics ltx_img_square" style="aspect-ratio:22/22;" width="22" height="22" alt="[Uncaptioned image]"></a></span></span>
+<span id="p9.pic1.1.2.1.3.1.2" class="ltx_tr">
+<span id="p9.pic1.1.2.1.3.1.2.1" class="ltx_td ltx_align_center"><a href="https://wandb.ai/andrewzhao112/AbsoluteZeroReasoner" title class="ltx_ref ltx_href ltx_font_bold">Logs</a></span></span>
+</span>
+</span>
+</span> 
+<br class="ltx_break">
+<span id="p9.pic1.1.2.1.4" class="ltx_text" style="position:relative; bottom:-3.2pt;">
+<span id="p9.pic1.1.2.1.4.1" class="ltx_tabular ltx_align_middle">
+<span class="ltx_tbody">
+<span id="p9.pic1.1.2.1.4.1.1" class="ltx_tr">
+<span id="p9.pic1.1.2.1.4.1.1.1" class="ltx_td ltx_align_center"><a href="https://huggingface.co/collections/andrewzh/absolute-zero-reasoner-68139b2bca82afb00bc69e5b" title class="ltx_ref ltx_href"><img src="arxiv-2505-03335v3--20fc1f634397.figures/figure-4.webp" class="ltx_graphics ltx_img_square" style="aspect-ratio:22/22;" width="22" height="22" alt="[Uncaptioned image]"></a></span></span>
+<span id="p9.pic1.1.2.1.4.1.2" class="ltx_tr">
+<span id="p9.pic1.1.2.1.4.1.2.1" class="ltx_td ltx_align_center"><a href="https://huggingface.co/collections/andrewzh/absolute-zero-reasoner-68139b2bca82afb00bc69e5b" title class="ltx_ref ltx_href ltx_font_bold">Models</a></span></span>
+</span>
+</span>
+</span>
+</span><span id="p9.pic1.1.2.2" class="ltx_text"></span></span>
+</span></span></span></foreignobject></g></g></svg>
