@@ -46,15 +46,16 @@ alphabetically
 ## 1 Introduction
 
 Despite recent improvements in the practical usability of language
-models (LMs) attributed to preference alignment methods [Wang et al.
-(2023)](#bib.bib28), these models often struggle with tasks requiring
-reasoning, i.e., a process of inferring a conclusion or decision
-logically and systematically [Huang and Chang (2023)](#bib.bib9).
-Previous work improves the reasoning capabilities of language models by
-scaling training data to more diverse [Kadlčík et al.
-(2023)](#bib.bib10) or complex [Hendrycks et al. (2021)](#bib.bib6)
+models (LMs) attributed to preference alignment methods Wang et al.
+(2023), these models often struggle with tasks requiring reasoning,
+i.e., a process of inferring a conclusion or decision logically and
+systematically Huang and Chang (2023). Previous work improves the
+reasoning capabilities of language models by scaling training data to
+more diverse Kadlčík et al. (2023) or complex Hendrycks et al. (2021)
 collections, but reaching further improvements in this direction becomes
 exceedingly expensive.
+
+![](arxiv-2407-08400v3--cdfff8caf6ea.figures/figure-1.svg)
 
 Figure 1: Schema of self-training that we apply to provide the model
 with training feedback to its predictions. In the offline variant, the
@@ -67,8 +68,8 @@ responses. Arithmetic reasoning tasks present a challenge that reflects
 heavily on the model’s reasoning capabilities, while the quality of the
 model’s responses can be automatically assessed against the annotated
 correct results rather than expensive and possibly subjective judgments
-of model outputs [Hu et al. (2023)](#bib.bib8). Thus, we choose the
-arithmetic reasoning to address our two main research questions:
+of model outputs Hu et al. (2023). Thus, we choose the arithmetic
+reasoning to address our two main research questions:
 
 RQ1: Can we improve the reasoning abilities of language models with
 self-training without any new data data?
@@ -78,11 +79,9 @@ models’ capabilities over traditional supervised fine-tuning?
 
 We address these questions by implementing two variants of
 self-training: (1) an offline variant, where the training feedback to
-the model responses is constructed in a single iteration
-(§[3.1](#S3.SS1 "3.1 Offline Self-training ‣ 3 Experiments ‣ Self-training Language Models for Arithmetic Reasoning")),
-and (2) an online variant, where the model obtains and trains on the
-feedback to its current predictions
-(§[3.2](#S3.SS2 "3.2 Online Self-training ‣ 3 Experiments ‣ Self-training Language Models for Arithmetic Reasoning")).
+the model responses is constructed in a single iteration (§3.1), and
+(2) an online variant, where the model obtains and trains on the
+feedback to its current predictions (§3.2).
 
 Our experiments reveal that both self-training variants present an
 efficient method for improving LMs’ capabilities with implicit training
@@ -104,33 +103,31 @@ models with immediate feedback to their current predictions.
 ## 2 Related Work
 
 We build upon a line of previous work that experiments with providing
-feedback to language models in arithmetical reasoning. Notably, [Luo
-et al. (2023)](#bib.bib14) train models with PPO ([Schulman et al.,
-2017](#bib.bib21)) against feedback on individual steps given by ChatGPT
-3.5. [Uesato et al. (2022)](#bib.bib26) apply variants of self-training
-on GMS8K and compare the effectiveness of giving outcome-based (per
-solution) or process-based (per each step in solution) feedback,
-concluding that the two approaches result in comparable accuracy, but
-outcome-based feedback delivers a higher error rate in the rationales.
-[Lightman et al. (2023)](#bib.bib12) also focus on a comparison of
-process-based and outcome-based feedback on a larger scale and conclude
-that process-based feedback outperforms outcome-based at end-result
-accuracy.
+feedback to language models in arithmetical reasoning. Notably, Luo
+et al. (2023) train models with PPO (Schulman et al., 2017) against
+feedback on individual steps given by ChatGPT 3.5. Uesato et al. (2022)
+apply variants of self-training on GMS8K and compare the effectiveness
+of giving outcome-based (per solution) or process-based (per each step
+in solution) feedback, concluding that the two approaches result in
+comparable accuracy, but outcome-based feedback delivers a higher error
+rate in the rationales. Lightman et al. (2023) also focus on a
+comparison of process-based and outcome-based feedback on a larger scale
+and conclude that process-based feedback outperforms outcome-based at
+end-result accuracy.
 
-Our work is closest to [Parisi et al. (2022)](#bib.bib17) and [Zelikman
-et al. (2022)](#bib.bib29). [Parisi et al. (2022)](#bib.bib17) apply
-self-training with a traditional supervised objective: they train the
-model on a small set of seed data and continuously use the trained model
-to generate solutions for a larger set, from which correct solutions are
-used in another training epoch. They show that three such subsequent
-epochs can improve the accuracy with diminishing returns. [Zelikman
-et al. (2022)](#bib.bib29) experiment with self-training with supervised
-fine-tuning on commonsense and math reasoning. They report positive
-results of self-training on the model’s reasoning capabilities under
-specific conditions: (1) the initial model must be capable enough to be
-able to achieve improvements, and (2) training tasks must hold a
-negligible chance of random success (unlike, e.g., binary
-classification).
+Our work is closest to Parisi et al. (2022) and Zelikman et al. (2022).
+Parisi et al. (2022) apply self-training with a traditional supervised
+objective: they train the model on a small set of seed data and
+continuously use the trained model to generate solutions for a larger
+set, from which correct solutions are used in another training epoch.
+They show that three such subsequent epochs can improve the accuracy
+with diminishing returns. Zelikman et al. (2022) experiment with
+self-training with supervised fine-tuning on commonsense and math
+reasoning. They report positive results of self-training on the model’s
+reasoning capabilities under specific conditions: (1) the initial model
+must be capable enough to be able to achieve improvements, and (2)
+training tasks must hold a negligible chance of random success (unlike,
+e.g., binary classification).
 
 Our work builds upon these findings but differs from previous work in
 our objectives and data setting; We provide a systematic comparison of
@@ -175,38 +172,34 @@ Confidence intervals are bootstrapped (500 samples, 1,000 repeats).
 
 Our experiments build upon the 3-billion-parameter FLAN models
 fine-tuned specifically for arithmetic reasoning in previous work of
-[Kadlčík et al. (2023)](#bib.bib10). These relatively compact
-calculator-assisted models called Calcformers were shown to perform
-noticeably well on multi-step reasoning, while even on single-step and
-two-step problems perform compared to 70B Llama-2 [Touvron et al.
-(2023)](#bib.bib25). Another desiderata of these models is the
-transparency of their training data. In our experiments, this allows us
-to opt for a more challenging yet realistic self-training setting where
-we do not train the models on any new data, but only on the problems
-that Calcformers have already seen in the training, merely with a
-complementary training signal.
+Kadlčík et al. (2023). These relatively compact calculator-assisted
+models called Calcformers were shown to perform noticeably well on
+multi-step reasoning, while even on single-step and two-step problems
+perform compared to 70B Llama-2 Touvron et al. (2023). Another
+desiderata of these models is the transparency of their training data.
+In our experiments, this allows us to opt for a more challenging yet
+realistic self-training setting where we do not train the models on any
+new data, but only on the problems that Calcformers have already seen in
+the training, merely with a complementary training signal.
 
 Specifically, we self-train these models with the prompts from Ape210K
-([Zhao et al., 2020](#bib.bib30)), to our knowledge the largest
-available arithmetical reasoning dataset of over 200,000 math problems.
-In addition to Ape210K’s test set, we evaluate our models on five other
-math datasets, assessing the robustness of models’ capabilities in new
-types of math problems; GSM8K [Cobbe et al. (2021)](#bib.bib4)
-containing multistep elementary-grade problems requiring on average 3.25
-steps to achieve correct result, AQuA-RAT [Ling et al.
-(2017)](#bib.bib13) with more complex, multiple-choice tasks, and three
-simpler, one to two-steps datasets: MAWPS [Koncel-Kedziorski et al.
-(2016)](#bib.bib11), ASDiv-A [Miao et al. (2020)](#bib.bib15), and SVAMP
-[Patel et al. (2021)](#bib.bib18).
+(Zhao et al., 2020), to our knowledge the largest available arithmetical
+reasoning dataset of over 200,000 math problems. In addition to
+Ape210K’s test set, we evaluate our models on five other math datasets,
+assessing the robustness of models’ capabilities in new types of math
+problems; GSM8K Cobbe et al. (2021) containing multistep
+elementary-grade problems requiring on average 3.25 steps to achieve
+correct result, AQuA-RAT Ling et al. (2017) with more complex,
+multiple-choice tasks, and three simpler, one to two-steps datasets:
+MAWPS Koncel-Kedziorski et al. (2016), ASDiv-A Miao et al. (2020), and
+SVAMP Patel et al. (2021).
 
 In both self-training variants, we use the trained model to generate
-training data (see
-Fig. [1](#S1.F1 "Figure 1 ‣ 1 Introduction ‣ Self-training Language Models for Arithmetic Reasoning")).
-The generated data consists of the original input prompt ($`x_{i}`$) and
-associated model predictions ($`y_{i}`$) in the form of a
-chain-of-thought sequence containing the model’s final result at the
-end. For each prompt, we generate 16 predictions using sampled
-generation. Annotations of correct results then allow us to
+training data (see Fig. 1). The generated data consists of the original
+input prompt ($`x_{i}`$) and associated model predictions ($`y_{i}`$) in
+the form of a chain-of-thought sequence containing the model’s final
+result at the end. For each prompt, we generate 16 predictions using
+sampled generation. Annotations of correct results then allow us to
 automatically annotate each prediction for either being correct
 ($`y^{\textit{OK}}_{i}`$), or incorrect ($`y^{\textit{NOK}}_{i}`$),
 assigning a set of both correct and incorrect predictions to each input
@@ -215,20 +208,18 @@ prompt.
 For the supervised fine-tuning (SFT) objective, we construct the
 training dataset from pairs of ($`x_{i}`$, $`y^{\textit{OK}}_{i}`$). SFT
 uses a standard next-token prediction with cross-entropy loss and
-teacher forcing [Bahdanau et al. (2015)](#bib.bib3). All preference
-optimization (PO) objectives then train on triples ($`x_{i}`$,
-$`y^{\textit{OK}}_{i}`$, $`y^{\textit{NOK}}_{i}`$), with the
-$`y^{\textit{OK}}_{i}`$ marked as being preferred over
-$`y^{\textit{NOK}}_{i}`$. We experiment with three recent preference
-optimization methods: Direct Preference Optimization; DPO [Rafailov
-et al. (2023)](#bib.bib19), Kahneman-Tversky Optimization; KTO
-[Ethayarajh et al. (2024)](#bib.bib5) and Identity Preference
-Optimization; IPO [Azar et al. (2023)](#bib.bib2). These methods differ
-in a variety of aspects in the formulation of training loss. For
-brevity, we direct the reader to the referenced work for further details
-on preference optimisation methods. Further details of our general
-training setup can be found in
-Appendix [A](#A1 "Appendix A Training Details ‣ Self-training Language Models for Arithmetic Reasoning").
+teacher forcing Bahdanau et al. (2015). All preference optimization (PO)
+objectives then train on triples ($`x_{i}`$, $`y^{\textit{OK}}_{i}`$,
+$`y^{\textit{NOK}}_{i}`$), with the $`y^{\textit{OK}}_{i}`$ marked as
+being preferred over $`y^{\textit{NOK}}_{i}`$. We experiment with three
+recent preference optimization methods: Direct Preference Optimization;
+DPO Rafailov et al. (2023), Kahneman-Tversky Optimization; KTO
+Ethayarajh et al. (2024) and Identity Preference Optimization; IPO Azar
+et al. (2023). These methods differ in a variety of aspects in the
+formulation of training loss. For brevity, we direct the reader to the
+referenced work for further details on preference optimisation methods.
+Further details of our general training setup can be found in
+Appendix A.
 
 ### 3.1 Offline Self-training
 
@@ -258,8 +249,8 @@ exposes the model to both correct and incorrect solutions, conceivably
 helping it to differentiate between the two within SFT training.
 
 Finally, we re-train the best-performing run of each method with a
-low-rank adaptation (LoRA) ([Hu et al., 2021](#bib.bib7)), a commonly
-used fine-tuning regularization technique that restricts the fine-tuning
+low-rank adaptation (LoRA) (Hu et al., 2021), a commonly used
+fine-tuning regularization technique that restricts the fine-tuning
 update of each weight to have a specific low rank. We apply LoRA with a
 rank of 32 on all linear projections in the model.
 
@@ -279,31 +270,29 @@ of Base Model (Calcformer-Flan-XL) on Ape210K problems. Bold denotes the
 best self-trained result per dataset. Confidence intervals are obtained
 from bootstrapping (500 samples, 1,000 repeats). Evaluations of the
 previous tool-using arithmetic reasoning models (Toolformer and Llama 2)
-are self-reported results from [Schick et al. (2023)](#bib.bib20) and
-[Touvron et al. (2023)](#bib.bib25), and are limited to single-step
-reasoning datasets due to inherent limitations of their tool-using
-mechanism.
+are self-reported results from Schick et al. (2023) and Touvron et al.
+(2023), and are limited to single-step reasoning datasets due to
+inherent limitations of their tool-using mechanism.
 
 #### Results
 
-Table [1](#S3.T1 "Table 1 ‣ 3 Experiments ‣ Self-training Language Models for Arithmetic Reasoning")
-compares the accuracy achieved in offline self-training with each
-method. A comparison of supervised and more complex preference
+Table 1 compares the accuracy achieved in offline self-training with
+each method. A comparison of supervised and more complex preference
 optimization methods reveals a relatively small difference between the
 best-performing configurations of both categories. Especially thanks to
 LoRA regularization, SFT shows the ability to reach results comparable
 in most datasets. Similar to SFT, LoRA regularization also has a
 positive effect on DPO, evidencing DPO’s inclination to overfitting, as
-also evidenced by previous work ([Azar et al., 2023](#bib.bib2)). Among
-all supervised methods, the SFT with negatives performs the worst,
-showing that using negative feedback in supervised training analogically
-to preference optimization is non-trivial.
+also evidenced by previous work (Azar et al., 2023). Among all
+supervised methods, the SFT with negatives performs the worst, showing
+that using negative feedback in supervised training analogically to
+preference optimization is non-trivial.
 
 On the practical side, we note that PO methods converge much faster than
 SFT methods, achieving the best validation scores on average after
 around 2,400 training steps compared to 16,600 steps in supervised
 setups. A detailed comparison of training steps and time can be found in
-Table [3](#A1.T3 "Table 3 ‣ Appendix A Training Details ‣ Self-training Language Models for Arithmetic Reasoning").
+Table 3.
 
 ### 3.2 Online Self-training
 
@@ -311,36 +300,31 @@ In the online self-training, we generate the training data on the fly.
 Therefore, throughout the whole training, both the positive and negative
 predictions used for conditioning the updates can realistically be
 generated by the trained model. Previous work showed that exposing the
-model to its own outputs might itself improve its robustness [Štefánik
-et al. (2023)](#bib.bib24). In our online self-training experiments, we
-additionally evaluate the LM’s capability to autonomously improve its
-reasoning capability based on the up-to-date feedback to its own
-predictions.
+model to its own outputs might itself improve its robustness Štefánik
+et al. (2023). In our online self-training experiments, we additionally
+evaluate the LM’s capability to autonomously improve its reasoning
+capability based on the up-to-date feedback to its own predictions.
 
 A methodology of constructing training samples from the model’s
 predictions for both SFT and PO methods remains identical to the offline
-variant. Details of data processing can be found in
-Appendix [A.1](#A1.SS1 "A.1 Online self-training ‣ Appendix A Training Details ‣ Self-training Language Models for Arithmetic Reasoning").
-As the generation process in online training substantially slows down
-updates, we restrain the scale of experiments to the best-performing
+variant. Details of data processing can be found in Appendix A.1. As the
+generation process in online training substantially slows down updates,
+we restrain the scale of experiments to the best-performing
 configurations from the offline variant.
 
 #### Results
 
-Table [2](#S3.T2 "Table 2 ‣ 3.1 Offline Self-training ‣ 3 Experiments ‣ Self-training Language Models for Arithmetic Reasoning")
-shows the accuracy of training methods in online self-training. This
-setting reveals much larger differences between methods. Supervised
+Table 2 shows the accuracy of training methods in online self-training.
+This setting reveals much larger differences between methods. Supervised
 fine-tuning (SFT) improves accuracy on simple one-step and two-step
 datasets (MAWPS, SVAMP, and ASDiv-A) but substantially degrades
 performance on out-of-distribution GSM8K and AQuA-RAT. Manual inspection
-(Appendix [B](#A2 "Appendix B Output analyses ‣ Self-training Language Models for Arithmetic Reasoning"))
-reveals that the degradation on AQuA-RAT is caused by the model’s
-forgetting of the response format of multiple-choice questions,
+(Appendix B) reveals that the degradation on AQuA-RAT is caused by the
+model’s forgetting of the response format of multiple-choice questions,
 well-preserved by all PO methods.
 
 Contrary to the SFT, PO methods deliver significant improvements
-compared to both the base model and their offline variants
-(Table [1](#S3.T1 "Table 1 ‣ 3 Experiments ‣ Self-training Language Models for Arithmetic Reasoning")).
+compared to both the base model and their offline variants (Table 1).
 Noticeable is the improvement of DPO on GSM8K (by 11.9% of absolute
 accuracy, i.e. by 22.0% relative to base model), among other cases,
 suggesting that self-training can mitigate overfitting of PO methods.
@@ -351,20 +335,17 @@ KTO performs best on every dataset except for AQuA-RAT, on average
 improving by 12.9% of absolute accuracy, i.e. by 25.9% relative to the
 base model.
 
-Appendix [B](#A2 "Appendix B Output analyses ‣ Self-training Language Models for Arithmetic Reasoning")
-provides a per-sample analysis of differences between outputs of SFT and
-PO models, with a report from a manual assessment of faithfulness of
-models’ rationales in
-Table [4](#A2.T4 "Table 4 ‣ Appendix B Output analyses ‣ Self-training Language Models for Arithmetic Reasoning").
-Noticeably, we find that while the SFT also achieves large
-in-distribution improvements, this comes for the price of faithfulness
-and usability of its rationales, as the SFT model learns to completely
-or partially omit most of the rationales.
+Appendix B provides a per-sample analysis of differences between outputs
+of SFT and PO models, with a report from a manual assessment of
+faithfulness of models’ rationales in Table 4. Noticeably, we find that
+while the SFT also achieves large in-distribution improvements, this
+comes for the price of faithfulness and usability of its rationales, as
+the SFT model learns to completely or partially omit most of the
+rationales.
 
-Figure [2](#A1.F2 "Figure 2 ‣ Preference Optimization: ‣ A.1 Online self-training ‣ Appendix A Training Details ‣ Self-training Language Models for Arithmetic Reasoning")
-visualizes the dynamics of online self-training in solving known
-problems during training. We can see that self-training increases the
-proportion of problems that it always solves correctly and, more
+Figure 2 visualizes the dynamics of online self-training in solving
+known problems during training. We can see that self-training increases
+the proportion of problems that it always solves correctly and, more
 importantly, robustly reduces the proportion of problems that it can not
 solve.
 
@@ -388,12 +369,12 @@ optimization methods.
 
 Our work motivates future work towards seeking other sources of implicit
 training feedback beyond arithmetic reasoning, exemplified in previous
-work in a reasoning coherence [Akyürek et al. (2024)](#bib.bib1) or
-consistency [Štefánik et al. (2024)](#bib.bib23). Presenting language
-models with novel sources of implicit feedback via self-training can
-fill the gap of the traditional, largely simplified training objectives
-and empower models to capture more complex structural dependencies
-necessary in many real-world applications.
+work in a reasoning coherence Akyürek et al. (2024) or consistency
+Štefánik et al. (2024). Presenting language models with novel sources of
+implicit feedback via self-training can fill the gap of the traditional,
+largely simplified training objectives and empower models to capture
+more complex structural dependencies necessary in many real-world
+applications.
 
 ## Limitations
 
@@ -592,12 +573,11 @@ presented in this paper.
 ## Appendix A Training Details
 
 In every configuration of both preference and supervised training, the
-model is trained with Adafactor ([Shazeer and Stern, 2018](#bib.bib22))
-optimizer with an effective batch size of 32, a learning rate of
-$`2\cdot 10^{-5}`$ with 1,000 warmup steps, and a linear decay to 0
-in 1 million steps. The models were trained in bfloat16 ([Wang and
-Kanwar, 2023](#bib.bib27)) precision with mixed precision
-training ([Micikevicius et al., 2017](#bib.bib16)). The training
+model is trained with Adafactor (Shazeer and Stern, 2018) optimizer with
+an effective batch size of 32, a learning rate of $`2\cdot 10^{-5}`$
+with 1,000 warmup steps, and a linear decay to 0 in 1 million steps. The
+models were trained in bfloat16 (Wang and Kanwar, 2023) precision with
+mixed precision training (Micikevicius et al., 2017). The training
 terminates after convergence on the in-domain dataset (Ape210K), and
 then the best checkpoint from the training is selected according to
 in-domain validations.
@@ -634,8 +614,7 @@ should be taken as an approximate measure.
 To create new data in online self-training, we sample a random problem
 from Ape210K and generate predictions with the current model. Next, we
 label each solution as correct if its result matches the one in the
-data. The online self-training process is illustrated in
-Figure [1](#S1.F1 "Figure 1 ‣ 1 Introduction ‣ Self-training Language Models for Arithmetic Reasoning").
+data. The online self-training process is illustrated in Figure 1.
 
 In this experiment, we again compare supervised training and preference
 optimization. In all variants, we generate 16 solutions per problem with
@@ -657,8 +636,7 @@ not. We then sample with repetition from the pairs, such that:
 
 1.  1.  every correct solution is used at most 4 times,
 2.  2.  the number of preference pairs per problem is 32 if possible without
-        violating the
-        condition [1](#A1.I1.i1 "item 1 ‣ Preference Optimization: ‣ A.1 Online self-training ‣ Appendix A Training Details ‣ Self-training Language Models for Arithmetic Reasoning"),
+        violating the condition 1,
 3.  3.  all correct solutions are used almost the same number of times,
 4.  4.  all incorrect solutions are used almost the same number of times.
 
@@ -671,12 +649,11 @@ buffer, and new data are generated with the correct model to fill the
 empty slots.
 
 During training, we track the proportion of problems that the models
-consistently solve correctly or fail to solve across 16 trials.
-Figure [2](#A1.F2 "Figure 2 ‣ Preference Optimization: ‣ A.1 Online self-training ‣ Appendix A Training Details ‣ Self-training Language Models for Arithmetic Reasoning")
+consistently solve correctly or fail to solve across 16 trials. Figure 2
 shows the progression of the best-performing online training run
 elaborating the preference optimisation with KTO.
 
-![Refer to caption](2407.08400v3/figures/kto-progress.png)
+![](arxiv-2407-08400v3--cdfff8caf6ea.figures/figure-2.webp)
 
 Figure 2: Training dynamics of online training: The fraction of training
 problems for which the model predicted all   and none   of 16 trials
@@ -714,11 +691,9 @@ outcomes exhibit, even when being correct:
         incomprehensible by the annotator, thus impossible to judge for
         logical correctness.
 
-The results of this analysis are summarized in
-Table [4](#A2.T4 "Table 4 ‣ Appendix B Output analyses ‣ Self-training Language Models for Arithmetic Reasoning").
-A set of predictions for identical prompts and responses of SFT and KTO
-checkpoints can also be found in
-Appendix [B.1](#A2.SS1 "B.1 Examples of predictions ‣ Appendix B Output analyses ‣ Self-training Language Models for Arithmetic Reasoning").
+The results of this analysis are summarized in Table 4. A set of
+predictions for identical prompts and responses of SFT and KTO
+checkpoints can also be found in Appendix B.1.
 
 |                     |          |      |     |
 | ------------------- | -------- | ---- | --- |
