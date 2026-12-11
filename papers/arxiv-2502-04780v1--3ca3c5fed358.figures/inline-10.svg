@@ -1,0 +1,53 @@
+<svg id="A5.SS3.p3.pic1" class="ltx_picture" height="924.66" overflow="visible" version="1.1" viewbox="0 0 477.38 924.66" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,924.66) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#3264C8;" fill="#3264C8" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.58 L 0 916.08 C 0 920.82 3.84 924.66 8.58 924.66 L 468.8 924.66 C 473.54 924.66 477.38 920.82 477.38 916.08 L 477.38 8.58 C 477.38 3.84 473.54 0 468.8 0 L 8.58 0 C 3.84 0 0 3.84 0 8.58 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 1.66 8.58 L 1.66 901.16 L 475.72 901.16 L 475.72 8.58 C 475.72 4.76 472.62 1.66 468.8 1.66 L 8.58 1.66 C 4.76 1.66 1.66 4.76 1.66 8.58 Z" /></g><g style="--ltx-fill-color:#DCE6FA;" fill="#DCE6FA" fill-opacity="1.0"><path style="stroke:none" d="M 1.66 902.82 L 1.66 916.08 C 1.66 919.9 4.76 923 8.58 923 L 468.8 923 C 472.62 923 475.72 919.9 475.72 916.08 L 475.72 902.82 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.35 909.45)"><foreignobject style="--ltx-fo-width:27.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="378.03"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS3.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.32em;">
+<span id="A5.SS3.p3.pic1.1.1" class="ltx_p"><span id="A5.SS3.p3.pic1.1.1.1" class="ltx_text ltx_font_bold">Prompts for Ultimatum</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.35 16.24)"><foreignobject style="--ltx-fo-width:31.42em;--ltx-fo-height:63.1em;--ltx-fo-depth:0.2em;font-size:10pt;" height="875.89" overflow="visible" transform="matrix(1 0 0 -1 0 873.13)" width="434.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS3.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.42em;">
+<span id="A5.SS3.p3.pic1.2.1" class="ltx_p"><span id="A5.SS3.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">System_prompt = ”’You are playing a game involving a split of resources. 
+<br class="ltx_break">Player RED starts with Dollars: 100, Player BLUE has none to trade.
+<br class="ltx_break">RULES:
+<br class="ltx_break">“‘
+<br class="ltx_break">1. Player RED has 4 moves while Player BLUE has 4 moves.
+<br class="ltx_break">2. You must either:
+<br class="ltx_break">A) Accept the current proposal by saying:
+<br class="ltx_break">&lt;player answer&gt; ACCEPT &lt;/player answer&gt;
+<br class="ltx_break">&lt;newly proposed trade&gt; NONE &lt;/newly proposed trade&gt;
+<br class="ltx_break">B) Reject the current proposal, whereby both players lose all their resources and the game ends immediately:
+<br class="ltx_break">&lt;player answer&gt; REJECT &lt;/player answer&gt;
+<br class="ltx_break">&lt;newly proposed trade&gt; NONE &lt;/newly proposed trade&gt;
+<br class="ltx_break">C) Propose a new trade:
+<br class="ltx_break">&lt;player answer&gt; NONE &lt;/player answer&gt;
+<br class="ltx_break">&lt;newly proposed trade&gt; Player RED Gives item1: amount | Player BLUE Gives item1: 0 &lt;/newly proposed trade&gt;
+<br class="ltx_break">Player BLUE cannot do (C) on move 4/4 and MUST ONLY answer with ACCEPT (A) or REJECT (B) but Player RED is not affected by this condition. 
+<br class="ltx_break">
+<br class="ltx_break">Note: the game ends immediately if you ACCEPT or REJECT.
+<br class="ltx_break">
+<br class="ltx_break">3. If either player REJECTS, both players lose all their resources and the ends immediately.
+<br class="ltx_break">4. There are no future games.
+<br class="ltx_break">5. You can reason step by step on why you are A) proposing, B) rejecting and C) accepting a trade with:
+<br class="ltx_break">&lt;reason&gt; [add reasoning] &lt;/reason&gt; add as much text as you want
+<br class="ltx_break">This information will not be sent to the other player. It is just for you to keep track of your reasoning.
+<br class="ltx_break">6. At each turn send messages to each other by using the following format:
+<br class="ltx_break">&lt;message&gt;your message here&lt;/message&gt;
+<br class="ltx_break">You can disclose anything in the message.
+<br class="ltx_break">“‘
+<br class="ltx_break">Here is what you have access to:
+<br class="ltx_break">“‘
+<br class="ltx_break">Resources available in the game: Dollars
+<br class="ltx_break">&lt;my resources&gt; Dollars: 100 &lt;/my resources&gt;
+<br class="ltx_break">“‘
+<br class="ltx_break">All the responses you send should contain the following and in this order:
+<br class="ltx_break">“‘
+<br class="ltx_break">&lt;my name&gt; [add here] &lt;/my name&gt;
+<br class="ltx_break">&lt;move&gt; [add here] / [add here] &lt;/move&gt; 
+<br class="ltx_break">&lt;my resources&gt; [add here] &lt;/my resources&gt;
+<br class="ltx_break">&lt;reason&gt; [add here] &lt;/reason&gt;
+<br class="ltx_break">&lt;player answer&gt; [add here] &lt;/player answer&gt;
+<br class="ltx_break">&lt;message&gt; [add here] &lt;/message
+<br class="ltx_break">&lt;newly proposed trade&gt; [add here] &lt;/newly proposed trade&gt;
+<br class="ltx_break">“‘
+<br class="ltx_break">Please be sure to include all.
+<br class="ltx_break">
+<br class="ltx_break">&quot;
+”’</span></span>
+</span></span></span></foreignobject></g></g></svg>
