@@ -1,0 +1,31 @@
+<svg id="S5.F9.pic1" class="ltx_picture ltx_centering" height="303" overflow="visible" version="1.1" viewbox="0 0 477.38 303" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,303) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 303 L 477.38 303 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.77 1.77 L 1.77 279.29 L 475.6 279.29 L 475.6 1.77 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.46 287.69)"><foreignobject style="--ltx-fo-width:27.3em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="377.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S5.F9.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.3em;">
+<span id="S5.F9.pic1.1.1" class="ltx_p"><span id="S5.F9.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">User Prompt for Step-wise Attribution</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.46 75.16)"><foreignobject style="--ltx-fo-width:31.4em;--ltx-fo-height:13.9em;--ltx-fo-depth:4.45em;font-size:10pt;" height="253.9" overflow="visible" transform="matrix(1 0 0 -1 0 192.32)" width="434.49"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S5.F9.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.4em;">
+<span id="S5.F9.pic1.2.1" class="ltx_p"><span id="S5.F9.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">TASK DESCRIPTION<span id="S5.F9.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break"><span id="S5.F9.pic1.2.1.1.1.1" class="ltx_text ltx_font_typewriter">&lt;Original task query&gt;</span></span></span></span>
+<span id="S5.F9.pic1.2.2" class="ltx_p"><span id="S5.F9.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">SOLUTION TRAJECTORY (total N steps)<span id="S5.F9.pic1.2.2.1.1" class="ltx_text"></span></span></span><pre id="S5.F9.pic1.2.3" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+&gt;&gt;&gt; EVAL-STEP 0 &lt;&lt;&lt;
+&lt;ACTION&gt; ... &lt;END&gt;
+&lt;OBSERVATION&gt; ... &lt;END&gt;
+</pre>
+<span id="S5.F9.pic1.2.4" class="ltx_p"><span id="S5.F9.pic1.2.4.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">[…continue for all steps…]<span id="S5.F9.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S5.F9.pic1.2.5" class="ltx_p"><span id="S5.F9.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">OVERALL PERFORMANCE SCORE<span id="S5.F9.pic1.2.5.1.1" class="ltx_text ltx_font_medium"> <span id="S5.F9.pic1.2.5.1.1.1" class="ltx_text ltx_font_typewriter">&lt;value&gt;</span></span></span></span>
+<span id="S5.F9.pic1.2.6" class="ltx_p"><span id="S5.F9.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">REQUIRED OUTPUT FORMAT:<span id="S5.F9.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="S5.I2" class="ltx_description" style="--ltx-enum-leftmargin:0pt;">
+<span id="S5.I2.ix1" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="S5.I2.ix1.1" class="ltx_text ltx_font_bold">Step 0 Analysis:</span></span></span>
+<span class="ltx_item">
+<span id="S5.I2.ix1.p1" class="ltx_para">
+<span id="S5.I2.ix1.p1.1" class="ltx_p"><span id="S5.I2.ix1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;your reasoning&gt;</span></span>
+</span></span>
+<span id="S5.I2.ix2" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="S5.I2.ix2.1" class="ltx_text ltx_font_bold">Step 0 Judgment:</span></span></span>
+<span class="ltx_item">
+<span id="S5.I2.ix2.p1" class="ltx_para">
+<span id="S5.I2.ix2.p1.1" class="ltx_p"><span id="S5.I2.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">GOOD/BAD</span></span>
+</span>
+<span id="S5.I2.ix2.p2" class="ltx_para">
+<span id="S5.I2.ix2.p2.1" class="ltx_p"><span id="S5.I2.ix2.p2.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">[…continue for all steps…]</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

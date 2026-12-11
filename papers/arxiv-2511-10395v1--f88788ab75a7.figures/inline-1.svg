@@ -1,0 +1,19 @@
+<svg id="S3.SS1.SSS0.Px1.p2.pic1" class="ltx_picture" height="241.6" overflow="visible" version="1.1" viewbox="0 0 629.92 241.6" width="629.92"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,241.6) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 241.6 L 629.92 241.6 L 629.92 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.77 1.77 L 1.77 203.97 L 628.15 203.97 L 628.15 1.77 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.46 209.68)"><foreignobject style="--ltx-fo-width:42.42em;--ltx-fo-height:1.89em;--ltx-fo-depth:0em;font-size:10pt;" height="26.21" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="586.97"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS1.SSS0.Px1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:42.42em;">
+<span id="S3.SS1.SSS0.Px1.p2.pic1.1.1" class="ltx_p"><span id="S3.SS1.SSS0.Px1.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">An example of <span id="S3.SS1.SSS0.Px1.p2.pic1.1.1.1.1" class="ltx_text ltx_font_italic">Environment Profile</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.46 182.7)"><foreignobject style="--ltx-fo-width:42.42em;--ltx-fo-height:0.68em;--ltx-fo-depth:12.22em;font-size:10pt;" height="178.58" overflow="visible" transform="matrix(1 0 0 -1 0 9.46)" width="586.97"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS1.SSS0.Px1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:42.42em;">
+<span id="S3.SS1.SSS0.Px1.p2.pic1.2.1" class="ltx_p"><span id="S3.SS1.SSS0.Px1.p2.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">Entity: Map<span id="S3.SS1.SSS0.Px1.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">a game map with navigable roads and several points of interest, including a hospital, school, factory, home (or houses), and traffic lights.
+
+<br class="ltx_break"></span>Attributes:<span id="S3.SS1.SSS0.Px1.p2.pic1.2.1.1.2" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">- road: a traversable pathway. 
+<br class="ltx_break">- architecture: a structure (e.g., hospital, school, home, or factory). 
+<br class="ltx_break">- traffic_light: a signal requiring agents to wait before crossing. 
+<br class="ltx_break"></span>Operation:<span id="S3.SS1.SSS0.Px1.p2.pic1.2.1.1.3" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">- move: move to an adjacent location. 
+<br class="ltx_break">- wait_and_cross: wait for the signal to change and cross the intersection. 
+<br class="ltx_break">- enter: enter the nearest building.
+<span id="S3.SS1.SSS0.Px1.p2.pic1.2.1.1.3.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
