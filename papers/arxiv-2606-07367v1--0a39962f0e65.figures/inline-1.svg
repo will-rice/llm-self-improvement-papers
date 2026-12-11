@@ -1,0 +1,56 @@
+<svg id="A2.F4.pic1" class="ltx_picture ltx_centering" height="3344.1" overflow="visible" version="1.1" viewbox="0 0 1.94 3344.1" width="1.94"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,3344.1) matrix(1 0 0 -1 0 0) translate(0.97,0) translate(0,1672.07)"><g style="--ltx-fill-color:#E6E6E6;" fill="#E6E6E6"><path d="M -4.84 1671.77 L 4.84 1671.77 C 1.79 1671.77 -0.69 1669.29 -0.69 1666.24 L -0.69 -1666.24 C -0.69 -1669.29 1.79 -1671.77 4.84 -1671.77 L -4.84 -1671.77 C -1.79 -1671.77 0.69 -1669.29 0.69 -1666.24 L 0.69 1666.24 C 0.69 1669.29 -1.79 1671.77 -4.84 1671.77 Z M -0.69 -1671.77" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 16.6 -3.46)"><foreignobject style="--ltx-fo-width:-2.4em;--ltx-fo-height:119.87em;--ltx-fo-depth:119.37em;font-size:10pt;" height="3310.37" overflow="visible" transform="matrix(1 0 0 -1 0 1658.65)" width="-33.21"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:-2.4em;">
+<span id="A2.F4.pic1.1.1" class="ltx_p"></span>
+<span id="A2.F4.pic1.1.2" class="ltx_block ltx_minipage ltx_align_middle" style="width:-24.0pt;">
+<span id="A2.F4.pic1.1.2.1" class="ltx_p"><span id="A2.F4.pic1.1.2.1.1" class="ltx_text" style="font-size:80%;">Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish.</span></span>
+<span id="A2.F4.pic1.1.2.2" class="ltx_p"><span id="A2.F4.pic1.1.2.2.1" class="ltx_text" style="font-size:80%;">For each of your turns, you will be given the observation from the last turn. You should first think about the current condition and plan your future actions, and then output your action in this turn. Your output must strictly follow this format:
+<br class="ltx_break">Thought: your thoughts.
+<br class="ltx_break">Action: your next action.
+<br class="ltx_break"></span></span>
+<span id="A2.F4.pic1.1.2.3" class="ltx_p"><span id="A2.F4.pic1.1.2.3.1" class="ltx_text" style="font-size:80%;">The available actions are:</span></span>
+<span id="A2.I1" class="ltx_enumerate">
+<span id="A2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I1.i1.p1" class="ltx_para">
+<span id="A2.I1.i1.p1.1" class="ltx_p"><span id="A2.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;">go to </span><span id="A2.I1.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I1.i2.p1" class="ltx_para">
+<span id="A2.I1.i2.p1.1" class="ltx_p"><span id="A2.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;">take </span><span id="A2.I1.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{obj}</span><span id="A2.I1.i2.p1.1.3" class="ltx_text" style="font-size:80%;"> from </span><span id="A2.I1.i2.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I1.i3.p1" class="ltx_para">
+<span id="A2.I1.i3.p1.1" class="ltx_p"><span id="A2.I1.i3.p1.1.1" class="ltx_text" style="font-size:80%;">put </span><span id="A2.I1.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{obj}</span><span id="A2.I1.i3.p1.1.3" class="ltx_text" style="font-size:80%;"> in/on </span><span id="A2.I1.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i4" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I1.i4.p1" class="ltx_para">
+<span id="A2.I1.i4.p1.1" class="ltx_p"><span id="A2.I1.i4.p1.1.1" class="ltx_text" style="font-size:80%;">open </span><span id="A2.I1.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i5" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A2.I1.i5.p1" class="ltx_para">
+<span id="A2.I1.i5.p1.1" class="ltx_p"><span id="A2.I1.i5.p1.1.1" class="ltx_text" style="font-size:80%;">close </span><span id="A2.I1.i5.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i6" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="A2.I1.i6.p1" class="ltx_para">
+<span id="A2.I1.i6.p1.1" class="ltx_p"><span id="A2.I1.i6.p1.1.1" class="ltx_text" style="font-size:80%;">toggle </span><span id="A2.I1.i6.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{obj}</span><span id="A2.I1.i6.p1.1.3" class="ltx_text" style="font-size:80%;"> </span><span id="A2.I1.i6.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i7" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">7.</span> 
+<span id="A2.I1.i7.p1" class="ltx_para">
+<span id="A2.I1.i7.p1.1" class="ltx_p"><span id="A2.I1.i7.p1.1.1" class="ltx_text" style="font-size:80%;">clean </span><span id="A2.I1.i7.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{obj}</span><span id="A2.I1.i7.p1.1.3" class="ltx_text" style="font-size:80%;"> with </span><span id="A2.I1.i7.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i8" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">8.</span> 
+<span id="A2.I1.i8.p1" class="ltx_para">
+<span id="A2.I1.i8.p1.1" class="ltx_p"><span id="A2.I1.i8.p1.1.1" class="ltx_text" style="font-size:80%;">heat </span><span id="A2.I1.i8.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{obj}</span><span id="A2.I1.i8.p1.1.3" class="ltx_text" style="font-size:80%;"> with </span><span id="A2.I1.i8.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+<span id="A2.I1.i9" class="ltx_item" style="list-style-type:none;padding-top:0.0pt;"><span class="ltx_tag ltx_tag_item">9.</span> 
+<span id="A2.I1.i9.p1" class="ltx_para">
+<span id="A2.I1.i9.p1.1" class="ltx_p"><span id="A2.I1.i9.p1.1.1" class="ltx_text" style="font-size:80%;">cool </span><span id="A2.I1.i9.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{obj}</span><span id="A2.I1.i9.p1.1.3" class="ltx_text" style="font-size:80%;"> with </span><span id="A2.I1.i9.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:80%;">{recep}</span></span>
+</span></span>
+</span>
+<span id="A2.F4.pic1.1.2.4" class="ltx_p"><span id="A2.F4.pic1.1.2.4.1" class="ltx_text" style="font-size:80%;">where <span id="A2.F4.pic1.1.2.4.1.1" class="ltx_text ltx_font_typewriter">{obj}</span> and <span id="A2.F4.pic1.1.2.4.1.2" class="ltx_text ltx_font_typewriter">{recep}</span> correspond to objects and receptacles.
+<br class="ltx_break">After each turn, the environment will give you immediate feedback based on which you plan your next few steps. If the environment outputs <span id="A2.F4.pic1.1.2.4.1.3" class="ltx_text ltx_font_typewriter">&quot;Nothing happened&quot;</span>, that means the previous action is invalid and you should try more options.</span></span>
+<span id="A2.F4.pic1.1.2.5" class="ltx_p"><span id="A2.F4.pic1.1.2.5.1" class="ltx_text" style="font-size:80%;">Your response should use the following format:
+<br class="ltx_break">Thought: <span id="A2.F4.pic1.1.2.5.1.1" class="ltx_text ltx_font_typewriter">&lt;your thoughts&gt;
+<br class="ltx_break"></span>Action: <span id="A2.F4.pic1.1.2.5.1.2" class="ltx_text ltx_font_typewriter">&lt;your next action&gt;
+<br class="ltx_break"></span></span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
