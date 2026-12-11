@@ -1,0 +1,123 @@
+<svg id="A1.T23.p1.pic1" class="ltx_picture" height="583.97" overflow="visible" version="1.1" viewbox="0 0 650 583.97" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,583.97) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 578.07 C 0 581.33 2.64 583.97 5.91 583.97 L 644.09 583.97 C 647.36 583.97 650 581.33 650 578.07 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FDFDFD;" fill="#FDFDFD" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 562.67 L 648.03 562.67 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#F5F6F6;" fill="#F5F6F6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 564.63 L 1.97 578.07 C 1.97 580.24 3.73 582 5.91 582 L 644.09 582 C 646.27 582 648.03 580.24 648.03 578.07 L 648.03 564.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 568.57)"><foreignobject style="--ltx-fo-width:38.13em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.49" overflow="visible" transform="matrix(1 0 0 -1 0 9.49)" width="527.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.T23.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.13em;">
+<span id="A1.T23.p1.pic1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Data Instance</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 278.86)"><foreignobject style="--ltx-fo-width:43.73em;--ltx-fo-height:19.66em;--ltx-fo-depth:19.16em;font-size:10pt;" class="ltx_minipage" height="537.08" overflow="visible" transform="matrix(1 0 0 -1 0 272)" width="43.85em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<table id="A1.T23.p1.pic1.2" class="ltx_tabular ltx_centering ltx_align_middle">
+<tr id="A1.T23.p1.pic1.2.1" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.1.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.1.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.1.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Best of N</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.2" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.2.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.2.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.2.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Input]:</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.3" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.3.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.3.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.3.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You need to generate a Postgres SQL based on the following question and table information. Question: Who is the Opponent on January 16? Table and columns information: table_2_16946097_6: Date, H_A_N, Opponent, Score, Record.</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.4" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.4.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.4.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.4.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Outputs]:</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.5" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.5.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.5.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.5.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’January 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.6" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.6.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.6.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.6.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’Jan 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.7" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.7.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.7.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.7.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.7.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’Jan 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.8" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.8.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.8.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.8.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.8.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’Jan 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.9" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.9.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.9.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.9.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.9.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’Jan 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.10" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.10.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.10.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.10.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.10.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’1/16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.11" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.11.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.11.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.11.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.11.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’Jan 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.12" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.12.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.12.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.12.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.12.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’1/16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.13" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.13.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.13.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.13.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.13.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Correct Answer]:</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.14" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.14.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.14.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.14.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.14.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT Opponent FROM table_2_16946097_6 WHERE Date = ’January 16’</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.15" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.15.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.15.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.15.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.15.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Preference Pair</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.16" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.16.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.16.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.16.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.16.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Input]:</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.17" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.17.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.17.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.17.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.17.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You need to generate a Postgres SQL based on the following question and table information. Question: What was the record after the game in which the Hurricanes scored 24 points? Table and columns information: table_1_20928682_1: Game, Date, Opponent, Result, Hurricanes_points, Opponents, Record.</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.18" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.18.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.18.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.18.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.18.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Chosen Answer]:</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.19" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.19.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.19.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.19.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.19.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT table_1_20928682_1.Record FROM table_1_20928682_1</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.20" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.20.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.20.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.20.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.20.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">WHERE table_1_20928682_1.Hurricanes_points::FLOAT = 24</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.21" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.21.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.21.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.21.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.21.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Rejected Answer]:</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.22" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.22.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.22.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.22.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.22.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT table_1_20928682_1.Record FROM table_1_20928682_1</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.23" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.23.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T23.p1.pic1.2.23.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T23.p1.pic1.2.23.1.1.1" class="ltx_p"><span id="A1.T23.p1.pic1.2.23.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">WHERE table_1_20928682_1.Hurricanes_points::FLOAT &gt; 24</span></span>
+</span></td></tr>
+<tr id="A1.T23.p1.pic1.2.24" class="ltx_tr">
+<td id="A1.T23.p1.pic1.2.24.1" class="ltx_td ltx_align_left ltx_align_top"></td></tr>
+</table></span></span></foreignobject></g></g></svg>

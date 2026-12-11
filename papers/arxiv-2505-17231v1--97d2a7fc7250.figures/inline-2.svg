@@ -1,0 +1,221 @@
+<svg id="A1.T24.p1.pic1" class="ltx_picture" height="1301.1" overflow="visible" version="1.1" viewbox="0 0 650 1301.1" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1301.1) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1295.2 C 0 1298.46 2.64 1301.1 5.91 1301.1 L 644.09 1301.1 C 647.36 1301.1 650 1298.46 650 1295.2 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FDFDFD;" fill="#FDFDFD" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1276.99 L 648.03 1276.99 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#F5F6F6;" fill="#F5F6F6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1278.96 L 1.97 1295.2 C 1.97 1297.37 3.73 1299.14 5.91 1299.14 L 644.09 1299.14 C 646.27 1299.14 648.03 1297.37 648.03 1295.2 L 648.03 1278.96 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 1285.59)"><foreignobject style="--ltx-fo-width:38.13em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="527.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.T24.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.13em;">
+<span id="A1.T24.p1.pic1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt Format for SQLite to PostgreSQL Conversion</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 636.02)"><foreignobject style="--ltx-fo-width:43.73em;--ltx-fo-height:45.47em;--ltx-fo-depth:44.97em;font-size:10pt;" class="ltx_minipage" height="1251.42" overflow="visible" transform="matrix(1 0 0 -1 0 629.17)" width="43.85em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<table id="A1.T24.p1.pic1.2" class="ltx_tabular ltx_centering ltx_align_middle">
+<tr id="A1.T24.p1.pic1.2.1" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.1.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.1.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.1.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt Description:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.2" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.2.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.2.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.2.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert in SQL conversion. Convert SQLite SQL statements to PostgreSQL SQL while strictly following PostgreSQL’s syntax.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.3" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.3.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.3.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.3.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.3.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Important Instructions:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.4" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.4.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.4.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.4.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. </span><span id="A1.T24.p1.pic1.2.4.1.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input Format:</span><span id="A1.T24.p1.pic1.2.4.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Each line in the input file follows this format:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.5" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.5.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.5.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.5.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SQLite SQL \t db_id</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.6" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.6.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.6.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.6.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: </span><span id="A1.T24.p1.pic1.2.6.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT count(*) FROM head WHERE age &gt; 56 department_management</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.7" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.7.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.7.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.7.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.7.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- </span><span id="A1.T24.p1.pic1.2.7.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;SELECT count(*) FROM head WHERE age &gt; 56&quot;</span><span id="A1.T24.p1.pic1.2.7.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> is the SQLite SQL.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.8" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.8.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.8.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.8.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.8.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- </span><span id="A1.T24.p1.pic1.2.8.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;department_management&quot;</span><span id="A1.T24.p1.pic1.2.8.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> is the db_id.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.9" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.9.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.9.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.9.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.9.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. </span><span id="A1.T24.p1.pic1.2.9.1.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format (STRICTLY ENFORCED):</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.10" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.10.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.10.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.10.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.10.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You must return the converted PostgreSQL SQL followed by the same db_id as input:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.11" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.11.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.11.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.11.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.11.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: </span><span id="A1.T24.p1.pic1.2.11.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT count(*) FROM head WHERE head.age::INTEGER &gt; 56 department_management</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.12" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.12.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.12.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.12.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.12.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Rules to Follow:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.13" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.13.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.13.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.13.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.13.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Do not add explanations, comments, or any extra text.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.14" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.14.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.14.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.14.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.14.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Output must be one line per input, separated by a single ‘\t‘.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.15" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.15.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.15.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.15.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.15.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- For column names, add the table name before each column in PostgreSQL SQL.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.16" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.16.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.16.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.16.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.16.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Ensure db_id remains exactly as in the input.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.17" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.17.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.17.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.17.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.17.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Ensure explicit column references (e.g., </span><span id="A1.T24.p1.pic1.2.17.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">table.column</span><span id="A1.T24.p1.pic1.2.17.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">).</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.18" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.18.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.18.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.18.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.18.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- When using GROUP BY, all selected non-aggregated columns must be explicitly listed in the GROUP BY clause to avoid errors in PostgreSQL.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.19" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.19.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.19.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.19.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.19.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Ensure all ‘JOIN‘ operations explicitly specify the ‘ON‘ condition. Avoid using implicit joins or missing ‘ON‘ conditions, as PostgreSQL requires explicitly defined relationships between tables.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.20" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.20.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.20.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.20.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.20.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- If a table has an alias in the ‘FROM‘ or ‘JOIN‘ clause, always use the alias instead of the original table name in ‘SELECT‘, ‘WHERE‘, and other clauses.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.21" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.21.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.21.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.21.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.21.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- for SELECT DISTINCT, ORDER BY expressions must appear in select list</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.22" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.22.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.22.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.22.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.22.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Ensure that tables are referenced in ‘JOIN‘ statements in the correct order: a table must be defined before being used in an ‘ON‘ condition.</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.23" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.23.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.23.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.23.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.23.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 1:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.24" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.24.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.24.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.24.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.24.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.25" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.25.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.25.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.25.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.25.1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT DISTINCT T1.player_name, T1.birthday FROM Player AS T1 JOIN Player_Attributes AS T2 ON T1.player_api_id = T2.player_api_id ORDER BY potential DESC LIMIT 5</span><span id="A1.T24.p1.pic1.2.25.1.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><span id="A1.T24.p1.pic1.2.25.1.1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">soccer_1</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.26" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.26.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.26.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.26.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.26.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.27" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.27.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.27.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.27.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.27.1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT DISTINCT T1.player_name, T1.birthday, T2.potential::FLOAT FROM Player AS T1 JOIN Player_Attributes AS T2 ON T1.player_api_id = T2.player_api_id ORDER BY T2.potential::FLOAT DESC LIMIT 5</span><span id="A1.T24.p1.pic1.2.27.1.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><span id="A1.T24.p1.pic1.2.27.1.1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">soccer_1</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.28" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.28.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.28.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.28.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.28.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 2:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.29" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.29.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.29.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.29.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.29.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.30" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.30.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.30.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.30.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.30.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT count(*) FROM head WHERE age &gt; 56 </span><span id="A1.T24.p1.pic1.2.30.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">department_management</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.31" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.31.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.31.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.31.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.31.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.32" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.32.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.32.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.32.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.32.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT count(*) FROM head WHERE head.age::INTEGER &gt; 56 </span><span id="A1.T24.p1.pic1.2.32.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">department_management</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.33" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.33.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.33.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.33.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.33.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 3:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.34" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.34.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.34.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.34.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.34.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.35" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.35.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.35.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.35.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.35.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT avg(lat), avg(long) FROM station WHERE city = &quot;San Jose&quot; </span><span id="A1.T24.p1.pic1.2.35.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">bike_1</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.36" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.36.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.36.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.36.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.36.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.37" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.37.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.37.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.37.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.37.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT AVG(lat::FLOAT), AVG(long::FLOAT) FROM station WHERE station.city = &quot;San Jose&quot; </span><span id="A1.T24.p1.pic1.2.37.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">bike_1</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.38" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.38.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.38.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.38.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.38.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 4:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.39" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.39.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.39.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.39.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.39.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.40" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.40.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.40.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.40.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.40.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT T1.age FROM Person AS T1 JOIN PersonFriend AS T2 ON T1.name = T2.friend WHERE T2.name = ’Zach’ AND T2.year = (SELECT max(YEAR) FROM PersonFriend WHERE name = ’Zach’) </span><span id="A1.T24.p1.pic1.2.40.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">network_2</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.41" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.41.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.41.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.41.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.41.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output:</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.42" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.42.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.42.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.42.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.42.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SELECT T1.age FROM Person AS T1 JOIN PersonFriend AS T2 ON T1.name = T2.friend WHERE T2.name = ’Zach’ AND T2.year::FLOAT = (SELECT MAX(YEAR::FLOAT) FROM PersonFriend WHERE name = ’Zach’) </span><span id="A1.T24.p1.pic1.2.42.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">network_2</span></span>
+</span></td></tr>
+<tr id="A1.T24.p1.pic1.2.43" class="ltx_tr">
+<td id="A1.T24.p1.pic1.2.43.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T24.p1.pic1.2.43.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T24.p1.pic1.2.43.1.1.1" class="ltx_p"><span id="A1.T24.p1.pic1.2.43.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Now, convert the following SQLite SQL to PostgreSQL SQL. Output strictly in format: SQL \t db_id.</span></span>
+</span></td></tr>
+</table></span></span></foreignobject></g></g></svg>

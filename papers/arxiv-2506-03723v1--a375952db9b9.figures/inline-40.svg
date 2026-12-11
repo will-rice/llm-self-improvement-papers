@@ -1,0 +1,56 @@
+<svg id="A3.F10.pic1" class="ltx_picture ltx_centering" height="734.16" overflow="visible" version="1.1" viewbox="0 0 477.38 734.16" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,734.16) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#C8C8C8;" fill="#C8C8C8" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.32 L 0 730.84 C 0 732.68 1.49 734.16 3.32 734.16 L 474.06 734.16 C 475.89 734.16 477.38 732.68 477.38 730.84 L 477.38 3.32 C 477.38 1.49 475.89 0 474.06 0 L 3.32 0 C 1.49 0 0 1.49 0 3.32 Z" /></g><g style="--ltx-fill-color:#F5F5F5;" fill="#F5F5F5" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 3.32 L 0.55 712.88 L 476.82 712.88 L 476.82 3.32 C 476.82 1.79 475.58 0.55 474.06 0.55 L 3.32 0.55 C 1.79 0.55 0.55 1.79 0.55 3.32 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 18.33 720.07)"><foreignobject style="--ltx-fo-width:27.7em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="383.29"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F10.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.7em;">
+<span id="A3.F10.pic1.1.1" class="ltx_p"><span id="A3.F10.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#282828;">&gt;&gt;&gt; GSM8K Parsing Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 18.33 16.94)"><foreignobject style="--ltx-fo-width:31.85em;--ltx-fo-height:49.31em;--ltx-fo-depth:0.2em;font-size:10pt;" height="685.09" overflow="visible" transform="matrix(1 0 0 -1 0 682.33)" width="440.71"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F10.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.85em;">
+<span id="A3.F10.pic1.2.1" class="ltx_p"><span id="A3.F10.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instruction:<span id="A3.F10.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="A3.F10.pic1.2.2" class="ltx_p"><span id="A3.F10.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">We have a user’s question and a model’s generated response:</span></span>
+<span id="A3.F10.pic1.2.3" class="ltx_p"><span id="A3.F10.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Your task:
+<br class="ltx_break"><span id="A3.F10.pic1.2.3.1.1" class="ltx_text ltx_font_medium">1. Carefully read the question and the generated response in </span>Example 6 only<span id="A3.F10.pic1.2.3.1.2" class="ltx_text ltx_font_medium">.
+<br class="ltx_break">2. Extract the final answer based on the following rules:</span></span></span>
+<span id="A3.I1" class="ltx_itemize">
+<span id="A3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A3.I1.i1.1" class="ltx_text" style="--ltx-fg-color:#545454;">•</span></span> 
+<span id="A3.I1.i1.p1" class="ltx_para">
+<span id="A3.I1.i1.p1.1" class="ltx_p"><span id="A3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the response contains a number (with or without units), </span><span id="A3.I1.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">extract only the numeric value</span><span id="A3.I1.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="A3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A3.I1.i2.1" class="ltx_text" style="--ltx-fg-color:#545454;">•</span></span> 
+<span id="A3.I1.i2.p1" class="ltx_para">
+<span id="A3.I1.i2.p1.1" class="ltx_p"><span id="A3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">If the response is purely textual (no numbers), </span><span id="A3.I1.i2.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">extract the exact string as it appears</span><span id="A3.I1.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+<span id="A3.F10.pic1.2.4" class="ltx_p"><span id="A3.F10.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Use the following output format:
+ <span id="A3.F10.pic1.2.4.1.1" class="ltx_text ltx_font_typewriter">Model’s Final Answer is: [Your extracted answer]</span></span></span>
+<span id="A3.F10.pic1.2.5" class="ltx_p"><span id="A3.F10.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Rules:<span id="A3.F10.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="A3.I2" class="ltx_itemize">
+<span id="A3.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A3.I2.i1.1" class="ltx_text" style="--ltx-fg-color:#545454;">•</span></span> 
+<span id="A3.I2.i1.p1" class="ltx_para">
+<span id="A3.I2.i1.p1.1" class="ltx_p"><span id="A3.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Only process </span><span id="A3.I2.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 6</span><span id="A3.I2.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> for extraction. Ignore all other examples.</span></span>
+</span></span>
+<span id="A3.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A3.I2.i2.1" class="ltx_text" style="--ltx-fg-color:#545454;">•</span></span> 
+<span id="A3.I2.i2.p1" class="ltx_para">
+<span id="A3.I2.i2.p1.1" class="ltx_p"><span id="A3.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Do not include units, symbols, or extra text when extracting numbers.</span></span>
+</span></span>
+<span id="A3.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A3.I2.i3.1" class="ltx_text" style="--ltx-fg-color:#545454;">•</span></span> 
+<span id="A3.I2.i3.p1" class="ltx_para">
+<span id="A3.I2.i3.p1.1" class="ltx_p"><span id="A3.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide the answer strictly in the requested format without additional explanations.</span></span>
+</span></span>
+</span>
+<span id="A3.F10.pic1.2.6" class="ltx_p"><span id="A3.F10.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Examples<span id="A3.F10.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="A3.F10.pic1.2.7" class="ltx_p"><span id="A3.F10.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 1:<span id="A3.F10.pic1.2.7.1.1" class="ltx_text ltx_font_medium">
+Model’s Generated Response: It takes about 160 minutes.
+<br class="ltx_break"><span id="A3.F10.pic1.2.7.1.1.1" class="ltx_text ltx_font_typewriter">Model’s Final Answer is: 160</span></span></span></span>
+<span id="A3.F10.pic1.2.8" class="ltx_p"><span id="A3.F10.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 2:<span id="A3.F10.pic1.2.8.1.1" class="ltx_text ltx_font_medium">
+Model’s Generated Response: The nearest star is approximately 4.24 light years away.
+<br class="ltx_break"><span id="A3.F10.pic1.2.8.1.1.1" class="ltx_text ltx_font_typewriter">Model’s Final Answer is: 4.24</span></span></span></span>
+<span id="A3.F10.pic1.2.9" class="ltx_p"><span id="A3.F10.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 3:<span id="A3.F10.pic1.2.9.1.1" class="ltx_text ltx_font_medium">
+Model’s Generated Response: The tallest mountain is Mount Everest.
+<br class="ltx_break"><span id="A3.F10.pic1.2.9.1.1.1" class="ltx_text ltx_font_typewriter">Model’s Final Answer is: Mount Everest</span></span></span></span>
+<span id="A3.F10.pic1.2.10" class="ltx_p"><span id="A3.F10.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 4:<span id="A3.F10.pic1.2.10.1.1" class="ltx_text ltx_font_medium">
+Model’s Generated Response: It weighs 5 kg.
+<br class="ltx_break"><span id="A3.F10.pic1.2.10.1.1.1" class="ltx_text ltx_font_typewriter">Model’s Final Answer is: 5</span></span></span></span>
+<span id="A3.F10.pic1.2.11" class="ltx_p"><span id="A3.F10.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 5:<span id="A3.F10.pic1.2.11.1.1" class="ltx_text ltx_font_medium">
+Model’s Generated Response: 81 + 221 - 24 = 278.
+<br class="ltx_break"><span id="A3.F10.pic1.2.11.1.1.1" class="ltx_text ltx_font_typewriter">Model’s Final Answer is: 278</span></span></span></span>
+<span id="A3.F10.pic1.2.12" class="ltx_p"><span id="A3.F10.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 6:<span id="A3.F10.pic1.2.12.1.1" class="ltx_text ltx_font_medium">
+Model’s Generated Response: <span id="A3.F10.pic1.2.12.1.1.1" class="ltx_text ltx_font_typewriter">&lt;answer_text&gt;</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,11 @@
+<svg id="A15.SS1.p1.pic1" class="ltx_picture" height="215.04" overflow="visible" version="1.1" viewbox="0 0 477.38 215.04" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,215.04) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0F75FF;" fill="#0F75FF" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.38 L 0 213.66 C 0 214.43 0.62 215.04 1.38 215.04 L 475.99 215.04 C 476.76 215.04 477.38 214.43 477.38 213.66 L 477.38 1.38 C 477.38 0.62 476.76 0 475.99 0 L 1.38 0 C 0.62 0 0 0.62 0 1.38 Z" /></g><g style="--ltx-fill-color:#F7F7F7;" fill="#F7F7F7" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 1.38 L 1.38 213.66 L 475.99 213.66 L 475.99 1.38 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.47 12.55)"><foreignobject style="--ltx-fo-width:31.55em;--ltx-fo-height:13.95em;--ltx-fo-depth:0.22em;font-size:10pt;" height="196.1" overflow="visible" transform="matrix(1 0 0 -1 0 193.03)" width="436.56"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A15.SS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.55em;">
+<span id="A15.SS1.p1.pic1.1.1" class="ltx_p"><span id="A15.SS1.p1.pic1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Prompt: {prompt} 
+<br class="ltx_break">
+<br class="ltx_break">Here is the previous response: {initial_response} 
+<br class="ltx_break">
+<br class="ltx_break">Here is the target response: {gold_response} 
+<br class="ltx_break">
+<br class="ltx_break">Identify a high-level principle that may be useful to improve the quality of this response to a human reader, to become more similar to the target response. If there is a principle that you can propose, provide it in the format of ’New Principle: *[new principle name]*’. Otherwise, if there is no new principle that you can propose, respond with *[None]* at the end of your response.
+</span></span>
+</span></span></span></foreignobject></g></g></svg>
