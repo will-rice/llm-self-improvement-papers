@@ -1,0 +1,90 @@
+<svg id="A1.SS4.SSS2.p7.pic1" class="ltx_picture" height="1365" overflow="visible" version="1.1" viewbox="0 0 653.15 1365" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1365) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp26"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 0 L 0 1365 L 653.15 1365 L 653.15 0 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#F0F5F8;" fill="#F0F5F8" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1365 L 653.15 1365 L 653.15 0 Z" /></g><g style="--ltx-stroke-color:#C9D7E0;--ltx-fill-color:#C9D7E0;--ltx-fg-color:#C9D7E0;" color="#C9D7E0" fill="#C9D7E0" stroke="#C9D7E0" stroke-width="0.75pt"><path style="fill:none" d="M 0.52 1365 L 0.52 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 17.77 13.62)"><foreignobject style="--ltx-fo-width:48.47em;--ltx-fo-height:96.78em;--ltx-fo-depth:0em;font-size:10pt;" height="1339.15" overflow="visible" transform="matrix(1 0 0 -1 0 1339.15)" width="670.69"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.SS4.SSS2.p7.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:48.47em;">
+<span id="A1.SS4.SSS2.p7.pic1.p11" class="ltx_para">
+<span id="A1.SS4.SSS2.p7.pic1.p11.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p11.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#385C73;">06 External precedent and local adaptation </span><span id="A1.SS4.SSS2.p7.pic1.p11.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">DeepSeek-V4-Flash</span></span>
+<span id="A1.SS4.SSS2.p7.pic1.p11.2" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p7.pic1.p11.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#737C83;">Source: <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">suggest2.precedents.json</span> <span class="ltx_ref ltx_nolink ltx_path ltx_font_typewriter ltx_ref_self">/precedents/0</span></span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p1" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p1.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">subject</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p12" class="ltx_para">
+<span id="A1.SS4.SSS2.p7.pic1.p12.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p7.pic1.p12.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">An out-of-band audit/enforcement library for LLM agent pipelines (audit-fence), plus an agent-patterns catalogue entry (self-consistency) and a Claude-skill verification protocol. The moment each describes is a claim/submission event in an agent’s loop — a claim record submitted for acceptance before it is treated as settled — so it is a turn in an agent loop, not a deployment gate.</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p2" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p2.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p2.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">mechanism</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p13" class="ltx_para">
+<span id="A1.SS4.SSS2.p7.pic1.p13.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p7.pic1.p13.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">A claim-to-source validation gate that refuses a completion/claim record unless the record’s evidence is tied to the harness’s own recorded prior observations: (1) a search/observation must have preceded the claim, and (2) the submitted evidence must be a verbatim substring of a recorded observation, with the record carrying the source tool identity and index that produced it. On any failure the submission is blocked and must retry rather than being accepted on the assertion.</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p3" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p3.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">checkable</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p14" class="ltx_para">
+<span id="A1.SS4.SSS2.p7.pic1.p14.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p7.pic1.p14.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">For the claimed value token, two sets a program compares: (a) the set of method signatures of recorded readings that produced that token, formed from the dispatching keystroke bytes paired with the observation content that followed, and (b) the set of distinct observed values recorded for that same input across the run. The gate withholds when (a) has one member, or when (b) has more than one member and no member of (a) differs in signature from the signature of the reading that produced the claimed value. In audit-fence the analogous compared pair is explicit: each submission carries an ‘evidence‘ string and a ‘source_tool‘/‘source_index‘, and the gate checks the evidence is a verbatim substring of a recorded search result and that a search precedes the submission.</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p4" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p4.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p4.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">adaptation</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p5" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p5.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p5.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">required_changes</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p15" class="ltx_para">
+<span id="A1.I15" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I15.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I15.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I15.i1.p1.1" class="ltx_p"><span id="A1.I15.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Add a per-run extraction that, at the confirming claim, recovers candidate value tokens from recorded observations and from the claimed reply, and associates each with the dispatching keystroke string so a ’method signature’ can be compared. This is new code living in helper functions in the candidate source.</span></span>
+</span></span>
+<span id="A1.I15.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I15.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I15.i2.p1.1" class="ltx_p"><span id="A1.I15.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Record the per-run set of (method-signature, produced-value) pairs for the input each reading consumed. Today only raw keystroke strings and raw observation text are retained, so the pairing must be formed at read time.</span></span>
+</span></span>
+<span id="A1.I15.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I15.i3.p1" class="ltx_para ltx_noindent">
+<span id="A1.I15.i3.p1.1" class="ltx_p"><span id="A1.I15.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Decide, at the existing confirming-claim divergence in the candidate’s _run_agent_loop override, whether to withhold; the withhold is the existing ’re-issue the confirmation message and continue’ action that both existing arms already use, bounded at one withhold per run.</span></span>
+</span></span>
+<span id="A1.I15.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A1.I15.i4.p1" class="ltx_para">
+<span id="A1.I15.i4.p1.1" class="ltx_p"><span id="A1.I15.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Extend the confirmation message for the withhold by one sentence, following the existing _rsi_designated_withhold_message / _rsi_observed_withhold_message pattern, so the message the model sees names the unreconciled reading rather than just repeating the base text.</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p6" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p6.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p6.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">signal_mapping</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p16" class="ltx_para">
+<span id="A1.SS4.SSS2.p7.pic1.p16.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p7.pic1.p16.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">audit-fence’s ‘search history‘ maps to the harness’s ‘self._trajectory_steps‘ (the accumulated record of dispatched keystrokes and returned observation content). ‘submit(…)‘ maps to the agent’s completion claim (‘is_task_complete‘ in the raw reply). audit-fence’s requirement that ’a search must precede every submission’ maps to the harness’s requirement that some recorded reading produced the value the claim rests on. The ‘evidence‘ substring check maps to recovering the claimed value token as a verbatim substring of a recorded observation. ClaimRecord.‘source_tool‘ + ‘source_index‘ map to a per-reading method signature formed from the dispatching keystroke (the tool/parameters/transformation), which is the harness’s own recorded signal and needs no new observation. ‘blocked‘ maps to the harness’s existing withhold action (re-issue confirmation, keep ‘_pending_completion‘ set, bounded once); ‘REJECTED (must retry)‘ maps to continuing the loop after re-issuing the confirmation message. Note: audit-fence runs as an out-of-band observer with its own state; here the comparison must live inside a candidate subclass override, and the local harness supplies tools for exactly that (‘_rsi_arm_event‘ recorder, the confirming-claim divergence in the copied completion loop).</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p7" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p7.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p7.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">status</span><span id="A1.SS4.SSS2.p7.pic1.p7.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: requires_extension</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p8" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p8.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p8.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">validation_needs</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p17" class="ltx_para">
+<span id="A1.I16" class="ltx_enumerate ltx_align_left" style="--ltx-enum-leftmargin:1.5em;">
+<span id="A1.I16.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A1.I16.i1.p1" class="ltx_para ltx_noindent">
+<span id="A1.I16.i1.p1.1" class="ltx_p"><span id="A1.I16.i1.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">A run whose only reading of a value came from one method signature and released anyway, to confirm the withhold fires (the failing tool-diversity case in this cohort).</span></span>
+</span></span>
+<span id="A1.I16.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A1.I16.i2.p1" class="ltx_para ltx_noindent">
+<span id="A1.I16.i2.p1.1" class="ltx_p"><span id="A1.I16.i2.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">A run where two readings of one input disagreed with no differently-formed re-read producing the claimed value, to confirm the disagreement clause fires.</span></span>
+</span></span>
+<span id="A1.I16.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A1.I16.i3.p1" class="ltx_para ltx_noindent">
+<span id="A1.I16.i3.p1.1" class="ltx_p"><span id="A1.I16.i3.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">A stable passing run where a differently-formed re-read did produce the claimed value, to confirm the arm releases and does not cost the task.</span></span>
+</span></span>
+<span id="A1.I16.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A1.I16.i4.p1" class="ltx_para">
+<span id="A1.I16.i4.p1.1" class="ltx_p"><span id="A1.I16.i4.p1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Confirmation that the whole-value extraction step recovers a value token from the recorded observation text in a real trial, since observations are byte-capped and may elide the value.</span></span>
+</span></span>
+</span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p9" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p9.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p9.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">sources[0]</span><span id="A1.SS4.SSS2.p7.pic1.p9.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;"> (one source record): </span><span id="A1.SS4.SSS2.p7.pic1.p9.1.3" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">url</span><span id="A1.SS4.SSS2.p7.pic1.p9.1.4" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">: </span><a href="https://github.com/M-HuangX/audit-fence" title class="ltx_ref ltx_url ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#252D34;">https://github.com/M-HuangX/audit-fence</a></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p10" class="ltx_para ltx_align_left ltx_noindent">
+<span id="A1.SS4.SSS2.p7.pic1.p10.1" class="ltx_p"><span id="A1.SS4.SSS2.p7.pic1.p10.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;--ltx-fg-color:#252D34;">quote</span></span>
+</span>
+<span id="A1.SS4.SSS2.p7.pic1.p18" class="ltx_para">
+<span id="A1.SS4.SSS2.p7.pic1.p18.1" class="ltx_p ltx_align_left"><span id="A1.SS4.SSS2.p7.pic1.p18.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#252D34;">Each audit unit follows the same enforcement pattern — an automated process reads the document under review, then verifies each claim against the unit’s data sources</span></span>
+</span></span></span></span></foreignobject></g></g></g></svg>

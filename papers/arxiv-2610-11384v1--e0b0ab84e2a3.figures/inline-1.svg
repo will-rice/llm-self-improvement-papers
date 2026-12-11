@@ -1,0 +1,25 @@
+<svg id="S3.SS2.p4.pic1" class="ltx_picture" height="226.11" overflow="visible" version="1.1" viewbox="0 0 550 226.11" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,226.11) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#A8A8A8;" fill="#A8A8A8" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.94 L 0 222.18 C 0 224.35 1.76 226.11 3.94 226.11 L 546.06 226.11 C 548.24 226.11 550 224.35 550 222.18 L 550 3.94 C 550 1.76 548.24 0 546.06 0 L 3.94 0 C 1.76 0 0 1.76 0 3.94 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.62 4.56 L 0.62 221.55 C 0.62 223.73 2.39 225.49 4.56 225.49 L 545.44 225.49 C 547.61 225.49 549.38 223.73 549.38 221.55 L 549.38 4.56 C 549.38 2.39 547.61 0.62 545.44 0.62 L 4.56 0.62 C 2.39 0.62 0.62 2.39 0.62 4.56 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 18.34 18.27)"><foreignobject style="--ltx-fo-width:37.1em;--ltx-fo-height:13.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="194.95" overflow="visible" transform="matrix(1 0 0 -1 0 192.26)" width="513.36"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS2.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.1em;">
+<span id="S3.SS2.p4.pic1.1.1" class="ltx_p"><span id="S3.SS2.p4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Why Environmental Feedback Modeling?<span id="S3.SS2.p4.pic1.1.1.1.1" class="ltx_text ltx_font_medium">
+Hindsight self-distillation uses environmental feedback as
+privileged context for constructing policy supervision, but
+does not explicitly learn the information contained in the
+feedback itself.
+Our analysis suggests that this limits how effectively the
+self-teacher can exploit environmental feedback.</span></span></span>
+<span id="S3.SS2.p4.pic1.1.2" class="ltx_p"><span id="S3.SS2.p4.pic1.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Environmental feedback, however, provides rich supervision
+about how the environment responds to an agent’s actions.
+Each interaction therefore naturally provides a supervised
+action–feedback relation,</span></span>
+<span id="S3.Ex1" class="ltx_equation ltx_eqn_table">
+
+<span><span class="ltx_equation ltx_eqn_row ltx_align_baseline">
+<span class="ltx_eqn_cell ltx_eqn_center_padleft"></span>
+<span class="ltx_eqn_cell ltx_align_center"><math id="S3.Ex1.m1" class="ltx_Math" alttext="(h_{i},a_{i})\longrightarrow f_{i}." display="block" intent=":literal"><semantics><mrow><mrow><mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">(</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">h</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">i</mi></msub><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">,</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">a</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">i</mi></msub><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">)</mo></mrow><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">⟶</mo><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">f</mi><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">i</mi></msub></mrow><mo style="--ltx-fg-color:#000000;" lspace="0em" mathcolor="#000000">.</mo></mrow><annotation encoding="application/x-tex">(h_{i},a_{i})\longrightarrow f_{i}.</annotation></semantics></math></span>
+<span class="ltx_eqn_cell ltx_eqn_center_padright"></span></span></span>
+</span>
+<span id="S3.SS2.p4.pic1.1.3" class="ltx_p"><span id="S3.SS2.p4.pic1.1.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">This motivates explicitly modeling environmental feedback
+alongside hindsight self-distillation, so that the model
+learns how the environment responds while using the same
+feedback to improve its policy.</span></span>
+</span></span></span></foreignobject></g></g></svg>
