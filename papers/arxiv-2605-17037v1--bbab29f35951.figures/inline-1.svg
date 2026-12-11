@@ -1,0 +1,29 @@
+<svg id="A4.T11.pic1" class="ltx_picture ltx_centering" height="668.56" overflow="visible" version="1.1" viewbox="0 0 477.38 668.56" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,668.56) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 668.56 L 477.38 668.56 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 666.59 L 475.41 666.59 L 475.41 1.97 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:46.08em;--ltx-fo-depth:0.25em;font-size:10pt;" height="641.01" overflow="visible" transform="matrix(1 0 0 -1 0 637.55)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.T11.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="A4.T11.pic1.1.1" class="ltx_p"><span id="A4.T11.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt:<span id="A4.T11.pic1.1.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">You are an expert curriculum designer and problem setter for an advanced AI agent.
+You are provided with some specific curriculum specifications including a specific subject, an example problem and the reference solution of the problem.
+You are encouraged to analyze the problem, brainstorm and propose a brand-new, multi-step reasoning problem which meets the following requirements:</span></span></span>
+<span id="A4.T11.pic1.1.2" class="ltx_p"><span id="A4.T11.pic1.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. The new problem must require the knowledge of the provided subject.</span></span>
+<span id="A4.T11.pic1.1.3" class="ltx_p"><span id="A4.T11.pic1.1.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. The difficulty of the new problem is comparable to the difficulty of the given Example Problem.</span></span>
+<span id="A4.T11.pic1.1.4" class="ltx_p"><span id="A4.T11.pic1.1.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Avoid re-using textbook clichés or famous contest problems.</span></span>
+<span id="A4.T11.pic1.1.5" class="ltx_p"><span id="A4.T11.pic1.1.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. The new problem MUST NOT be semantically similar to the provided Example Problem.</span></span>
+<span id="A4.T11.pic1.1.6" class="ltx_p"><span id="A4.T11.pic1.1.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">FIRST, you must complete the following steps:</span></span>
+<span id="A4.T11.pic1.1.7" class="ltx_p"><span id="A4.T11.pic1.1.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Analyze the specific subject, the example problem and the reference solution.</span></span>
+<span id="A4.T11.pic1.1.8" class="ltx_p"><span id="A4.T11.pic1.1.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Construct a unique, multi-step problem that meets the above requirements.</span></span>
+<span id="A4.T11.pic1.1.9" class="ltx_p"><span id="A4.T11.pic1.1.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. <span id="A4.T11.pic1.1.9.1.1" class="ltx_text ltx_font_bold">CRITICAL VALIDATION: Self-solve the complete problem step-by-step to ensure it is logically consistent, non-ambiguous, and yields a single, verifiable solution.</span></span></span>
+<span id="A4.T11.pic1.1.10" class="ltx_p"><span id="A4.T11.pic1.1.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">FINALLY, output the problem statement and the verified final answer in the following format:</span></span>
+<span id="A4.T11.pic1.1.11" class="ltx_p"><span id="A4.T11.pic1.1.11.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;think&gt;<span id="A4.T11.pic1.1.11.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+<span id="A4.T11.pic1.1.12" class="ltx_p"><span id="A4.T11.pic1.1.12.1" class="ltx_text" style="--ltx-fg-color:#000000;">[Your complete reasoning process including the analysis, problem construction, and step-by-step self-solution validation as described in the three steps above.]
+<span id="A4.T11.pic1.1.12.1.1" class="ltx_text ltx_font_typewriter">&lt;/think&gt;</span>
+<span id="A4.T11.pic1.1.12.1.2" class="ltx_text ltx_font_typewriter">&lt;question&gt;</span>
+[The complete problem statement on one or more lines]
+<span id="A4.T11.pic1.1.12.1.3" class="ltx_text ltx_font_typewriter">&lt;/question&gt;</span>
+<span id="A4.T11.pic1.1.12.1.4" class="ltx_text ltx_font_typewriter">\boxed{final_answer}</span>
+<span id="A4.T11.pic1.1.12.1.5" class="ltx_text ltx_font_bold">User Prompt:</span></span></span>
+<span id="A4.T11.pic1.1.13" class="ltx_p"><span id="A4.T11.pic1.1.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">[SPECIFICATIONS]</span></span>
+<span id="A4.T11.pic1.1.14" class="ltx_p"><span id="A4.T11.pic1.1.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Subject: {subject}</span></span>
+<span id="A4.T11.pic1.1.15" class="ltx_p"><span id="A4.T11.pic1.1.15.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Example Problem: {example_problem}</span></span>
+<span id="A4.T11.pic1.1.16" class="ltx_p"><span id="A4.T11.pic1.1.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Reference Solution: {reference_solution}</span></span>
+</span></span></span></foreignobject></g></g></svg>

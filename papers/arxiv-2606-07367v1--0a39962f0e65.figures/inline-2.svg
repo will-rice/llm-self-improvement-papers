@@ -1,0 +1,38 @@
+<svg id="A2.F5.pic1" class="ltx_picture ltx_centering" height="3732.76" overflow="visible" version="1.1" viewbox="0 0 1.94 3732.76" width="1.94"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,3732.76) matrix(1 0 0 -1 0 0) translate(0.97,0) translate(0,1866.4)"><g style="--ltx-fill-color:#E6E6E6;" fill="#E6E6E6"><path d="M -4.84 1866.1 L 4.84 1866.1 C 1.79 1866.1 -0.69 1863.63 -0.69 1860.57 L -0.69 -1860.57 C -0.69 -1863.63 1.79 -1866.1 4.84 -1866.1 L -4.84 -1866.1 C -1.79 -1866.1 0.69 -1863.63 0.69 -1860.57 L 0.69 1860.57 C 0.69 1863.63 -1.79 1866.1 -4.84 1866.1 Z M -0.69 -1866.1" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 16.6 -3.46)"><foreignobject style="--ltx-fo-width:-2.4em;--ltx-fo-height:133.91em;--ltx-fo-depth:133.41em;font-size:10pt;" height="3699.04" overflow="visible" transform="matrix(1 0 0 -1 0 1852.98)" width="-33.21"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:-2.4em;">
+<span id="A2.F5.pic1.1.1" class="ltx_p"></span>
+<span id="A2.F5.pic1.1.2" class="ltx_block ltx_minipage ltx_align_middle" style="width:-24.0pt;">
+<span id="A2.F5.pic1.1.2.1" class="ltx_p"><span id="A2.F5.pic1.1.2.1.1" class="ltx_text" style="font-size:80%;">You are a helpful assistant to do some scientific experiment in an environment. 
+<br class="ltx_break">In the environment, there are several rooms: kitchen, foundry, workshop, bathroom, outside, living room, bedroom, greenhouse, art studio, hallway 
+<br class="ltx_break">You should explore the environment and find the items you need to complete the experiment. 
+<br class="ltx_break">You can teleport to any room in one step. 
+<br class="ltx_break">All containers in the environment have already been opened, you can directly get items from the containers. 
+<br class="ltx_break">
+<br class="ltx_break">The available actions are:
+<br class="ltx_break">open OBJ: open a container
+<br class="ltx_break">close OBJ: close a container
+<br class="ltx_break">activate OBJ: activate a device
+<br class="ltx_break">deactivate OBJ: deactivate a device
+<br class="ltx_break">connect OBJ to OBJ: connect electrical components
+<br class="ltx_break">disconnect OBJ: disconnect electrical components
+<br class="ltx_break">use OBJ [on OBJ]: use a device/item
+<br class="ltx_break">look around: describe the current room
+<br class="ltx_break">examine OBJ: describe an object in detail
+<br class="ltx_break">look at OBJ: describe a container’s contents
+<br class="ltx_break">read OBJ: read a note or book
+<br class="ltx_break">move OBJ to OBJ: move an object to a container
+<br class="ltx_break">pick up OBJ: move an object to the inventory
+<br class="ltx_break">pour OBJ into OBJ: pour a liquid into a container
+<br class="ltx_break">mix OBJ: chemically mix a container
+<br class="ltx_break">teleport to LOC: teleport to a specific room
+<br class="ltx_break">focus on OBJ: signal intent on a task object
+<br class="ltx_break">wait: task no action for 10 steps
+<br class="ltx_break">wait1: task no action for a step 
+<br class="ltx_break"></span></span>
+<span id="A2.F5.pic1.1.2.2" class="ltx_p"><span id="A2.F5.pic1.1.2.2.1" class="ltx_text" style="font-size:80%;">Your response should use the following format:
+<br class="ltx_break">
+<br class="ltx_break">Thought: <span id="A2.F5.pic1.1.2.2.1.1" class="ltx_text ltx_font_typewriter">&lt;your thoughts&gt;
+<br class="ltx_break"></span>Action: <span id="A2.F5.pic1.1.2.2.1.2" class="ltx_text ltx_font_typewriter">&lt;your next action&gt;
+<br class="ltx_break"></span></span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

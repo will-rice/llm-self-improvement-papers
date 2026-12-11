@@ -1,0 +1,18 @@
+<svg id="A2.F6.pic1" class="ltx_picture" height="210.26" overflow="visible" version="1.1" viewbox="0 0 477.93 210.26" width="477.93"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,210.26) matrix(1 0 0 -1 0 0) translate(238.97,0) translate(0,105.13)"><g style="--ltx-fill-color:#E6E6E6;" fill="#E6E6E6"><path d="M 233.15 104.85 L -233.15 104.85 C -236.21 104.85 -238.69 102.38 -238.69 99.32 L -238.69 -99.32 C -238.69 -102.38 -236.21 -104.85 -233.15 -104.85 L 233.15 -104.85 C 236.21 -104.85 238.69 -102.38 238.69 -99.32 L 238.69 99.32 C 238.69 102.38 236.21 104.85 233.15 104.85 Z M -238.69 -104.85" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 -222.08 80.56)"><foreignobject style="--ltx-fo-width:32.1em;--ltx-fo-height:0.56em;--ltx-fo-depth:12.2em;font-size:10pt;" height="176.5" overflow="visible" transform="matrix(1 0 0 -1 0 7.69)" width="444.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:32.1em;">
+<span id="A2.F6.pic1.1.1" class="ltx_p"></span>
+<span id="A2.F6.pic1.1.2" class="ltx_block ltx_minipage ltx_align_middle" style="width:321.0pt;">
+<span id="A2.F6.pic1.1.2.1" class="ltx_p"><span id="A2.F6.pic1.1.2.1.1" class="ltx_text" style="font-size:80%;">You are web shopping.</span></span>
+<span id="A2.F6.pic1.1.2.2" class="ltx_p"><span id="A2.F6.pic1.1.2.2.1" class="ltx_text" style="font-size:80%;">I will give you instructions about what to do.</span></span>
+<span id="A2.F6.pic1.1.2.3" class="ltx_p"><span id="A2.F6.pic1.1.2.3.1" class="ltx_text" style="font-size:80%;">You have to follow the instructions.</span></span>
+<span id="A2.F6.pic1.1.2.4" class="ltx_p"><span id="A2.F6.pic1.1.2.4.1" class="ltx_text" style="font-size:80%;">Every round I will give you an observation and alist of available actions, you have to respond anaction based on the state and instruction.</span></span>
+<span id="A2.F6.pic1.1.2.5" class="ltx_p"><span id="A2.F6.pic1.1.2.5.1" class="ltx_text" style="font-size:80%;">You can use search action if search is available.</span></span>
+<span id="A2.F6.pic1.1.2.6" class="ltx_p"><span id="A2.F6.pic1.1.2.6.1" class="ltx_text" style="font-size:80%;">You can click one of the buttons in clickables.</span></span>
+<span id="A2.F6.pic1.1.2.7" class="ltx_p"><span id="A2.F6.pic1.1.2.7.1" class="ltx_text" style="font-size:80%;">An action should be of the following structure:</span></span>
+<span id="A2.F6.pic1.1.2.8" class="ltx_p"><span id="A2.F6.pic1.1.2.8.1" class="ltx_text ltx_font_bold" style="font-size:80%;">search[keywords]<span id="A2.F6.pic1.1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A2.F6.pic1.1.2.9" class="ltx_p"><span id="A2.F6.pic1.1.2.9.1" class="ltx_text ltx_font_bold" style="font-size:80%;">click[value]<span id="A2.F6.pic1.1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A2.F6.pic1.1.2.10" class="ltx_p"><span id="A2.F6.pic1.1.2.10.1" class="ltx_text" style="font-size:80%;">If the action is not valid, perform nothing.Keywords in search are up to you, but the valuein click must be a value in the list of available actions.Remember that your keywords in search shouldbe carefully designed.Your response should use the following format:Thought: I think …Action: click[something]
+
+<br class="ltx_break"></span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
