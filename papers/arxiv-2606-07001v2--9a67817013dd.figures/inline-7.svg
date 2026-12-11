@@ -1,0 +1,68 @@
+<svg id="A7.p4.pic1" class="ltx_picture" height="696.76" overflow="visible" version="1.1" viewbox="0 0 653.15 696.76" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,696.76) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00008C;" fill="#00008C" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.18 L 0 691.58 C 0 694.44 2.32 696.76 5.18 696.76 L 647.97 696.76 C 650.83 696.76 653.15 694.44 653.15 691.58 L 653.15 5.18 C 653.15 2.32 650.83 0 647.97 0 L 5.18 0 C 2.32 0 0 2.32 0 5.18 Z" /></g><g style="--ltx-fill-color:#EBEBFF;" fill="#EBEBFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.25 5.18 L 1.25 674.1 L 651.9 674.1 L 651.9 5.18 C 651.9 3.01 650.14 1.25 647.97 1.25 L 5.18 1.25 C 3.01 1.25 1.25 3.01 1.25 5.18 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.12 681.97)"><foreignobject style="--ltx-fo-width:45.89em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="634.99"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.89em;">
+<span id="A7.p4.pic1.1.1" class="ltx_p"><span id="A7.p4.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompts for Pipeline-level Self-Evolving</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.12 11.81)"><foreignobject style="--ltx-fo-width:45.89em;--ltx-fo-height:47.29em;--ltx-fo-depth:0.19em;font-size:10pt;" height="657.11" overflow="visible" transform="matrix(1 0 0 -1 0 654.42)" width="634.99"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.p4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.89em;">
+<span id="A7.p4.pic1.2.1" class="ltx_p"><span id="A7.p4.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output rule:<span id="A7.p4.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> the quality check returns valid JSON only; the experience mining returns plain text only.</span></span></span>
+<span id="A7.p4.pic1.2.2" class="ltx_p"><span id="A7.p4.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">(1) Quality Check Prompt (<math id="A7.p4.pic1.m1" class="ltx_Math" alttext="f_{\text{qc}}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">f</mi><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_bold" mathcolor="#000000">qc</mtext></msub><annotation encoding="application/x-tex">f_{\text{qc}}</annotation></semantics></math>)<span id="A7.p4.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A7.p4.pic1.2.3" class="ltx_p"><span id="A7.p4.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt.
+<br class="ltx_break"><span id="A7.p4.pic1.2.3.1.1" class="ltx_text ltx_font_medium">You are a data quality assessment expert. Compare the <em id="A7.p4.pic1.2.3.1.1.1" class="ltx_emph ltx_font_italic">processed</em> dataset produced by the current pipeline with the <em id="A7.p4.pic1.2.3.1.1.2" class="ltx_emph ltx_font_italic">seed</em> dataset that represents the desired training style and constraints. The two sets are not paired by index; infer <em id="A7.p4.pic1.2.3.1.1.3" class="ltx_emph ltx_font_italic">dataset-level</em> patterns and distributional differences. Focus on four aspects:
+(1) implicit requirements shown by seeds but missing in processed data;
+(2) style and format consistency (structure, tone, length, required sections);
+(3) recurring error patterns in processed data (format violations, missing fields, inconsistencies);
+(4) difficulty distribution and coverage. Output valid JSON only.</span></span></span>
+<span id="A7.p4.pic1.2.4" class="ltx_p"><span id="A7.p4.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt Template.
+<br class="ltx_break"><span id="A7.p4.pic1.2.4.1.1" class="ltx_text ltx_font_medium">Task: analyze gaps between seeds and processed outputs, then summarize actionable findings.</span></span></span>
+<span id="A7.p4.pic1.2.5" class="ltx_p"><span id="A7.p4.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Seed data (reference examples)
+<br class="ltx_break"><span id="A7.p4.pic1.2.5.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{seed_data_samples}<span id="A7.p4.pic1.2.5.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p4.pic1.2.6" class="ltx_p"><span id="A7.p4.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Processed data (pipeline outputs)
+<br class="ltx_break"><span id="A7.p4.pic1.2.6.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{processed_data_samples}<span id="A7.p4.pic1.2.6.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p4.pic1.2.7" class="ltx_p"><span id="A7.p4.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return JSON:</span></span><pre id="A7.p4.pic1.2.8" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{
+  &quot;has_differences&quot;: true,
+  &quot;implicit_requirements&quot;: [
+    {
+      &quot;requirement&quot;: &quot;...&quot;,
+      &quot;seed_evidence&quot;: &quot;...&quot;,
+      &quot;processed_gap&quot;: &quot;...&quot;,
+      &quot;severity&quot;: &quot;critical|high|medium|low&quot;
+    }
+  ],
+  &quot;style_and_format&quot;: {
+    &quot;seed_style&quot;: &quot;...&quot;,
+    &quot;processed_style&quot;: &quot;...&quot;,
+    &quot;mismatches&quot;: [&quot;...&quot;],
+    &quot;severity&quot;: &quot;critical|high|medium|low&quot;
+  },
+  &quot;error_patterns&quot;: [
+    {
+      &quot;type&quot;: &quot;format_violation|missing_field|inconsistency|redundancy&quot;,
+      &quot;pattern&quot;: &quot;...&quot;,
+      &quot;impact&quot;: &quot;...&quot;,
+      &quot;severity&quot;: &quot;critical|high|medium|low&quot;
+    }
+  ],
+  &quot;difficulty_and_coverage&quot;: {
+    &quot;seed_distribution&quot;: &quot;...&quot;,
+    &quot;processed_distribution&quot;: &quot;...&quot;,
+    &quot;mismatch&quot;: &quot;...&quot;,
+    &quot;severity&quot;: &quot;critical|high|medium|low&quot;
+  },
+  &quot;overall_summary&quot;: &quot;...&quot;
+}
+</pre>
+<span id="A7.p4.pic1.2.9" class="ltx_p"><span id="A7.p4.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">(2) Experience Mining Prompt (<math id="A7.p4.pic1.m2" class="ltx_Math" alttext="f_{\text{exp}}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">f</mi><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_bold" mathcolor="#000000">exp</mtext></msub><annotation encoding="application/x-tex">f_{\text{exp}}</annotation></semantics></math>)<span id="A7.p4.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="A7.p4.pic1.2.10" class="ltx_p"><span id="A7.p4.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt.
+<br class="ltx_break"><span id="A7.p4.pic1.2.10.1.1" class="ltx_text ltx_font_medium">You turn the quality-check findings into compact, actionable experiences that can be appended back to the structured understanding. Each experience must specify: the observed gap, the concrete constraint to add, and how to enforce it in the next orchestration. Each experience must be 30–40 words.</span></span></span>
+<span id="A7.p4.pic1.2.11" class="ltx_p"><span id="A7.p4.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt Template.
+<br class="ltx_break"><span id="A7.p4.pic1.2.11.1.1" class="ltx_text ltx_font_medium">Convert the following quality-check JSON into 3–5 experiences.</span></span></span>
+<span id="A7.p4.pic1.2.12" class="ltx_p"><span id="A7.p4.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Quality check results
+<br class="ltx_break"><span id="A7.p4.pic1.2.12.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{quality_check_result}<span id="A7.p4.pic1.2.12.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p4.pic1.2.13" class="ltx_p"><span id="A7.p4.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write 3–5 numbered experiences. Each experience must be 30–40 words and follow this structure:
+(1) context (few words);
+(2) gap described using concrete criteria;
+(3) a specific constraint and enforcement action phrased as “To optimize, …”.</span></span>
+</span></span></span></foreignobject></g></g></svg>

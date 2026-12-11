@@ -1,0 +1,16 @@
+<svg id="A21.p5.pic1" class="ltx_picture" height="195.84" overflow="visible" version="1.1" viewbox="0 0 477.38 195.84" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,195.84) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#999999;" fill="#999999" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 192.38 C 0 194.29 1.55 195.84 3.46 195.84 L 473.92 195.84 C 475.83 195.84 477.38 194.29 477.38 192.38 L 477.38 3.46 C 477.38 1.55 475.83 0 473.92 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#F5F5FF;" fill="#F5F5FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 177.93 L 476.68 177.93 L 476.68 3.46 C 476.68 1.93 475.45 0.69 473.92 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 182.56)"><foreignobject style="--ltx-fo-width:30.83em;--ltx-fo-height:0.63em;--ltx-fo-depth:0em;font-size:10pt;" height="8.65" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="426.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A21.p5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:30.83em;">
+<span id="A21.p5.pic1.1.1" class="ltx_p"><span id="A21.p5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">P.3  SE Feature Inference</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 11.89)"><foreignobject style="--ltx-fo-width:34.74em;--ltx-fo-height:11.42em;--ltx-fo-depth:0.23em;font-size:10pt;" height="161.06" overflow="visible" transform="matrix(1 0 0 -1 0 157.95)" width="480.7"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A21.p5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.74em;">
+<span id="A21.p5.pic1.2.1" class="ltx_p"><span id="A21.p5.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">System:<span id="A21.p5.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You evaluate whether features are present in content samples related to {task_description}. {task_constraints} 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+</span>Input:<span id="A21.p5.pic1.2.1.1.2" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break">  Sample: {sample} 
+<br class="ltx_break">  Features: {feature_list} 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+</span>Task:<span id="A21.p5.pic1.2.1.1.3" class="ltx_text ltx_font_medium"> For each feature, indicate whether the sample exhibits it. 
+<br class="ltx_break" style="--ltx-break-space:2.0pt;">
+</span>Output:<span id="A21.p5.pic1.2.1.1.4" class="ltx_text ltx_font_medium"> JSON {0: ‘‘1’’, 1: ‘‘0’’, 2: ‘‘1’’, ...}
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

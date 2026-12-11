@@ -1,0 +1,18 @@
+<svg id="S3.F3.p1.pic1" class="ltx_picture" height="268.59" overflow="visible" version="1.1" viewbox="0 0 136.05 268.59" width="136.05"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,268.59) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000073;" fill="#000073" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.49 L 0 264.09 C 0 266.57 2.01 268.59 4.49 268.59 L 131.56 268.59 C 134.04 268.59 136.05 266.57 136.05 264.09 L 136.05 4.49 C 136.05 2.01 134.04 0 131.56 0 L 4.49 0 C 2.01 0 0 2.01 0 4.49 Z" /></g><g style="--ltx-fill-color:#F7F7FF;" fill="#F7F7FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 4.49 L 0.55 233.85 L 135.5 233.85 L 135.5 4.49 C 135.5 2.32 133.74 0.55 131.56 0.55 L 4.49 0.55 C 2.32 0.55 0.55 2.32 0.55 4.49 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.64 240.76)"><foreignobject style="--ltx-fo-width:9.63em;--ltx-fo-height:1.69em;--ltx-fo-depth:0.18em;font-size:10pt;" height="25.75" overflow="visible" transform="matrix(1 0 0 -1 0 23.33)" width="133.25"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.F3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:9.63em;">
+<span id="S3.F3.p1.pic1.1.1" class="ltx_p"><span id="S3.F3.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:70%;--ltx-fg-color:#FFFFFF;">Diagnosis packet <math id="S3.F3.p1.pic1.m1" class="ltx_Math" alttext="D_{k}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">D</mi><mi style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">k</mi></msub><annotation encoding="application/x-tex">D_{k}</annotation></semantics></math> (excerpt)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.64 6.85)"><foreignobject style="--ltx-fo-width:16.63em;--ltx-fo-height:15.95em;--ltx-fo-depth:0em;font-size:10pt;" height="220.7" overflow="visible" transform="matrix(1 0 0 -1 0 220.7)" width="230.11"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.F3.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:16.63em;">
+<span id="S3.F3.p1.pic1.2.1" class="ltx_p"><span id="S3.F3.p1.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">model_name: PPO-2026.08.28_21.25.44
+<br class="ltx_break">aggregate_metrics:
+<br class="ltx_break"> num_scenarios: 100
+<br class="ltx_break"> success_rate: 0.00
+<br class="ltx_break"> lower_gate_pass_rate: 1.00
+<br class="ltx_break"> flip_completion_rate: 0.00
+<br class="ltx_break"> upper_gate_pass_rate: 0.00
+<br class="ltx_break"> avg_max_flip_rotation_deg: 269.8
+<br class="ltx_break"> avg_final_vertical_speed: 5.65
+<br class="ltx_break">failure_breakdown:
+<br class="ltx_break"> lower_gate_passed_flip_incomplete: 100
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

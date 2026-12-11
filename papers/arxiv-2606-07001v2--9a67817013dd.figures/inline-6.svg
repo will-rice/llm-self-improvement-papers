@@ -1,0 +1,77 @@
+<svg id="A7.p3.pic1" class="ltx_picture" height="884.94" overflow="visible" version="1.1" viewbox="0 0 653.15 884.94" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,884.94) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#00008C;" fill="#00008C" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.18 L 0 879.76 C 0 882.62 2.32 884.94 5.18 884.94 L 647.97 884.94 C 650.83 884.94 653.15 882.62 653.15 879.76 L 653.15 5.18 C 653.15 2.32 650.83 0 647.97 0 L 5.18 0 C 2.32 0 0 2.32 0 5.18 Z" /></g><g style="--ltx-fill-color:#EBEBFF;" fill="#EBEBFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.25 5.18 L 1.25 862.28 L 651.9 862.28 L 651.9 5.18 C 651.9 3.01 650.14 1.25 647.97 1.25 L 5.18 1.25 C 3.01 1.25 1.25 3.01 1.25 5.18 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.12 870.15)"><foreignobject style="--ltx-fo-width:45.89em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="634.99"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.89em;">
+<span id="A7.p3.pic1.1.1" class="ltx_p"><span id="A7.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompts for Operator-Level Self-Evolving</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.12 11.81)"><foreignobject style="--ltx-fo-width:45.89em;--ltx-fo-height:60.9em;--ltx-fo-depth:0.19em;font-size:10pt;" height="845.3" overflow="visible" transform="matrix(1 0 0 -1 0 842.61)" width="634.99"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A7.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.89em;">
+<span id="A7.p3.pic1.2.1" class="ltx_p"><span id="A7.p3.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output rule:<span id="A7.p3.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> return <em id="A7.p3.pic1.2.1.1.1.1" class="ltx_emph ltx_font_italic">only</em> valid JSON.</span></span></span>
+<span id="A7.p3.pic1.2.2" class="ltx_p"><span id="A7.p3.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Stage 3: Pipeline Orchestration (<math id="A7.p3.pic1.m1" class="ltx_Math" alttext="f_{\text{orch}}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">f</mi><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_bold" mathcolor="#000000">orch</mtext></msub><annotation encoding="application/x-tex">f_{\text{orch}}</annotation></semantics></math>)<span id="A7.p3.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="A7.p3.pic1.2.3" class="ltx_p"><span id="A7.p3.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt.
+<br class="ltx_break"><span id="A7.p3.pic1.2.3.1.1" class="ltx_text ltx_font_medium">You are an expert in composing executable <em id="A7.p3.pic1.2.3.1.1.1" class="ltx_emph ltx_font_italic">logical</em> data-processing pipelines. Given (1) an optimization blueprint, (2) a structured understanding (specification), and (3) an operator inventory, produce a concise pipeline plan. The plan must start with <span id="A7.p3.pic1.2.3.1.1.2" class="ltx_text ltx_font_typewriter">read_data</span> and end with <span id="A7.p3.pic1.2.3.1.1.3" class="ltx_text ltx_font_typewriter">write_data</span>. Ensure data-flow coherence (each input is produced by an upstream output) and avoid redundant steps. Output valid JSON only.</span></span></span>
+<span id="A7.p3.pic1.2.4" class="ltx_p"><span id="A7.p3.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt Template.
+<br class="ltx_break"><span id="A7.p3.pic1.2.4.1.1" class="ltx_text ltx_font_medium ltx_font_italic">Compose a logical operator pipeline.<span id="A7.p3.pic1.2.4.1.1.1" class="ltx_text"></span></span></span></span>
+<span id="A7.p3.pic1.2.5" class="ltx_p"><span id="A7.p3.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Optimization blueprint
+<br class="ltx_break"><span id="A7.p3.pic1.2.5.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{optimization_blueprint}<span id="A7.p3.pic1.2.5.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p3.pic1.2.6" class="ltx_p"><span id="A7.p3.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Structured understanding (specification)
+<br class="ltx_break"><span id="A7.p3.pic1.2.6.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{understanding_result}<span id="A7.p3.pic1.2.6.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p3.pic1.2.7" class="ltx_p"><span id="A7.p3.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Operator inventory
+<br class="ltx_break"><span id="A7.p3.pic1.2.7.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{operator_registry}<span id="A7.p3.pic1.2.7.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p3.pic1.2.8" class="ltx_p"><span id="A7.p3.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return JSON:</span></span><pre id="A7.p3.pic1.2.9" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{
+  &quot;pipeline_dag&quot;: {
+    &quot;nodes&quot;: [
+      {
+        &quot;step_id&quot;: &quot;step_1&quot;,
+        &quot;operator&quot;: &quot;read_data&quot;,
+        &quot;input_keys&quot;: [&quot;file_path&quot;],
+        &quot;output_keys&quot;: [&quot;data_list&quot;],
+        &quot;parameters&quot;: {},
+        &quot;depends_on&quot;: [],
+        &quot;description&quot;: &quot;...&quot;
+      }
+    ],
+    &quot;edges&quot;: [[&quot;step_1&quot;,&quot;step_2&quot;]]
+  }
+}
+</pre>
+<span id="A7.p3.pic1.2.10" class="ltx_p"><span id="A7.p3.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Stage 4: Closure Check (<math id="A7.p3.pic1.m2" class="ltx_Math" alttext="f_{\text{check}}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">f</mi><mtext style="--ltx-fg-color:#000000;" class="ltx_mathvariant_bold" mathcolor="#000000">check</mtext></msub><annotation encoding="application/x-tex">f_{\text{check}}</annotation></semantics></math>)<span id="A7.p3.pic1.2.10.1.1" class="ltx_text"></span></span></span>
+<span id="A7.p3.pic1.2.11" class="ltx_p"><span id="A7.p3.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System Prompt.
+<br class="ltx_break"><span id="A7.p3.pic1.2.11.1.1" class="ltx_text ltx_font_medium">You verify whether the pipeline plan is executable at the logical level. Check: (i) interface consistency (required inputs exist and match upstream outputs), (ii) dependency completeness (required intermediate artifacts/fields are produced before use), and (iii) capability coverage (no missing operator capability). If issues exist, propose minimal repairs; if capabilities are missing, request new operators with clear signatures. Output valid JSON only.</span></span></span>
+<span id="A7.p3.pic1.2.12" class="ltx_p"><span id="A7.p3.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User Prompt Template.
+<br class="ltx_break"><span id="A7.p3.pic1.2.12.1.1" class="ltx_text ltx_font_medium ltx_font_italic">Check the pipeline plan and decide whether new operators are needed.<span id="A7.p3.pic1.2.12.1.1.1" class="ltx_text"></span></span></span></span>
+<span id="A7.p3.pic1.2.13" class="ltx_p"><span id="A7.p3.pic1.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Pipeline plan
+<br class="ltx_break"><span id="A7.p3.pic1.2.13.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{pipeline_dag}<span id="A7.p3.pic1.2.13.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p3.pic1.2.14" class="ltx_p"><span id="A7.p3.pic1.2.14.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Structured understanding (specification)
+<br class="ltx_break"><span id="A7.p3.pic1.2.14.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{understanding_result}<span id="A7.p3.pic1.2.14.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p3.pic1.2.15" class="ltx_p"><span id="A7.p3.pic1.2.15.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Operator inventory
+<br class="ltx_break"><span id="A7.p3.pic1.2.15.1.1" class="ltx_text ltx_font_typewriter ltx_font_medium">{operator_registry}<span id="A7.p3.pic1.2.15.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span></span>
+<span id="A7.p3.pic1.2.16" class="ltx_p"><span id="A7.p3.pic1.2.16.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return JSON:</span></span><pre id="A7.p3.pic1.2.17" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{
+  &quot;is_executable&quot;: true,
+  &quot;issues&quot;: [
+    {
+      &quot;type&quot;: &quot;missing_dependency|interface_mismatch|dag_disconnected|ordering_conflict&quot;,
+      &quot;where&quot;: &quot;step_k&quot;,
+      &quot;details&quot;: &quot;...&quot;
+    }
+  ],
+  &quot;repair_suggestions&quot;: [{&quot;action&quot;: &quot;...&quot;, &quot;details&quot;: &quot;...&quot;}],
+  &quot;need_new_operators&quot;: false,
+  &quot;new_operator_specs&quot;: [
+    {
+      &quot;name&quot;: &quot;NewOperatorName&quot;,
+      &quot;description&quot;: &quot;...&quot;,
+      &quot;input_keys&quot;: [&quot;...&quot;],
+      &quot;output_keys&quot;: [&quot;...&quot;],
+      &quot;motivation&quot;: &quot;...&quot;
+    }
+  ]
+}
+</pre>
+<span id="A7.p3.pic1.2.18" class="ltx_p"><span id="A7.p3.pic1.2.18.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Control flow.<span id="A7.p3.pic1.2.18.1.1" class="ltx_text ltx_font_medium"> Run orchestration, then closure check. If <span id="A7.p3.pic1.2.18.1.1.1" class="ltx_text ltx_font_typewriter">need_new_operators=true</span>, synthesize the requested operators, update the inventory, and re-run orchestration.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
