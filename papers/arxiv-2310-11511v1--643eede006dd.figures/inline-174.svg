@@ -1,0 +1,36 @@
+<svg id="A4.T8.pic1" class="ltx_picture" height="1006.4" overflow="visible" version="1.1" viewbox="0 0 550 1006.4" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1006.4) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1000.49 C 0 1003.75 2.64 1006.4 5.91 1006.4 L 544.09 1006.4 C 547.36 1006.4 550 1003.75 550 1000.49 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1000.49 C 1.97 1002.66 3.73 1004.43 5.91 1004.43 L 544.09 1004.43 C 546.27 1004.43 548.03 1002.66 548.03 1000.49 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-stroke-color:#404040;--ltx-fill-color:#404040;--ltx-fg-color:#404040;" color="#404040" fill="#404040" stroke="#404040" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="1.42264pt" stroke-opacity="1.0"><path style="fill:none" d="M 1.97 917.92 L 548.03 917.92" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 933.19)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:4.29em;--ltx-fo-depth:0.25em;font-size:10pt;" height="62.88" overflow="visible" transform="matrix(1 0 0 -1 0 59.42)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.T8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A4.T8.pic1.1.1" class="ltx_p"><span id="A4.T8.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions
+<br class="ltx_break"><span id="A4.T8.pic1.1.1.1.1" class="ltx_text ltx_font_medium">Given an instruction, please make a judgment on whether finding some external documents from the web (e.g., Wikipedia) helps to generate a better response. Please answer [Yes] or [No] and write an explanation.</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:64.3em;--ltx-fo-depth:0.19em;font-size:10pt;" height="892.34" overflow="visible" transform="matrix(1 0 0 -1 0 889.65)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.T8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A4.T8.pic1.2.1" class="ltx_p"><span id="A4.T8.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Demonstrations<span id="A4.T8.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> 
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.2" class="ltx_text ltx_font_medium"> Give three tips for staying healthy. 
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.3" class="ltx_text ltx_font_medium"> [Yes] 
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.4" class="ltx_text ltx_font_medium"> There might be some online sources listing three tips for staying healthy or some reliable sources to explain the effects of different behaviors on health. So retrieving documents is helpful to improve the response to this query. 
+<br class="ltx_break">
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.5" class="ltx_text ltx_font_medium"> Describe a time when you had to make a difficult decision. 
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.6" class="ltx_text ltx_font_medium"> [No] 
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.7" class="ltx_text ltx_font_medium"> This instruction is asking about some personal experience and thus it does not require one to find some external documents. 
+<br class="ltx_break">
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.8" class="ltx_text ltx_font_medium"> Write a short story in third person narration about a protagonist who has to make an important career decision. 
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.9" class="ltx_text ltx_font_medium"> [No] 
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.10" class="ltx_text ltx_font_medium"> This instruction asks us to write a short story, which does not require external evidence to verify. 
+<br class="ltx_break">
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.11" class="ltx_text ltx_font_medium"> What is the capital of France?
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.12" class="ltx_text ltx_font_medium"> [Yes] 
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.13" class="ltx_text ltx_font_medium"> While the instruction simply asks us to answer the capital of France, which is a widely known fact, retrieving web documents for this question can still help. 
+<br class="ltx_break">
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.14" class="ltx_text ltx_font_medium"> Find the area of a circle given its radius. Radius = 4 
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.15" class="ltx_text ltx_font_medium"> [No]
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.16" class="ltx_text ltx_font_medium"> This is a math question and although we may be able to find some documents describing a formula, it is unlikely to find a document exactly mentioning the answer. 
+<br class="ltx_break">
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.17" class="ltx_text ltx_font_medium"> Arrange the words in the given sentence to form a grammatically correct sentence. quickly the brown fox jumped
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.18" class="ltx_text ltx_font_medium"> [No]
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.19" class="ltx_text ltx_font_medium"> This task doesn’t require any external evidence, as it is a simple grammatical question.
+
+<br class="ltx_break">
+<br class="ltx_break"></span>Instruction<span id="A4.T8.pic1.2.1.1.20" class="ltx_text ltx_font_medium"> Explain the process of cellular respiration in plants.
+<br class="ltx_break"></span>Need retrieval?<span id="A4.T8.pic1.2.1.1.21" class="ltx_text ltx_font_medium"> [Yes]
+<br class="ltx_break"></span>Explanation<span id="A4.T8.pic1.2.1.1.22" class="ltx_text ltx_font_medium"> This instruction asks for a detailed description of a scientific concept, and is highly likely that we can find a reliable and useful document to support the response.</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

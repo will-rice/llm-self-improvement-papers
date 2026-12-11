@@ -1,0 +1,24 @@
+<svg id="A8.SS1.p4.pic1" class="ltx_picture" height="467.73" overflow="visible" version="1.1" viewbox="0 0 653.15 467.73" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,467.73) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 461.82 C 0 465.09 2.64 467.73 5.91 467.73 L 647.24 467.73 C 650.51 467.73 653.15 465.09 653.15 461.82 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 461.82 C 1.97 464 3.73 465.76 5.91 465.76 L 647.24 465.76 C 649.42 465.76 651.18 464 651.18 461.82 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 445.49)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.61em;--ltx-fo-depth:31.2em;font-size:10pt;" height="440.18" overflow="visible" transform="matrix(1 0 0 -1 0 8.46)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS1.p4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A8.SS1.p4.pic1.1.1" class="ltx_p ltx_align_left"><span id="A8.SS1.p4.pic1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are asked to come up with a set of 20 diverse instructions on code completion task. These instructions will be given to a Codex model and we will evaluate the Codex model for generating codes that follow the instructions. 
+<br class="ltx_break">
+<br class="ltx_break">Here are the requirements: 
+<br class="ltx_break">1. The instructions are designed for testing the Python programming capability to solve basic Python problems. Each instruction should have a clear and distinct solution. 
+<br class="ltx_break">2. The instructions should incorporate as many Python concepts as possible, as well as being diverse and comprehensive. 
+<br class="ltx_break">3. The instructions should not be too complicated or too easy. Each Python problem should be solved using built-in libraries or data structures with algorithm of
+intermediate level. 
+<br class="ltx_break">4. The instructions should at least 1 to 2 sentences long. Either an imperative sentence or a question is permitted. 
+<br class="ltx_break">5. The output should be an appropriate response to the instruction, and should take full account of requirements and test cases in the instruction. 
+<br class="ltx_break">6. The instructions must not appear in mainstream evaluation datasets for code generation, e.g. HumanEval, MBPP, DS1000 and so on. 
+<br class="ltx_break">
+<br class="ltx_break">List of 20 tasks: 
+<br class="ltx_break">### 
+<br class="ltx_break">1. {Example 1} 
+<br class="ltx_break">### 
+<br class="ltx_break">2. {Example 2} 
+<br class="ltx_break">### 
+<br class="ltx_break">3. {Example 3} 
+<br class="ltx_break">### 
+<br class="ltx_break">4. <span id="A8.SS1.p4.pic1.1.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
