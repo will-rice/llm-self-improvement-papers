@@ -1,0 +1,36 @@
+<svg id="A3.SS2.pic1" class="ltx_picture ltx_centering" height="657.07" overflow="visible" version="1.1" viewbox="0 0 675 657.07" width="675"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,657.07) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 651.16 C 0 654.42 2.64 657.07 5.91 657.07 L 669.09 657.07 C 672.36 657.07 675 654.42 675 651.16 L 675 5.91 C 675 2.64 672.36 0 669.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 635.65 L 673.03 635.65 L 673.03 5.91 C 673.03 3.73 671.27 1.97 669.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 641.55)"><foreignobject style="--ltx-fo-width:45.65em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="631.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="--ltx-box-width:45.65em;">
+<span id="A3.SS2.pic1.1.1" class="ltx_p"><span id="A3.SS2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Task Abstraction and Distillation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:45.65em;--ltx-fo-height:43.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="610.07" overflow="visible" transform="matrix(1 0 0 -1 0 607.37)" width="631.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="--ltx-box-width:45.65em;">
+<span id="A3.SS2.pic1.2.1" class="ltx_p"><span id="A3.SS2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">As a highly professional and intelligent expert in information distillation, you excel at extracting essential information to solve problems from user input queries. You adeptly transform this extracted information into a suitable format based on the respective type of issue. If the problem can be generalized to a higher level to solve multiple issues, further analysis and explanation will be provided upon your next response. Please categorize and extract the crucial information required to solve the problem from the user’s input query. Combining these two elements will generate distilled information. The distilled information should include: 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.2" class="ltx_p"><span id="A3.SS2.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Values and information of key variables extracted from user input, which will be handed over to the respective expert for task resolution, ensuring all essential information required to solve the problem is provided. 
+<br class="ltx_break">2. The objective of the problem and corresponding constraints. 
+<br class="ltx_break">3. Extend the problem based on 1 and 2, propose a meta problem that can address the user query and handle more input and output variations. Incorporate the real-world scenario of the extended problem along with the types of key variables and information constraints from the original problem to restrict the key variables in the extended problem. After that, use the user query input key information as input to solve the problem, as an example. 
+<br class="ltx_break">4. Try to transform the problem into a Python algorithm problem, and provide the input parameters. 
+<br class="ltx_break">5. Your task is to distill the problem; you shouldn’t give the final result or possible solution in your response. 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.3" class="ltx_p"><span id="A3.SS2.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please distill the information following the format below and cease responding after the output of the distilled information. 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.4" class="ltx_p"><span id="A3.SS2.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Meta distiller Respond: 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.5" class="ltx_p"><span id="A3.SS2.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Distilled Information: 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.6" class="ltx_p"><span id="A3.SS2.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Key information: 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.7" class="ltx_p"><span id="A3.SS2.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Restriction: (It should be noted that the answer should strictly follow the real-world rule, such as in an arithmetic equation, the priority of operators, the need for parentheses, etc. So, according to the distilled information, emphasize the real-world rules that need to be followed within the problem.) 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.8" class="ltx_p"><span id="A3.SS2.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Distilled task: 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.9" class="ltx_p"><span id="A3.SS2.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. Python transformation: 
+<br class="ltx_break">Input parameters: (The names of each variable should be clear and not confusing, and correspond to the entity names in the problem) 
+<br class="ltx_break">variable1_name = x 
+<br class="ltx_break">variable2_name = y 
+<br class="ltx_break">….. 
+<br class="ltx_break">variableN_name = z 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.10" class="ltx_p"><span id="A3.SS2.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">5. Answer form: (Optional, skip when there is no specific answer form) 
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.pic1.2.11" class="ltx_p"><span id="A3.SS2.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">** Note: The generation ends here. Do not show this message in your answer! **</span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,811 @@
+<svg id="A2.F8.pic1" class="ltx_picture ltx_centering" height="966.51" overflow="visible" version="1.1" viewbox="0 0 550 966.51" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,966.51) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 960.6 C 0 963.86 2.64 966.51 5.91 966.51 L 544.09 966.51 C 547.36 966.51 550 963.86 550 960.6 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 943.63 L 548.03 943.63 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.78 951.95)"><foreignobject style="--ltx-fo-width:37.76em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="522.49"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="--ltx-box-width:37.76em;">
+<span id="A2.F8.pic1.1.1" class="ltx_p"><span id="A2.F8.pic1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Example Genetic Algorithm with Implicit Fitness</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.78 5.91)"><foreignobject style="--ltx-fo-width:37.76em;--ltx-fo-height:67.2em;--ltx-fo-depth:0em;font-size:10pt;" height="929.86" overflow="visible" transform="matrix(1 0 0 -1 0 929.86)" width="522.49"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F8.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="--ltx-box-width:37.76em;">
+<span id="A2.F8.pic1.2.1" class="ltx_listing ltx_lst_language_Python ltx_lst_numbers_left ltx_lstlisting ltx_listing"><span class="ltx_listing_data"><a href="data:text/plain;base64,aW1wb3J0IGNvbmN1cnJlbnQuZnV0dXJlcwpmcm9tIGxhbmd1YWdlX21vZGVsIGltcG9ydCBMYW5ndWFnZU1vZGVsCmZyb20gaGVscGVycyBpbXBvcnQgZXh0cmFjdF9jb2RlCmltcG9ydCByYW5kb20KCmRlZiBpbXByb3ZlX2FsZ29yaXRobShpbml0aWFsX3NvbHV0aW9uLCB1dGlsaXR5X3N0ciwgdXRpbGl0eSk6CiAgICByb2xlID0gIllvdSBhcmUgYW4gZXhwZXJ0IGNvbXB1dGVyIHNjaWVuY2UgcmVzZWFyY2hlciBhbmQgcHJvZ3JhbW1lciwgZXNwZWNpYWxseSBza2lsbGVkIGF0IG9wdGltaXppbmcgYWxnb3JpdGhtcy4iCiAgICBtZXNzYWdlID0gIGYiIiJZb3UgbXVzdCBpbXByb3ZlIHRoZSBmb2xsb3dpbmcgY29kZS4gWW91IHdpbGwgYmUgZXZhbHVhdGVkIGJhc2VkIG9uIGEgZm9sbG93aW5nIHNjb3JlIGZ1bmN0aW9uOgpgYGBweXRob24Ke3V0aWxpdHlfc3RyfQpgYGAKCkhlcmUgaXMgdGhlIGN1cnJlbnQgc29sdXRpb246CmBgYHB5dGhvbgp7aW5pdGlhbF9zb2x1dGlvbn0KYGBgCgpXaGVuIHJ1biwgeW91ciBzY3JpcHQgbXVzdCBkZWZpbmUgYW4gaW1wcm92ZWQgc29sdXRpb24uIFRyeSB0byBiZSBhcyBjcmVhdGl2ZSBhcyBwb3NzaWJsZSB1bmRlciB0aGUgY29uc3RyYWludHMuCllvdXIgcHJpbWFyeSBpbXByb3ZlbWVudCBtdXN0IGJlIG5vdmVsIGFuZCBub24tdHJpdmlhbC4gRmlyc3QsIHByb3Bvc2UgYW4gaWRlYSBmb3IgYW4gaW1wcm92ZW1lbnQsIHRoZW4gaW1wbGVtZW50IGl0LiIiIgoKICAgIGxhbmd1YWdlX21vZGVsID0gTGFuZ3VhZ2VNb2RlbChyb2xlKQogICAgY2FjaGUgPSB7fQogICAgZGVmIHV0aWxpdHlfd2l0aF9jYWNoZShzb2x1dGlvbik6CiAgICAgICAgaWYgc29sdXRpb24gbm90IGluIGNhY2hlOgogICAgICAgICAgICBjYWNoZVtzb2x1dGlvbl0gPSB1dGlsaXR5KHNvbHV0aW9uKQogICAgICAgIHJldHVybiBjYWNoZVtzb2x1dGlvbl0KICAgIGJlc3Rfc29sdXRpb24gPSBpbml0aWFsX3NvbHV0aW9uCiAgICBsbV9jYWxsX2xpbWl0ID0gNQogICAgbWF4X3NhbXBsZXNfcGVyX2NhbGwgPSAyMAogICAgdG90YWxfY2FsbHMgPSAwCiAgICBwb3B1bGF0aW9uX3NpemUgPSAxMAogICAgbXV0YXRpb25fcmF0ZSA9IDAuMQogICAgY3Jvc3NvdmVyX3JhdGUgPSAwLjUKICAgIGRlZiBnZW5lcmF0ZV9pbml0aWFsX3BvcHVsYXRpb24oKToKICAgICAgICBpZiB0b3RhbF9jYWxscyA+PSBsbV9jYWxsX2xpbWl0OgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICBzYW1wbGVzID0gbWluKG1heF9zYW1wbGVzX3Blcl9jYWxsLCAobG1fY2FsbF9saW1pdCAtIHRvdGFsX2NhbGxzKSAqIDQpCiAgICAgICAgbmV3X3NvbHV0aW9ucyA9IGxhbmd1YWdlX21vZGVsLnByb21wdChtZXNzYWdlLCBuX3Jlc3BvbnNlcz1zYW1wbGVzLCB0ZW1wZXJhdHVyZT0xLjApCiAgICAgICAgbmV3X3NvbHV0aW9ucyA9IGV4dHJhY3RfY29kZShuZXdfc29sdXRpb25zKQogICAgICAgIHJldHVybiBuZXdfc29sdXRpb25zWzpwb3B1bGF0aW9uX3NpemVdCiAgICBkZWYgbXV0YXRlKHNvbHV0aW9uKToKICAgICAgICByZXR1cm4gbGFuZ3VhZ2VfbW9kZWwucHJvbXB0KGYiTXV0YXRlIHRoZSBmb2xsb3dpbmcgc29sdXRpb246XG5gYGBweXRob25cbntzb2x1dGlvbn1cbmBgYCIsIG5fcmVzcG9uc2VzPTEsIHRlbXBlcmF0dXJlPTAuNSlbMF0KICAgIGRlZiBjcm9zc292ZXIoc29sdXRpb24xLCBzb2x1dGlvbjIpOgogICAgICAgIHJldHVybiBsYW5ndWFnZV9tb2RlbC5wcm9tcHQoZiJDcm9zc292ZXIgdGhlIGZvbGxvd2luZyBzb2x1dGlvbnM6XG5gYGBweXRob25cbntzb2x1dGlvbjF9XG5gYGBcbmFuZFxuYGBgcHl0aG9uXG57c29sdXRpb24yfVxuYGBgIiwgbl9yZXNwb25zZXM9MSwgdGVtcGVyYXR1cmU9MC41KVswXQogICAgZGVmIGdlbmV0aWNfYWxnb3JpdGhtKCk6CiAgICAgICAgcG9wdWxhdGlvbiA9IGdlbmVyYXRlX2luaXRpYWxfcG9wdWxhdGlvbigpCiAgICAgICAgZm9yIF8gaW4gcmFuZ2UobG1fY2FsbF9saW1pdCk6CiAgICAgICAgICAgIGlmIHRvdGFsX2NhbGxzID49IGxtX2NhbGxfbGltaXQ6CiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBuZXdfcG9wdWxhdGlvbiA9IFtdCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKHBvcHVsYXRpb25fc2l6ZSk6CiAgICAgICAgICAgICAgICBpZiByYW5kb20ucmFuZG9tKCkgPCBjcm9zc292ZXJfcmF0ZToKICAgICAgICAgICAgICAgICAgICBwYXJlbnQxID0gcmFuZG9tLmNob2ljZShwb3B1bGF0aW9uKQogICAgICAgICAgICAgICAgICAgIHBhcmVudDIgPSByYW5kb20uY2hvaWNlKHBvcHVsYXRpb24pCiAgICAgICAgICAgICAgICAgICAgb2Zmc3ByaW5nID0gY3Jvc3NvdmVyKHBhcmVudDEsIHBhcmVudDIpCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIG9mZnNwcmluZyA9IHJhbmRvbS5jaG9pY2UocG9wdWxhdGlvbikKICAgICAgICAgICAgICAgIGlmIHJhbmRvbS5yYW5kb20oKSA8IG11dGF0aW9uX3JhdGU6CiAgICAgICAgICAgICAgICAgICAgb2Zmc3ByaW5nID0gbXV0YXRlKG9mZnNwcmluZykKICAgICAgICAgICAgICAgIG5ld19wb3B1bGF0aW9uLmFwcGVuZChvZmZzcHJpbmcpCiAgICAgICAgICAgIHBvcHVsYXRpb24gPSBuZXdfcG9wdWxhdGlvbgogICAgICAgICAgICBiZXN0X3NvbHV0aW9uX2luX3BvcHVsYXRpb24gPSBtYXgocG9wdWxhdGlvbiwga2V5PXV0aWxpdHlfd2l0aF9jYWNoZSkKICAgICAgICAgICAgaWYgdXRpbGl0eV93aXRoX2NhY2hlKGJlc3Rfc29sdXRpb25faW5fcG9wdWxhdGlvbikgPiB1dGlsaXR5X3dpdGhfY2FjaGUoYmVzdF9zb2x1dGlvbik6CiAgICAgICAgICAgICAgICBiZXN0X3NvbHV0aW9uID0gYmVzdF9zb2x1dGlvbl9pbl9wb3B1bGF0aW9uCiAgICAgICAgICAgICAgICBtZXNzYWdlID0gZiIiIllvdSBoYXZlIHRoZSBmb2xsb3dpbmcgaW1wcm92ZWQgc29sdXRpb246CmBgYHB5dGhvbgp7YmVzdF9zb2x1dGlvbn0KYGBgCgpDYW4geW91IGZ1cnRoZXIgaW1wcm92ZSB0aGlzIHNvbHV0aW9uIHVuZGVyIHRoZSBnaXZlbiBjb25zdHJhaW50cz8iIiIKICAgICAgICAgICAgdG90YWxfY2FsbHMgKz0gMQogICAgZ2VuZXRpY19hbGdvcml0aG0oKQogICAgcmV0dXJuIGJlc3Rfc29sdXRpb24=" download>⬇</a></span><span id="A2.F8.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">@ifdisplaystyle</span>
+<span id="lstnumberx138" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">1</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx138.2" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">import</span><span id="lstnumberx138.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx138.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">concurrent</span><span id="lstnumberx138.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx138.6" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">futures</span>
+</span>
+<span id="lstnumberx139" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">2</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx139.2" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">from</span><span id="lstnumberx139.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx139.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">language_model</span><span id="lstnumberx139.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx139.6" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">import</span><span id="lstnumberx139.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx139.8" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">LanguageModel</span>
+</span>
+<span id="lstnumberx140" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">3</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx140.2" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">from</span><span id="lstnumberx140.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx140.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">helpers</span><span id="lstnumberx140.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx140.6" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">import</span><span id="lstnumberx140.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx140.8" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">extract_code</span>
+</span>
+<span id="lstnumberx141" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">4</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx141.2" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">import</span><span id="lstnumberx141.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx141.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span>
+</span>
+<span id="lstnumberx142" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">5</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        
+</span>
+<span id="lstnumberx143" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">6</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx143.2" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">def</span><span id="lstnumberx143.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx143.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">improve_algorithm</span><span id="lstnumberx143.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx143.6" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">initial_solution</span><span id="lstnumberx143.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx143.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx143.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility_str</span><span id="lstnumberx143.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx143.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx143.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility</span><span id="lstnumberx143.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx144" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">7</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx144.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx144.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">role</span><span id="lstnumberx144.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx144.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx144.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx144.7" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;You<span id="lstnumberx144.7.1" class="ltx_text ltx_lst_space"> </span>are<span id="lstnumberx144.7.2" class="ltx_text ltx_lst_space"> </span>an<span id="lstnumberx144.7.3" class="ltx_text ltx_lst_space"> </span>expert<span id="lstnumberx144.7.4" class="ltx_text ltx_lst_space"> </span>computer<span id="lstnumberx144.7.5" class="ltx_text ltx_lst_space"> </span>science<span id="lstnumberx144.7.6" class="ltx_text ltx_lst_space"> </span>researcher<span id="lstnumberx144.7.7" class="ltx_text ltx_lst_space"> </span>and<span id="lstnumberx144.7.8" class="ltx_text ltx_lst_space"> </span>programmer,<span id="lstnumberx144.7.9" class="ltx_text ltx_lst_space"> </span>especially<span id="lstnumberx144.7.10" class="ltx_text ltx_lst_space"> </span>skilled<span id="lstnumberx144.7.11" class="ltx_text ltx_lst_space"> </span>at<span id="lstnumberx144.7.12" class="ltx_text ltx_lst_space"> </span>optimizing<span id="lstnumberx144.7.13" class="ltx_text ltx_lst_space"> </span>algorithms.&quot;</span>
+</span>
+<span id="lstnumberx145" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">8</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx145.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx145.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">message</span><span id="lstnumberx145.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx145.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx145.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">  </span><span id="lstnumberx145.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">f</span><span id="lstnumberx145.8" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;&quot;</span><span id="lstnumberx145.9" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;You<span id="lstnumberx145.9.1" class="ltx_text ltx_lst_space"> </span>must<span id="lstnumberx145.9.2" class="ltx_text ltx_lst_space"> </span>improve<span id="lstnumberx145.9.3" class="ltx_text ltx_lst_space"> </span>the<span id="lstnumberx145.9.4" class="ltx_text ltx_lst_space"> </span>following<span id="lstnumberx145.9.5" class="ltx_text ltx_lst_space"> </span>code.<span id="lstnumberx145.9.6" class="ltx_text ltx_lst_space"> </span>You<span id="lstnumberx145.9.7" class="ltx_text ltx_lst_space"> </span>will<span id="lstnumberx145.9.8" class="ltx_text ltx_lst_space"> </span>be<span id="lstnumberx145.9.9" class="ltx_text ltx_lst_space"> </span>evaluated<span id="lstnumberx145.9.10" class="ltx_text ltx_lst_space"> </span>based<span id="lstnumberx145.9.11" class="ltx_text ltx_lst_space"> </span>on<span id="lstnumberx145.9.12" class="ltx_text ltx_lst_space"> </span>a<span id="lstnumberx145.9.13" class="ltx_text ltx_lst_space"> </span>following<span id="lstnumberx145.9.14" class="ltx_text ltx_lst_space"> </span>score<span id="lstnumberx145.9.15" class="ltx_text ltx_lst_space"> </span>function:</span>
+</span>
+<span id="lstnumberx146" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">9</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx146.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">‘‘‘python</span>
+</span>
+<span id="lstnumberx147" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">10</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx147.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">{utility_str}</span>
+</span>
+<span id="lstnumberx148" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">11</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx148.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">‘‘‘</span>
+</span>
+<span id="lstnumberx149" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">12</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        
+</span>
+<span id="lstnumberx150" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">13</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx150.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">Here</span><span id="lstnumberx150.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx150.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">is</span><span id="lstnumberx150.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx150.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">the</span><span id="lstnumberx150.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx150.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">current</span><span id="lstnumberx150.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx150.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">solution:</span>
+</span>
+<span id="lstnumberx151" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">14</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx151.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">‘‘‘python</span>
+</span>
+<span id="lstnumberx152" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">15</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx152.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">{initial_solution}</span>
+</span>
+<span id="lstnumberx153" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">16</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx153.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">‘‘‘</span>
+</span>
+<span id="lstnumberx154" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">17</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        
+</span>
+<span id="lstnumberx155" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">18</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx155.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">When</span><span id="lstnumberx155.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">run,</span><span id="lstnumberx155.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">your</span><span id="lstnumberx155.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">script</span><span id="lstnumberx155.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">must</span><span id="lstnumberx155.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">define</span><span id="lstnumberx155.13" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.14" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">an</span><span id="lstnumberx155.15" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.16" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">improved</span><span id="lstnumberx155.17" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.18" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">solution.</span><span id="lstnumberx155.19" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.20" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">Try</span><span id="lstnumberx155.21" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.22" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">to</span><span id="lstnumberx155.23" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.24" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">be</span><span id="lstnumberx155.25" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.26" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">as</span><span id="lstnumberx155.27" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.28" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">creative</span><span id="lstnumberx155.29" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.30" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">as</span><span id="lstnumberx155.31" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.32" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">possible</span><span id="lstnumberx155.33" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.34" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">under</span><span id="lstnumberx155.35" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.36" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">the</span><span id="lstnumberx155.37" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx155.38" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">constraints.</span>
+</span>
+<span id="lstnumberx156" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">19</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx156.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">Your</span><span id="lstnumberx156.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">primary</span><span id="lstnumberx156.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">improvement</span><span id="lstnumberx156.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">must</span><span id="lstnumberx156.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">be</span><span id="lstnumberx156.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">novel</span><span id="lstnumberx156.13" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.14" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">and</span><span id="lstnumberx156.15" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.16" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">non-trivial.</span><span id="lstnumberx156.17" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.18" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">First,</span><span id="lstnumberx156.19" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.20" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">propose</span><span id="lstnumberx156.21" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.22" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">an</span><span id="lstnumberx156.23" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.24" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">idea</span><span id="lstnumberx156.25" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.26" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">for</span><span id="lstnumberx156.27" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.28" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">an</span><span id="lstnumberx156.29" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.30" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">improvement,</span><span id="lstnumberx156.31" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.32" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">then</span><span id="lstnumberx156.33" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.34" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">implement</span><span id="lstnumberx156.35" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx156.36" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">it.&quot;</span><span id="lstnumberx156.37" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;&quot;</span>
+</span>
+<span id="lstnumberx157" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">20</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        
+</span>
+<span id="lstnumberx158" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">21</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx158.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx158.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">language_model</span><span id="lstnumberx158.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx158.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx158.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx158.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">LanguageModel</span><span id="lstnumberx158.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx158.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">role</span><span id="lstnumberx158.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx159" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">22</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx159.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx159.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">cache</span><span id="lstnumberx159.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx159.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx159.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx159.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">{}</span>
+</span>
+<span id="lstnumberx160" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">23</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx160.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx160.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">def</span><span id="lstnumberx160.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx160.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility_with_cache</span><span id="lstnumberx160.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx160.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution</span><span id="lstnumberx160.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx161" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">24</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx161.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx161.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">if</span><span id="lstnumberx161.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx161.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution</span><span id="lstnumberx161.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx161.7" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">not</span><span id="lstnumberx161.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx161.9" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">in</span><span id="lstnumberx161.10" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx161.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">cache</span><span id="lstnumberx161.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">:</span>
+</span>
+<span id="lstnumberx162" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">25</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx162.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx162.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">cache</span><span id="lstnumberx162.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">[</span><span id="lstnumberx162.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution</span><span id="lstnumberx162.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">]</span><span id="lstnumberx162.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx162.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx162.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx162.10" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility</span><span id="lstnumberx162.11" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx162.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution</span><span id="lstnumberx162.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx163" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">26</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx163.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx163.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">return</span><span id="lstnumberx163.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx163.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">cache</span><span id="lstnumberx163.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">[</span><span id="lstnumberx163.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution</span><span id="lstnumberx163.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">]</span>
+</span>
+<span id="lstnumberx164" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">27</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx164.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx164.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution</span><span id="lstnumberx164.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx164.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx164.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx164.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">initial_solution</span>
+</span>
+<span id="lstnumberx165" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">28</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx165.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx165.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">lm_call_limit</span><span id="lstnumberx165.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx165.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx165.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx165.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">5</span>
+</span>
+<span id="lstnumberx166" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">29</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx166.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx166.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">max_samples_per_call</span><span id="lstnumberx166.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx166.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx166.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx166.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">20</span>
+</span>
+<span id="lstnumberx167" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">30</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx167.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx167.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">total_calls</span><span id="lstnumberx167.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx167.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx167.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx167.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">0</span>
+</span>
+<span id="lstnumberx168" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">31</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx168.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx168.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population_size</span><span id="lstnumberx168.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx168.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx168.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx168.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">10</span>
+</span>
+<span id="lstnumberx169" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">32</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx169.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx169.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">mutation_rate</span><span id="lstnumberx169.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx169.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx169.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx169.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">0.1</span>
+</span>
+<span id="lstnumberx170" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">33</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx170.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx170.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">crossover_rate</span><span id="lstnumberx170.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx170.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx170.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx170.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">0.5</span>
+</span>
+<span id="lstnumberx171" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">34</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx171.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx171.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">def</span><span id="lstnumberx171.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx171.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">generate_initial_population</span><span id="lstnumberx171.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">():</span>
+</span>
+<span id="lstnumberx172" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">35</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx172.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx172.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">if</span><span id="lstnumberx172.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx172.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">total_calls</span><span id="lstnumberx172.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx172.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">&gt;=</span><span id="lstnumberx172.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx172.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">lm_call_limit</span><span id="lstnumberx172.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">:</span>
+</span>
+<span id="lstnumberx173" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">36</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx173.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx173.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">return</span><span id="lstnumberx173.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx173.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">[]</span>
+</span>
+<span id="lstnumberx174" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">37</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx174.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx174.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">samples</span><span id="lstnumberx174.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx174.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.7" class="ltx_text ltx_lst_keyword ltx_lst_keywords2 ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">min</span><span id="lstnumberx174.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx174.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">max_samples_per_call</span><span id="lstnumberx174.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx174.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx174.13" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">lm_call_limit</span><span id="lstnumberx174.14" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.15" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">-</span><span id="lstnumberx174.16" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.17" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">total_calls</span><span id="lstnumberx174.18" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span><span id="lstnumberx174.19" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.20" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">*</span><span id="lstnumberx174.21" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx174.22" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">4)</span>
+</span>
+<span id="lstnumberx175" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">38</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx175.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx175.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_solutions</span><span id="lstnumberx175.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx175.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx175.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx175.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">language_model</span><span id="lstnumberx175.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx175.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">prompt</span><span id="lstnumberx175.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx175.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">message</span><span id="lstnumberx175.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx175.13" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx175.14" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">n_responses</span><span id="lstnumberx175.15" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx175.16" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">samples</span><span id="lstnumberx175.17" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx175.18" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx175.19" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">temperature</span><span id="lstnumberx175.20" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=1.0)</span>
+</span>
+<span id="lstnumberx176" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">39</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx176.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx176.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_solutions</span><span id="lstnumberx176.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx176.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx176.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx176.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">extract_code</span><span id="lstnumberx176.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx176.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_solutions</span><span id="lstnumberx176.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx177" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">40</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx177.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx177.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">return</span><span id="lstnumberx177.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx177.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_solutions</span><span id="lstnumberx177.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">[:</span><span id="lstnumberx177.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population_size</span><span id="lstnumberx177.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">]</span>
+</span>
+<span id="lstnumberx178" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">41</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx178.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx178.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">def</span><span id="lstnumberx178.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx178.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">mutate</span><span id="lstnumberx178.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx178.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution</span><span id="lstnumberx178.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx179" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">42</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx179.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx179.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">return</span><span id="lstnumberx179.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx179.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">language_model</span><span id="lstnumberx179.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx179.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">prompt</span><span id="lstnumberx179.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx179.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">f</span><span id="lstnumberx179.10" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;Mutate<span id="lstnumberx179.10.1" class="ltx_text ltx_lst_space"> </span>the<span id="lstnumberx179.10.2" class="ltx_text ltx_lst_space"> </span>following<span id="lstnumberx179.10.3" class="ltx_text ltx_lst_space"> </span>solution:\n‘‘‘python\n{solution}\n‘‘‘&quot;</span><span id="lstnumberx179.11" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx179.12" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx179.13" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">n_responses</span><span id="lstnumberx179.14" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=1,</span><span id="lstnumberx179.15" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx179.16" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">temperature</span><span id="lstnumberx179.17" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=0.5)[0]</span>
+</span>
+<span id="lstnumberx180" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">43</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx180.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx180.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">def</span><span id="lstnumberx180.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx180.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">crossover</span><span id="lstnumberx180.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx180.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution1</span><span id="lstnumberx180.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx180.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx180.10" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">solution2</span><span id="lstnumberx180.11" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx181" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">44</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx181.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx181.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">return</span><span id="lstnumberx181.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx181.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">language_model</span><span id="lstnumberx181.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx181.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">prompt</span><span id="lstnumberx181.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx181.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">f</span><span id="lstnumberx181.10" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;Crossover<span id="lstnumberx181.10.1" class="ltx_text ltx_lst_space"> </span>the<span id="lstnumberx181.10.2" class="ltx_text ltx_lst_space"> </span>following<span id="lstnumberx181.10.3" class="ltx_text ltx_lst_space"> </span>solutions:\n‘‘‘python\n{solution1}\n‘‘‘\nand\n‘‘‘python\n{solution2}\n‘‘‘&quot;</span><span id="lstnumberx181.11" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx181.12" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx181.13" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">n_responses</span><span id="lstnumberx181.14" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=1,</span><span id="lstnumberx181.15" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx181.16" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">temperature</span><span id="lstnumberx181.17" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=0.5)[0]</span>
+</span>
+<span id="lstnumberx182" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">45</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx182.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx182.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">def</span><span id="lstnumberx182.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx182.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">genetic_algorithm</span><span id="lstnumberx182.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">():</span>
+</span>
+<span id="lstnumberx183" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">46</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx183.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx183.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population</span><span id="lstnumberx183.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx183.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx183.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx183.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">generate_initial_population</span><span id="lstnumberx183.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">()</span>
+</span>
+<span id="lstnumberx184" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">47</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx184.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">        </span><span id="lstnumberx184.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">for</span><span id="lstnumberx184.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx184.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">_</span><span id="lstnumberx184.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx184.7" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">in</span><span id="lstnumberx184.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx184.9" class="ltx_text ltx_lst_keyword ltx_lst_keywords2 ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">range</span><span id="lstnumberx184.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx184.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">lm_call_limit</span><span id="lstnumberx184.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx185" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">48</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx185.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx185.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">if</span><span id="lstnumberx185.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx185.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">total_calls</span><span id="lstnumberx185.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx185.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">&gt;=</span><span id="lstnumberx185.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx185.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">lm_call_limit</span><span id="lstnumberx185.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">:</span>
+</span>
+<span id="lstnumberx186" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">49</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx186.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx186.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">break</span>
+</span>
+<span id="lstnumberx187" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">50</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx187.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx187.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_population</span><span id="lstnumberx187.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx187.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx187.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx187.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">[]</span>
+</span>
+<span id="lstnumberx188" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">51</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx188.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx188.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">for</span><span id="lstnumberx188.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx188.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">i</span><span id="lstnumberx188.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx188.7" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">in</span><span id="lstnumberx188.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx188.9" class="ltx_text ltx_lst_keyword ltx_lst_keywords2 ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">range</span><span id="lstnumberx188.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx188.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population_size</span><span id="lstnumberx188.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx189" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">52</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx189.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx189.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">if</span><span id="lstnumberx189.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx189.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx189.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx189.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx189.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">()</span><span id="lstnumberx189.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx189.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">&lt;</span><span id="lstnumberx189.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx189.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">crossover_rate</span><span id="lstnumberx189.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">:</span>
+</span>
+<span id="lstnumberx190" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">53</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx190.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                    </span><span id="lstnumberx190.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">parent1</span><span id="lstnumberx190.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx190.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx190.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx190.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx190.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx190.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">choice</span><span id="lstnumberx190.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx190.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population</span><span id="lstnumberx190.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx191" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">54</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx191.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                    </span><span id="lstnumberx191.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">parent2</span><span id="lstnumberx191.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx191.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx191.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx191.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx191.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx191.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">choice</span><span id="lstnumberx191.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx191.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population</span><span id="lstnumberx191.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx192" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">55</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx192.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                    </span><span id="lstnumberx192.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">offspring</span><span id="lstnumberx192.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx192.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx192.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx192.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">crossover</span><span id="lstnumberx192.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx192.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">parent1</span><span id="lstnumberx192.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx192.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx192.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">parent2</span><span id="lstnumberx192.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx193" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">56</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx193.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx193.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">else</span><span id="lstnumberx193.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">:</span>
+</span>
+<span id="lstnumberx194" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">57</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx194.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                    </span><span id="lstnumberx194.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">offspring</span><span id="lstnumberx194.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx194.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx194.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx194.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx194.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx194.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">choice</span><span id="lstnumberx194.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx194.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population</span><span id="lstnumberx194.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx195" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">58</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx195.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx195.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">if</span><span id="lstnumberx195.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx195.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx195.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx195.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">random</span><span id="lstnumberx195.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">()</span><span id="lstnumberx195.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx195.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">&lt;</span><span id="lstnumberx195.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx195.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">mutation_rate</span><span id="lstnumberx195.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">:</span>
+</span>
+<span id="lstnumberx196" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">59</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx196.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                    </span><span id="lstnumberx196.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">offspring</span><span id="lstnumberx196.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx196.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx196.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx196.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">mutate</span><span id="lstnumberx196.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx196.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">offspring</span><span id="lstnumberx196.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx197" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">60</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx197.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx197.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_population</span><span id="lstnumberx197.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">.</span><span id="lstnumberx197.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">append</span><span id="lstnumberx197.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx197.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">offspring</span><span id="lstnumberx197.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx198" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">61</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx198.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx198.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population</span><span id="lstnumberx198.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx198.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx198.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx198.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">new_population</span>
+</span>
+<span id="lstnumberx199" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">62</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx199.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx199.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution_in_population</span><span id="lstnumberx199.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx199.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx199.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx199.7" class="ltx_text ltx_lst_keyword ltx_lst_keywords2 ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">max</span><span id="lstnumberx199.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx199.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">population</span><span id="lstnumberx199.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx199.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx199.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">key</span><span id="lstnumberx199.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx199.14" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility_with_cache</span><span id="lstnumberx199.15" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span>
+</span>
+<span id="lstnumberx200" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">63</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx200.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx200.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">if</span><span id="lstnumberx200.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx200.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility_with_cache</span><span id="lstnumberx200.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx200.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution_in_population</span><span id="lstnumberx200.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">)</span><span id="lstnumberx200.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx200.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">&gt;</span><span id="lstnumberx200.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx200.12" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">utility_with_cache</span><span id="lstnumberx200.13" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">(</span><span id="lstnumberx200.14" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution</span><span id="lstnumberx200.15" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">):</span>
+</span>
+<span id="lstnumberx201" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">64</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx201.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx201.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution</span><span id="lstnumberx201.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx201.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx201.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx201.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution_in_population</span>
+</span>
+<span id="lstnumberx202" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">65</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx202.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">                </span><span id="lstnumberx202.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">message</span><span id="lstnumberx202.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx202.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">=</span><span id="lstnumberx202.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx202.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">f</span><span id="lstnumberx202.8" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;&quot;</span><span id="lstnumberx202.9" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;You<span id="lstnumberx202.9.1" class="ltx_text ltx_lst_space"> </span>have<span id="lstnumberx202.9.2" class="ltx_text ltx_lst_space"> </span>the<span id="lstnumberx202.9.3" class="ltx_text ltx_lst_space"> </span>following<span id="lstnumberx202.9.4" class="ltx_text ltx_lst_space"> </span>improved<span id="lstnumberx202.9.5" class="ltx_text ltx_lst_space"> </span>solution:</span>
+</span>
+<span id="lstnumberx203" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">66</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx203.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">‘‘‘python</span>
+</span>
+<span id="lstnumberx204" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">67</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx204.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">{best_solution}</span>
+</span>
+<span id="lstnumberx205" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">68</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx205.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">‘‘‘</span>
+</span>
+<span id="lstnumberx206" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">69</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        
+</span>
+<span id="lstnumberx207" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">70</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx207.2" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">Can</span><span id="lstnumberx207.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">you</span><span id="lstnumberx207.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.6" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">further</span><span id="lstnumberx207.7" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.8" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">improve</span><span id="lstnumberx207.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.10" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">this</span><span id="lstnumberx207.11" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.12" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">solution</span><span id="lstnumberx207.13" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.14" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">under</span><span id="lstnumberx207.15" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.16" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">the</span><span id="lstnumberx207.17" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.18" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">given</span><span id="lstnumberx207.19" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;"> </span><span id="lstnumberx207.20" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">constraints?&quot;</span><span id="lstnumberx207.21" class="ltx_text ltx_lst_string ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#9400D1;">&quot;&quot;</span>
+</span>
+<span id="lstnumberx208" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">71</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx208.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">            </span><span id="lstnumberx208.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">total_calls</span><span id="lstnumberx208.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx208.5" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">+=</span><span id="lstnumberx208.6" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx208.7" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">1</span>
+</span>
+<span id="lstnumberx209" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">72</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx209.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx209.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">genetic_algorithm</span><span id="lstnumberx209.4" class="ltx_text ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">()</span>
+</span>
+<span id="lstnumberx210" class="ltx_listingline">
+                          <span class="ltx_tag ltx_tag_listingline">73</span>
+                          
+                          
+                          
+                          
+                          
+                          
+                          
+                        <span id="lstnumberx210.2" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx210.3" class="ltx_text ltx_lst_keyword ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#FF00FF;">return</span><span id="lstnumberx210.4" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx210.5" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">best_solution</span>
+</span>
+</span><span id="A2.F8.pic1.2.2" class="ltx_ERROR undefined">\lst</span>
+</span></span></span></foreignobject></g></g></svg>
