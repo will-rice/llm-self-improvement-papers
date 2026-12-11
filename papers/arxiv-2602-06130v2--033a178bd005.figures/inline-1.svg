@@ -1,0 +1,34 @@
+<svg id="A2.F4.pic1" class="ltx_picture ltx_centering" height="532.29" overflow="visible" version="1.1" viewbox="0 0 477.38 532.29" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,532.29) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.92 L 0 525.37 C 0 529.19 3.1 532.29 6.92 532.29 L 470.46 532.29 C 474.28 532.29 477.38 529.19 477.38 525.37 L 477.38 6.92 C 477.38 3.1 474.28 0 470.46 0 L 6.92 0 C 3.1 0 0 3.1 0 6.92 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.92 L 0 525.37 C 0 529.19 3.1 532.29 6.92 532.29 L 470.46 532.29 C 474.28 532.29 477.38 529.19 477.38 525.37 L 477.38 6.92 C 477.38 3.1 474.28 0 470.46 0 L 6.92 0 C 3.1 0 0 3.1 0 6.92 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 19.68 13.96)"><foreignobject style="--ltx-fo-width:37.25em;--ltx-fo-height:36.61em;--ltx-fo-depth:0.16em;font-size:10pt;" height="508.67" overflow="visible" transform="matrix(1 0 0 -1 0 506.52)" width="515.44"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.25em;">
+<span id="A2.F4.pic1.1.1" class="ltx_p"><span id="A2.F4.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">WorldPrediction GPT-4o-as-a-Judge Prompt<span id="A2.F4.pic1.1.1.1.1" class="ltx_text"></span></span></span>
+<span id="A2.F4.pic1.1.2" class="ltx_p"><span id="A2.F4.pic1.1.2.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">You are evaluating predicted observations for a procedural plan.
+The plan belongs to dataset <span id="A2.F4.pic1.1.2.1.1" class="ltx_text ltx_font_typewriter">{dataset}</span>, sample <span id="A2.F4.pic1.1.2.1.2" class="ltx_text ltx_font_typewriter">{sample_uid}</span>.
+Overall plan: <span id="A2.F4.pic1.1.2.1.3" class="ltx_text ltx_font_typewriter">{plan_description}</span>.
+Focus on step <span id="A2.F4.pic1.1.2.1.4" class="ltx_text ltx_font_typewriter">{step_index}</span> of <span id="A2.F4.pic1.1.2.1.5" class="ltx_text ltx_font_typewriter">{total_steps}</span>, where the action is “<span id="A2.F4.pic1.1.2.1.6" class="ltx_text ltx_font_typewriter">{action_label}</span>”.</span></span>
+<span id="A2.F4.pic1.1.3" class="ltx_p"><span id="A2.F4.pic1.1.3.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">You are given the source observation (input to the model) and the candidate observation (model output).
+There is NO ground-truth reference image.</span></span>
+<span id="A2.F4.pic1.1.4" class="ltx_p"><span id="A2.F4.pic1.1.4.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Your task is to judge whether the candidate correctly applies the stated action to the source.
+Do NOT score based on overall visual quality or realism.</span></span>
+<span id="A2.F4.pic1.1.5" class="ltx_p"><span id="A2.F4.pic1.1.5.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Evaluation rules:</span></span>
+<span id="A2.I1" class="ltx_enumerate" style="--ltx-enum-leftmargin:1.2em;">
+<span id="A2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A2.I1.i1.p1" class="ltx_para">
+<span id="A2.I1.i1.p1.1" class="ltx_p"><span id="A2.I1.i1.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Infer what *must change* and what *must remain unchanged* given the action.</span></span>
+</span></span>
+<span id="A2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A2.I1.i2.p1" class="ltx_para">
+<span id="A2.I1.i2.p1.1" class="ltx_p"><span id="A2.I1.i2.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Compare candidate against source to check whether the required change is present.</span></span>
+</span></span>
+<span id="A2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A2.I1.i3.p1" class="ltx_para">
+<span id="A2.I1.i3.p1.1" class="ltx_p"><span id="A2.I1.i3.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">If the candidate is identical or near-identical to the source when the action implies a visible change, assign a low score.</span></span>
+</span></span>
+<span id="A2.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A2.I1.i4.p1" class="ltx_para">
+<span id="A2.I1.i4.p1.1" class="ltx_p"><span id="A2.I1.i4.p1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Penalise unintended changes outside the scope of the action.</span></span>
+</span></span>
+</span>
+<span id="A2.F4.pic1.1.6" class="ltx_p"><span id="A2.F4.pic1.1.6.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#000000;">Return a JSON object like
+<span id="A2.F4.pic1.1.6.1.1" class="ltx_text ltx_font_typewriter">{&quot;score&quot;: &lt;0--10&gt;, &quot;explanation&quot;: &quot;...&quot;}</span>
+summarising correctness.</span></span>
+</span></span></span></foreignobject></g></g></svg>

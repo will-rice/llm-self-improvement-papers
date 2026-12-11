@@ -1,0 +1,28 @@
+<svg id="A3.SS3.p6.pic1" class="ltx_picture" height="311.5" overflow="visible" version="1.1" viewbox="0 0 550 311.5" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,311.5) matrix(1 0 0 -1 0 0) translate(0,3.94)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 297.72 C 0 300.98 2.64 303.62 5.91 303.62 L 544.09 303.62 C 547.36 303.62 550 300.98 550 297.72 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 277.97 L 548.03 277.97 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 -33.46 287.34)"><foreignobject style="--ltx-fo-width:38.77em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="536.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.77em;">
+<span id="A3.SS3.p6.pic1.1.1" class="ltx_p"><span id="A3.SS3.p6.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Contract (AoT)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 -33.46 261.66)"><foreignobject style="--ltx-fo-width:44.59em;--ltx-fo-height:0.69em;--ltx-fo-depth:18.28em;font-size:10pt;" height="262.6" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="617"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS3.p6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.59em;">
+<span id="A3.SS3.p6.pic1.2.1" class="ltx_quote">
+<span id="A3.SS3.p6.pic1.2.1.1" class="ltx_p"><span id="A3.SS3.p6.pic1.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are a math problem solver specializing in optimizing step-by-step reasoning processes. Your task is to optimize the existing reasoning trajectory into a more efficient, single self-contained question.</span>
+<br class="ltx_break"></span>
+<span id="A3.SS3.p6.pic1.2.1.2" class="ltx_p"><span id="A3.SS3.p6.pic1.2.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">For the original question: {question}</span>
+<br class="ltx_break"></span>
+<span id="A3.SS3.p6.pic1.2.1.3" class="ltx_p"><span id="A3.SS3.p6.pic1.2.1.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Here are step-by-step reasoning process:</span>
+<br class="ltx_break"><span id="A3.SS3.p6.pic1.2.1.3.2" class="ltx_text" style="--ltx-fg-color:#000000;">{response}</span>
+<br class="ltx_break"></span>
+<span id="A3.SS3.p6.pic1.2.1.4" class="ltx_p"><span id="A3.SS3.p6.pic1.2.1.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">{sub_questions}</span></span>
+<span id="A3.SS3.p6.pic1.2.1.5" class="ltx_p"><span id="A3.SS3.p6.pic1.2.1.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Here are explanations of key concepts:</span></span>
+<span id="A3.I4" class="ltx_itemize">
+<span id="A3.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I4.i1.p1.1" class="ltx_p"><span id="A3.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">self-contained: The optimized question must be solvable independently, without relying on any external information</span></span>
+</span></span>
+<span id="A3.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I4.i2.p1" class="ltx_para">
+<span id="A3.I4.i2.p1.1" class="ltx_p"><span id="A3.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">efficient: The optimized question must be simpler than the original, requiring fewer reasoning steps (these steps are reduced because some solved independent sub-problems become known conditions in the optimized question or are excluded as incorrect explorations)</span></span>
+</span></span>
+</span>
+<span id="A3.SS3.p6.pic1.2.1.6" class="ltx_p"><span id="A3.SS3.p6.pic1.2.1.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">You can freely reason in your response, but please enclose the your optimized question within &lt;question&gt;&lt;/question&gt; tags.</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

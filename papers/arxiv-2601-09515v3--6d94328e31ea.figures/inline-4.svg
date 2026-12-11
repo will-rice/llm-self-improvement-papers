@@ -1,0 +1,44 @@
+<svg id="A2.F6.pic1" class="ltx_picture" height="954.23" overflow="visible" version="1.1" viewbox="0 0 653.15 954.23" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,954.23) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 948.33 C 0 951.59 2.64 954.23 5.91 954.23 L 647.24 954.23 C 650.51 954.23 653.15 951.59 653.15 948.33 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FCFCFC;" fill="#FCFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 932.81 L 651.18 932.81 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 938.72)"><foreignobject style="--ltx-fo-width:44.36em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="613.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F6.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.36em;">
+<span id="A2.F6.pic1.1.1" class="ltx_p"><span id="A2.F6.pic1.1.1.1" class="ltx_text ltx_phantom" style="--ltx-fg-color:#FFFFFF;"><span style="visibility:hidden">Some Title</span></span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 8.6)"><foreignobject style="--ltx-fo-width:44.36em;--ltx-fo-height:65.94em;--ltx-fo-depth:0.19em;font-size:10pt;" height="915.11" overflow="visible" transform="matrix(1 0 0 -1 0 912.42)" width="613.82"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F6.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.36em;">
+<span id="A2.F6.pic1.2.1" class="ltx_p"><span id="A2.F6.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Assume three experts are conducting document relevance judgment; please judge the relevance between the query and the documents.</span></span>
+<span id="A2.F6.pic1.2.2" class="ltx_p"><span id="A2.F6.pic1.2.2.1" class="ltx_text ltx_font_bold ltx_font_italic" style="--ltx-fg-color:#0000FF;">[Query and document Information]</span><span id="A2.F6.pic1.2.2.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break">User query:
+<span id="A2.F6.pic1.2.2.2.1" class="ltx_text" style="--ltx-fg-color:#FF8000;">{query}
+<br class="ltx_break"></span>Document title:
+<span id="A2.F6.pic1.2.2.2.2" class="ltx_text" style="--ltx-fg-color:#FF8000;">{title}
+<br class="ltx_break"></span>Document hashtag:
+<span id="A2.F6.pic1.2.2.2.3" class="ltx_text" style="--ltx-fg-color:#FF8000;">{hashtag}
+<br class="ltx_break"></span>Document summary:
+<span id="A2.F6.pic1.2.2.2.4" class="ltx_text" style="--ltx-fg-color:#FF8000;">{summary}</span></span></span>
+<span id="A2.F6.pic1.2.3" class="ltx_p"><span id="A2.F6.pic1.2.3.1" class="ltx_text ltx_font_bold ltx_font_italic" style="--ltx-fg-color:#0000FF;">[Contextual Information]</span><span id="A2.F6.pic1.2.3.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break">In the online search system, we have the following contextual information: 
+<br class="ltx_break">- Document click-through rate (CTR):
+<span id="A2.F6.pic1.2.3.2.1" class="ltx_text" style="--ltx-fg-color:#FF8000;">{ctr}</span> — The click-through rate represents the ratio of users who click on the document after viewing it. A higher CTR indicates greater user interest and engagement with the document. 
+<br class="ltx_break">- Document average dwelling time:
+<span id="A2.F6.pic1.2.3.2.2" class="ltx_text" style="--ltx-fg-color:#FF8000;">{dwell_time}</span> — The average dwell time measures the time a user spends on a document after clicking on it. A longer dwell time suggests that the user found the document more relevant and engaging. 
+<br class="ltx_break">- Click model score (0-1):
+<span id="A2.F6.pic1.2.3.2.3" class="ltx_text" style="--ltx-fg-color:#FF8000;">{cm_score}</span> — The click model score estimates the likelihood of a user clicking on a document based on factors such as relevance and user behavior. A higher score indicates a stronger likelihood of the document being clicked.
+
+<br class="ltx_break">- Relevance score (0-1):
+<span id="A2.F6.pic1.2.3.2.4" class="ltx_text" style="--ltx-fg-color:#FF8000;">{model_score}</span> — The relevance score is an estimated measure of how well the document satisfies the user’s query via a trained relevance model. A higher relevance score indicates a closer match to the query intent.
+
+<br class="ltx_break">- Model disagreement (0-3):
+<span id="A2.F6.pic1.2.3.2.5" class="ltx_text" style="--ltx-fg-color:#FF8000;">{disagreement_score}</span> — The model disagreement refers to internal conflicts within the model, where a larger value indicates greater inconsistency in the model’s predictions.
+
+<br class="ltx_break">- Model uncertainty (0-1): <span id="A2.F6.pic1.2.3.2.6" class="ltx_text" style="--ltx-fg-color:#FF8000;">{uncertainty}</span> — The model uncertainty measures the confidence of the model in its predictions. A higher value indicates greater uncertainty.</span></span>
+<span id="A2.F6.pic1.2.4" class="ltx_p"><span id="A2.F6.pic1.2.4.1" class="ltx_text ltx_font_bold ltx_font_italic" style="--ltx-fg-color:#0000FF;">[Task Definition] </span><span id="A2.F6.pic1.2.4.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break">Each expert’s task is to generate the relevance score in JSON format. Experts may hold different opinions based on their individual judgments. The JSON object must contain the following keys:
+<br class="ltx_break">- Rationale: a string, reasoning steps on how to generate the relevance score.
+<br class="ltx_break">- Score: a score ranging from 0 to 3 by the following *Relevance Definition*.</span></span>
+<span id="A2.F6.pic1.2.5" class="ltx_p"><span id="A2.F6.pic1.2.5.1" class="ltx_text ltx_font_bold ltx_font_italic" style="--ltx-fg-color:#0000FF;">[Relevance Definition]</span><span id="A2.F6.pic1.2.5.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break">- 0: Indicates useless, meaning the doc is worthless to the user.
+<br class="ltx_break">- 1: Indicates low value, meaning the doc only has a little value and can only satisfy the user’s need to a small extent.
+<br class="ltx_break">- 2: Indicates pass, meaning the doc has at least some reference value, partially meeting user needs.
+<br class="ltx_break">- 3: Indicates quite perfect, meaning that the doc satisfies the user’s needs very well.</span></span>
+<span id="A2.F6.pic1.2.6" class="ltx_p"><span id="A2.F6.pic1.2.6.1" class="ltx_text ltx_font_bold ltx_font_italic" style="--ltx-fg-color:#0000FF;">[Format Definition]</span><span id="A2.F6.pic1.2.6.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break">- Your output must always be a list of JSON objects only. The length of the list is equal to the number of experts.
+<br class="ltx_break">- Do not use code block markers. Do not explain yourself or output anything else.</span></span>
+</span></span></span></foreignobject></g></g></svg>
