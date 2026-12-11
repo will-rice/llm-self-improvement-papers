@@ -1,0 +1,29 @@
+<svg id="A3.F9.p2.pic1" class="ltx_picture" height="335.4" overflow="visible" version="1.1" viewbox="0 0 653.15 335.4" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,335.4) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#388E3C;" fill="#388E3C" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.87 L 0 331.52 C 0 333.66 1.73 335.4 3.87 335.4 L 649.28 335.4 C 651.42 335.4 653.15 333.66 653.15 331.52 L 653.15 3.87 C 653.15 1.73 651.42 0 649.28 0 L 3.87 0 C 1.73 0 0 1.73 0 3.87 Z" /></g><g style="--ltx-fill-color:#E8F5E9;" fill="#E8F5E9" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 3.87 L 1.11 313.01 L 652.04 313.01 L 652.04 3.87 C 652.04 2.35 650.8 1.11 649.28 1.11 L 3.87 1.11 C 2.35 1.11 1.11 2.35 1.11 3.87 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.58 320.75)"><foreignobject style="--ltx-fo-width:39.71em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="549.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F9.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.71em;">
+<span id="A3.F9.p2.pic1.1.1" class="ltx_p"><span id="A3.F9.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Abbreviated Execution Trajectory</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.58 12.27)"><foreignobject style="--ltx-fo-width:43.5em;--ltx-fo-height:21.15em;--ltx-fo-depth:0.22em;font-size:10pt;" height="295.73" overflow="visible" transform="matrix(1 0 0 -1 0 292.66)" width="601.92"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.F9.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.5em;">
+<span id="A3.F9.p2.pic1.2.1" class="ltx_p"><span id="A3.F9.p2.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#0D47A1;">[Selected Turn 1 Action]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">import os
+<br class="ltx_break">import tarfile
+<br class="ltx_break">Use local filesystem calls to list vacation folders under ~/photos/.
+<br class="ltx_break" style="--ltx-break-space:3.0pt;">
+</span><span id="A3.F9.p2.pic1.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#1B5E20;">[Observation]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.2.1" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">Usage of the following module is not allowed: tarfile.
+<br class="ltx_break" style="--ltx-break-space:6.0pt;">
+</span></span>[Turns 2--4 (Summarized)]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.3" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">The agent inspects available apps and file_system API descriptions, which list show_directory rather than list_directory.
+<br class="ltx_break" style="--ltx-break-space:5.0pt;">
+</span>[Selected Turn 3 Action]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.4" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">vacation_spots = apis.file_system.list_directory(&quot;~/photos/&quot;)
+<br class="ltx_break" style="--ltx-break-space:3.0pt;">
+</span><span id="A3.F9.p2.pic1.2.1.1.5" class="ltx_text" style="--ltx-fg-color:#1B5E20;">[Observation]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.5.1" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">Exception: No API named list_directory found in the file_system app.
+<br class="ltx_break" style="--ltx-break-space:6.0pt;">
+</span></span>[Selected Turn 5 Action]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.6" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">vacation_spots = apis.file_system.show_directory(&quot;~/photos/&quot;)
+<br class="ltx_break" style="--ltx-break-space:3.0pt;">
+</span><span id="A3.F9.p2.pic1.2.1.1.7" class="ltx_text" style="--ltx-fg-color:#1B5E20;">[Observation]
+<br class="ltx_break"><span id="A3.F9.p2.pic1.2.1.1.7.1" class="ltx_text ltx_font_medium" style="--ltx-fg-color:#000000;">TypeError: positional argument error. The API specification later shows that show_directory expects named arguments, including access_token.
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

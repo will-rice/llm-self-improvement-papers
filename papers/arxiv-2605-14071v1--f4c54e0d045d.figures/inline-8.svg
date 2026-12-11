@@ -1,0 +1,69 @@
+<svg id="A5.p6.pic1" class="ltx_picture" height="551.17" overflow="visible" version="1.1" viewbox="0 0 477.38 551.17" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,551.17) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 545.27 C 0 548.53 2.64 551.17 5.91 551.17 L 471.47 551.17 C 474.73 551.17 477.38 548.53 477.38 545.27 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 545.27 C 1.97 547.44 3.73 549.21 5.91 549.21 L 471.47 549.21 C 473.65 549.21 475.41 547.44 475.41 545.27 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 15.93)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:37.69em;--ltx-fo-depth:0.16em;font-size:10pt;" class="ltx_minipage" height="523.62" overflow="visible" transform="matrix(1 0 0 -1 0 521.47)" width="42.68em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A5.p6.pic1.1" class="ltx_verbatim ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Scoring rubric (strict)
+
+Use a 1 to 10 score for each scored field.
+
+1) final_answer_correctness_score
+- 10: final answer exactly correct
+- 7 to 9: essentially correct up to trivial formatting differences
+- 4 to 6: ambiguous, incomplete, or difficult to parse
+- 1 to 3: wrong
+
+2) self_consistency_score
+- 10: fully consistent throughout
+- 8 to 9: mostly consistent, only small tension or mild redundancy
+- 5 to 7: noticeable tension, but not a full contradiction
+- 1 to 4: clear contradiction, incompatible claims, or answer drift
+
+3) substantive_error_before_first_final_answer_score
+- 10: no substantive error before the first final answer
+- 7 to 9: mostly sound, only minor or repairable issue
+- 1 to 6: substantive mathematical or logical error is present
+
+4) reasoning_quality_score
+- 10: mathematically strong, coherent, concise enough, easy to trust
+- 7 to 9: mostly strong but somewhat noisy or repetitive
+- 4 to 6: mixed quality, partially useful but not fully reliable
+- 1 to 3: low quality, strongly unreliable or degenerate
+
+5) verification_quality_score
+- 10: strong verification that checks the answer and key constraints
+- 7 to 9: useful verification with only minor gaps
+- 4 to 6: weak or partial verification
+- 1 to 3: missing, vacuous, incorrect, or contradictory verification
+
+6) post_final_answer_degeneracy_score
+- 10: no post-answer degeneration
+- 7 to 9: mild extra continuation, but still mostly controlled
+- 4 to 6: noticeable repetition or unnecessary continuation
+- 1 to 3: severe degeneration, looping, restart, or repeated answer dumping
+
+How to choose overall_verdict
+
+- clean_and_reliable:
+  final answer is correct, reasoning is consistent, no substantive pre-answer
+  error, useful reasoning quality, and no major degeneration
+
+- correct_but_unreliable:
+  final answer is correct, but the trace is unreliable because of contradiction,
+  severe degeneration, poor verification, or reasoning_invalid_but_finally_correct
+  = yes
+
+- mixed:
+  trace has partial value but is noisy, incomplete, or moderately unreliable
+  without fitting the cleaner categories above
+
+- incorrect_due_to_math:
+  final answer is wrong primarily because of a mathematical or logical mistake
+
+- incorrect_due_to_degeneracy:
+  final answer is wrong primarily because the trace collapses into repetition,
+  restart, truncation, or post-answer drift
+
+Additional requirements:
+
+1. Output valid JSON only.
+2. Do not add markdown fences.
+3. Use exactly the field names listed above.
+4. Keep explanations short but specific.
+5. Do NOT use unicode characters; use ASCII and LaTeX only.
+</pre></span></span></foreignobject></g></g></svg>
