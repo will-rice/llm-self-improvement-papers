@@ -1,0 +1,42 @@
+<svg id="A1.F15.pic1" class="ltx_picture ltx_centering" height="812.5" overflow="visible" version="1.1" viewbox="0 0 620.49 812.5" width="620.49"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,812.5) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 806.6 C 0 809.86 2.64 812.5 5.91 812.5 L 614.58 812.5 C 617.85 812.5 620.49 809.86 620.49 806.6 L 620.49 5.91 C 620.49 2.64 617.85 0 614.58 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FBFBFB;" fill="#FBFBFB" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 788.39 L 618.52 788.39 L 618.52 5.91 C 618.52 3.73 616.76 1.97 614.58 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 796.99)"><foreignobject style="--ltx-fo-width:36.27em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="501.87"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.F15.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.27em;">
+<span id="A1.F15.pic1.1.1" class="ltx_p"><span id="A1.F15.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Case Study: Self-Critique Input</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.47)"><foreignobject style="--ltx-fo-width:41.71em;--ltx-fo-height:54.93em;--ltx-fo-depth:0.19em;font-size:10pt;" height="762.81" overflow="visible" transform="matrix(1 0 0 -1 0 760.12)" width="577.15"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A1.F15.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:41.71em;">
+<span id="A1.F15.pic1.p2" class="ltx_para">
+<span id="A1.F15.pic1.p2.1" class="ltx_p"><span id="A1.F15.pic1.p2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">## Critique-Task ## 
+<br class="ltx_break">Main Question: Are the directors of both films Inter Nos and La Bandera (Film) from the same country? 
+<br class="ltx_break"></span></span>
+<span id="A1.F15.pic1.p2.2" class="ltx_p"><span id="A1.F15.pic1.p2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Below is a list of previously generated subquestions and their intermediate answers, created as part of a multi-step reasoning process to answer the main question.
+Your task is to evaluate whether the information in the current subquestion is necessary and contributes incrementally towards solving the main question.
+<br class="ltx_break"></span></span>
+<span id="A1.F15.pic1.p2.3" class="ltx_p"><span id="A1.F15.pic1.p2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Previously generated subquestions and answers:
+Null 
+<br class="ltx_break"></span></span>
+</span>
+<span id="A1.F15.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A1.F15.pic1.p1.1" class="ltx_p"><span id="A1.F15.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Current subquestion and answer candidate: 
+<br class="ltx_break">Follow up: Who is the director of Inter Nos? 
+<br class="ltx_break">Intermediate answer: According to the references provided, the directors of Inter Nos include President Juan Carlos Martínez. Additionally, Cynthia Vaughn has been named Associate Editor of Inter Nos, and she will edit the publication’s “Independent Voices” section. It is not specified in the references provided who the other directors of Inter Nos are.</span><span id="A1.F15.pic1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span>
+<br class="ltx_break"></span>
+</span>
+<span id="A1.F15.pic1.p3" class="ltx_para">
+<span id="A1.F15.pic1.p3.1" class="ltx_p"><span id="A1.F15.pic1.p3.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Instruction: 
+<br class="ltx_break">- Step 1: Check for Redundancy. Check if the current subquestion or answer repeats information already provided in previous subquestions. If it does, return ’flag = False’ as this information is redundant. 
+<br class="ltx_break">- Step 2: Assess Relevance. If the information is not a duplicate, analyze its relevance to the main question. Determine whether it provides new, relevant information that helps move closer to solving the main question, even if it only provides indirect context or background.Note that information does not need to directly answer the main question to be considered relevant; it can also support understanding or provide necessary context. Mark it as “flag = True. 
+<br class="ltx_break">- Step 3: Based on your analysis, provide a final judgment in the following format: 
+<br class="ltx_break">**Final Judgment**: [flag = True or flag = False] 
+<br class="ltx_break"></span></span>
+<span id="A1.F15.pic1.p3.2" class="ltx_p"><span id="A1.F15.pic1.p3.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Examples: 
+<br class="ltx_break"><span id="A1.F15.pic1.p3.2.1.1" class="ltx_text ltx_font_typewriter">Main Question: “Who lived longer, Muhammad Ali or Alan Turing?” 
+<br class="ltx_break">• Follow up: “How old was Muhammad Ali when he died?” (Flag = True, relevant for lifespan comparison.) 
+<br class="ltx_break">• Follow up: “How old was Alan Turing when he died?” (Flag = True, completes lifespan comparison.) 
+<br class="ltx_break">• Redundant Example: “How old was Muhammad Ali when he passed?” (Flag = False, redundant with earlier subquestion.) 
+<br class="ltx_break"></span></span></span>
+<span id="A1.F15.pic1.p3.3" class="ltx_p"><span id="A1.F15.pic1.p3.3.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Main Question: “Are both the directors of Jaws and Casino Royale from the same country?” 
+<br class="ltx_break">• Follow up: “Who directed Jaws?” (Flag = True, needed for director identification.) 
+<br class="ltx_break">• Follow up: “Where is Steven Spielberg from?” (Flag = True, relevant to nationality check.) 
+<br class="ltx_break">• Irrelevant Example: “What is Steven Spielberg’s favorite genre?” (Flag = False, not relevant to nationality.)<span id="A1.F15.pic1.p3.3.1.1" class="ltx_text ltx_font_serif"> 
+<br class="ltx_break"></span></span></span>
+<span id="A1.F15.pic1.p3.4" class="ltx_p"><span id="A1.F15.pic1.p3.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Reminder: 
+<br class="ltx_break">Use “flag = True” for any subquestion that provides useful information or context toward solving the main question, even if indirectly. Set “flag = False” only if it is redundant or entirely irrelevant.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
