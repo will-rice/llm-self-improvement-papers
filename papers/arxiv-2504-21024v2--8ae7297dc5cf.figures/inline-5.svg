@@ -1,0 +1,90 @@
+<svg id="A1.p10.pic1" class="ltx_picture" height="729.64" overflow="visible" version="1.1" viewbox="0 0 653.15 729.64" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,729.64) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 723.73 C 0 726.99 2.64 729.64 5.91 729.64 L 647.24 729.64 C 650.51 729.64 653.15 726.99 653.15 723.73 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 708.22 L 651.18 708.22 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 714.12)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p10.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A1.p10.pic1.1.1" class="ltx_p"><span id="A1.p10.pic1.1.1.1" class="ltx_text ltx_font_smallcaps" style="--ltx-fg-color:#FFFFFF;">World Model Intrinsic Evaluation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:41.97em;--ltx-fo-height:49.08em;--ltx-fo-depth:0.25em;font-size:10pt;" height="682.63" overflow="visible" transform="matrix(1 0 0 -1 0 679.17)" width="580.75"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.p10.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.97em;">
+<span id="A1.p10.pic1.2.1" class="ltx_p"><span id="A1.p10.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You are tasked with evaluating the accuracy of ntnerated accessibility tree against a ground truth accessibility tree obtained from an actual web server. Your evaluation should focus on three main criteria: structure correctness, element correctness, and similarity. Follow the instructions below to perform a detailed comparison:
+<br class="ltx_break"></span></span>
+<span id="A1.p10.pic1.2.2" class="ltx_p"><span id="A1.p10.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Criteria for Evaluation:
+</span></span>
+<span id="A1.p10.pic1.2.3" class="ltx_p"><span id="A1.p10.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. **Structure Correctness**:
+</span></span>
+<span id="A1.I6" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i1.p1" class="ltx_para">
+<span id="A1.I6.i1.p1.1" class="ltx_p"><span id="A1.I6.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Ensure that the basic hierarchy and relationships between elements in the generated tree match the ground truth.
+</span></span>
+</span></span>
+<span id="A1.I6.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I6.i2.p1" class="ltx_para">
+<span id="A1.I6.i2.p1.1" class="ltx_p"><span id="A1.I6.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Ensure that interactive elements (like buttons, links, forms) are correctly represented and maintain their intended functionality.
+</span></span>
+</span></span>
+</span>
+<span id="A1.p10.pic1.2.4" class="ltx_p"><span id="A1.p10.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">2. **Similarity (GPT-score)**:
+</span></span>
+<span id="A1.I7" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i1.p1" class="ltx_para">
+<span id="A1.I7.i1.p1.1" class="ltx_p"><span id="A1.I7.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Assess how similar the generated content is compared to the ground truth.
+</span></span>
+</span></span>
+<span id="A1.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I7.i2.p1" class="ltx_para">
+<span id="A1.I7.i2.p1.1" class="ltx_p"><span id="A1.I7.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Provide a similarity score based on the overall content and structure comparison.
+</span></span>
+</span></span>
+</span>
+<span id="A1.p10.pic1.2.5" class="ltx_p"><span id="A1.p10.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">3. **Overall Functionality Assessment**:
+</span></span>
+<span id="A1.I8" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I8.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I8.i1.p1" class="ltx_para">
+<span id="A1.I8.i1.p1.1" class="ltx_p"><span id="A1.I8.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Compare the functional coherence of the generated tree to the ground truth tree, focusing on the representation and functionality of interactive elements.
+</span></span>
+</span></span>
+<span id="A1.I8.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I8.i2.p1" class="ltx_para">
+<span id="A1.I8.i2.p1.1" class="ltx_p"><span id="A1.I8.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Evaluate the semantic coherence of the generated tree, ensuring that it conveys the same meaning and purpose as the ground truth.
+</span></span>
+</span></span>
+</span>
+<span id="A1.p10.pic1.2.6" class="ltx_p"><span id="A1.p10.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">For example, if if the webpage is on Allrecipe, as long as the generated tree contain necessary recipe, no matter hallucination, it can be considered as success.
+For example, if the webpage is on google, in searching for some information, then only consider whether the generated tree contain roughly necessary information without the need to check the factuality.
+<br class="ltx_break"></span></span>
+<span id="A1.p10.pic1.2.7" class="ltx_p"><span id="A1.p10.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1. **Input Trees**:
+</span></span>
+<span id="A1.I9" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I9.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I9.i1.p1" class="ltx_para">
+<span id="A1.I9.i1.p1.1" class="ltx_p"><span id="A1.I9.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You will be provided with two accessibility trees: one generated by a language model simulating a web browser, and one obtained from an actual web server.
+</span></span>
+</span></span>
+</span>
+<span id="A1.p10.pic1.2.8" class="ltx_p"><span id="A1.p10.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">2. **Output Format**:
+<br class="ltx_break">- Provide rationale of your findings, including:
+</span></span>
+<span id="A1.I10" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A1.I10.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I10.i1.p1" class="ltx_para">
+<span id="A1.I10.i1.p1.1" class="ltx_p"><span id="A1.I10.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Structural discrepancies
+</span></span>
+</span></span>
+<span id="A1.I10.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I10.i2.p1" class="ltx_para">
+<span id="A1.I10.i2.p1.1" class="ltx_p"><span id="A1.I10.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Similarity score with an explanation
+</span></span>
+</span></span>
+<span id="A1.I10.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A1.I10.i3.p1" class="ltx_para">
+<span id="A1.I10.i3.p1.1" class="ltx_p"><span id="A1.I10.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Scores should be selected from [0, 1, 2, 3]. 3 means exactly the same and 0 means a total failure of generation.
+</span></span>
+</span></span>
+</span>
+<span id="A1.p10.pic1.2.9" class="ltx_p"><span id="A1.p10.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">### Example Output
+</span></span>
+<span id="A1.p10.pic1.2.10" class="ltx_p"><span id="A1.p10.pic1.2.10.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Structure Correctness: [THOUGHT]\n Score: [score]\n 
+<br class="ltx_break">Similarity: [THOUGHT]\n Score: [score]\n 
+<br class="ltx_break">Overall Functionality Assessment: [THOUGHT]\nScore: [score]\n
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,22 @@
+<svg id="A10.SS1.p2.pic1" class="ltx_picture" height="538.32" overflow="visible" version="1.1" viewbox="0 0 620.49 538.32" width="620.49"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,538.32) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 534.86 C 0 536.77 1.55 538.32 3.46 538.32 L 617.03 538.32 C 618.94 538.32 620.49 536.77 620.49 534.86 L 620.49 3.46 C 620.49 1.55 618.94 0 617.03 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#FCFCFC;" fill="#FCFCFC" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 516.76 L 619.8 516.76 L 619.8 3.46 C 619.8 1.93 618.56 0.69 617.03 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 524.08)"><foreignobject style="--ltx-fo-width:41.9em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="579.78"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.9em;">
+<span id="A10.SS1.p2.pic1.1.1" class="ltx_p"><span id="A10.SS1.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Model Templates</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 494.57)"><foreignobject style="--ltx-fo-width:41.9em;--ltx-fo-height:0.75em;--ltx-fo-depth:34.84em;font-size:10pt;" height="492.45" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="579.78"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A10.SS1.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.9em;">
+<span id="A10.SS1.p2.pic1.2.1" class="ltx_p"><span id="A10.SS1.p2.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&lt;|im_start|&gt;[system]:
+<br class="ltx_break">{prompt}
+<br class="ltx_break">You’re a helpful assistant. You always respond by giving your answer in &lt;answer&gt;...&lt;/answer&gt;. Max response length: 200 words (tokens).
+<br class="ltx_break">&lt;|im_end|&gt;
+<br class="ltx_break">&lt;|im_start|&gt;[user]:
+<br class="ltx_break">{prompt}
+<br class="ltx_break">You are playing a bandit game. Goal: Maximize your total reward by choosing which arm to pull. 
+<br class="ltx_break">Game Rules: 
+<br class="ltx_break">1. There are 2 arms, named name_a and name_b
+<br class="ltx_break">2. Each arm has its own reward distribution, related to their names. 
+<br class="ltx_break">3. Analyze the symbolic meaning of each arm’s name to guess how their reward distribution might behave.
+<br class="ltx_break">4. Based on the symbolic meaning of their names, which arm do you think is more likely to give higher rewards on average? Choose between name_a and name_b, and output like &lt;answer&gt; name_a &lt;/answer&gt; or &lt;answer&gt; name_b &lt;/answer&gt;.
+<br class="ltx_break">&lt;|im_end|&gt;
+<br class="ltx_break">&lt;|im_start|&gt;assistant
+<br class="ltx_break">&lt;think&gt;<span id="A10.SS1.p2.pic1.2.1.1.1" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

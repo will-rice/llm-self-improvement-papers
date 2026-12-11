@@ -1,0 +1,22 @@
+<svg id="A1.SS4.p3.pic1" class="ltx_picture" height="418.28" overflow="visible" version="1.1" viewbox="0 0 653.15 418.28" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,418.28) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.51 L 0 412.77 C 0 415.81 2.47 418.28 5.51 418.28 L 647.64 418.28 C 650.68 418.28 653.15 415.81 653.15 412.77 L 653.15 5.51 C 653.15 2.47 650.68 0 647.64 0 L 5.51 0 C 2.47 0 0 2.47 0 5.51 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 5.51 L 1.57 412.77 C 1.57 414.94 3.34 416.71 5.51 416.71 L 647.64 416.71 C 649.81 416.71 651.57 414.94 651.57 412.77 L 651.57 5.51 C 651.57 3.34 649.81 1.57 647.64 1.57 L 5.51 1.57 C 3.34 1.57 1.57 3.34 1.57 5.51 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.81 9.45)"><foreignobject style="--ltx-fo-width:45.5em;--ltx-fo-height:28.86em;--ltx-fo-depth:0em;font-size:10pt;" height="399.39" overflow="visible" transform="matrix(1 0 0 -1 0 399.39)" width="629.59"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS4.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.5em;">
+<span id="A1.SS4.p3.pic1.1.1" class="ltx_p"><span id="A1.SS4.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Claim<span id="A1.SS4.p3.pic1.1.1.1.1" class="ltx_text ltx_font_medium">: Ben Karlin wrote the 2013 episode of the TV show, Netflix, that was directed by the actor who played Kevin Arnold in “The Wonder Years”
+<br class="ltx_break"></span>Label<span id="A1.SS4.p3.pic1.1.1.1.2" class="ltx_text ltx_font_medium">: Refuted
+<br class="ltx_break">
+<br class="ltx_break"></span>Model Output<span id="A1.SS4.p3.pic1.1.1.1.3" class="ltx_text ltx_font_medium">:
+<br class="ltx_break">C1: Ben Karlin wrote the 2013 episode of the TV show, Netflix.
+<br class="ltx_break">Entity Resolution: TV show -&gt; Modern Family (from E1)
+<br class="ltx_break">Resolution Verification: E1 confirms ’ClosetCon ’13’ aired in 2013, and E1 also confirms Ben Karlin wrote it.
+<br class="ltx_break">Verification: E1 supports that Ben Karlin wrote the 2013 episode, but it’s clear that the TV show is Modern Family, not Netflix.
+<br class="ltx_break">Status: Refuted.</span></span></span>
+<span id="A1.SS4.p3.pic1.1.2" class="ltx_p"><span id="A1.SS4.p3.pic1.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">C2: The actor who played Kevin Arnold in T̈he Wonder Yearsd̈irected the 2013 episode.
+<br class="ltx_break">Entity Resolution: Actor -&gt; Fred Savage (from E2)
+<br class="ltx_break">Resolution Verification: E2 confirms Fred Savage played Kevin Arnold in “The Wonder Years”.
+<br class="ltx_break">Verification: E2 supports that Fred Savage played Kevin Arnold, but it’s clear that he directed the episode in 2013, not that he played Kevin Arnold in 2013.
+<br class="ltx_break">Status: Refuted.</span></span>
+<span id="A1.SS4.p3.pic1.1.3" class="ltx_p"><span id="A1.SS4.p3.pic1.1.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">C3: The TV show was Netflix.
+<br class="ltx_break">Entity Resolution: TV show -&gt; Modern Family (from E1)
+<br class="ltx_break">Resolution Verification: E1 confirms ’ClosetCon ’13’ aired on Modern Family, not Netflix.
+<br class="ltx_break">Verification: E1 refutes that the TV show was Netflix.
+<br class="ltx_break">Status: Refuted.</span></span>
+</span></span></span></foreignobject></g></g></svg>
