@@ -1,0 +1,130 @@
+<svg id="A0.T9.p1.pic1" class="ltx_picture" height="751.17" overflow="visible" version="1.1" viewbox="0 0 453.51 751.17" width="453.51"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,751.17) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 745.27 C 0 748.53 2.64 751.17 5.91 751.17 L 447.6 751.17 C 450.86 751.17 453.51 748.53 453.51 745.27 L 453.51 5.91 C 453.51 2.64 450.86 0 447.6 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 745.27 C 1.97 747.44 3.73 749.2 5.91 749.2 L 447.6 749.2 C 449.78 749.2 451.54 747.44 451.54 745.27 L 451.54 5.91 C 451.54 3.73 449.78 1.97 447.6 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 372.13)"><foreignobject style="--ltx-fo-width:29.36em;--ltx-fo-height:26.4em;--ltx-fo-depth:25.9em;font-size:10pt;" class="ltx_minipage" height="723.62" overflow="visible" transform="matrix(1 0 0 -1 0 365.27)" width="29.65em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<table id="A0.T9.p1.pic1.1" class="ltx_tabular ltx_centering ltx_align_middle">
+<tbody class="ltx_tbody">
+<tr id="A0.T9.p1.pic1.1.1" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.1.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.1.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.1.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.2" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.2.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.2.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.2.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Solve a question answering task with interleaving Thought, Action, Observation steps. Thought can reason about the current situation, and Action can be three types:</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.3" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.3.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.3.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.3.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.3.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(1) Search[entity], which searches the exact entity on Wikipedia and returns the first paragraph if it exists. If not, it will return some similar entities to search.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.4" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.4.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.4.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.4.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(2) Lookup[keyword], which returns the next sentence containing keyword in the last passage successfully found by Search.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.5" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.5.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.5.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.5.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(3) Finish[answer], which returns the answer and finishes the task.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.6" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.6.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.6.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.6.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You may take as many steps as necessary.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.7" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.7.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_t">
+<span id="A0.T9.p1.pic1.1.7.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.7.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.7.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#00B300;">{In-context examples}</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.8" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.8.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.8.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.8.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.8.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: What is the elevation range for the area that the eastern sector of the Colorado orogeny extends into?</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.9" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.9.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.9.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.9.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.9.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Thought 1: I need to search Colorado orogeny, find the area that the eastern sector of the Colorado orogeny extends into, then find the elevation range of the area.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.10" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.10.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.10.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.10.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.10.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Action 1: Search[Colorado orogeny]</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.11" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.11.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.11.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.11.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.11.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Observation 1: The Colorado orogeny was an episode of mountain building (an orogeny) in Colorado and surrounding areas.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.12" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.12.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.12.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.12.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.12.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Thought 2: It does not mention the eastern sector. So I need to look up eastern sector.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.13" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.13.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.13.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.13.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.13.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Action 2: Lookup[eastern sector]</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.14" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.14.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.14.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.14.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.14.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Observation 2: (Result 1 / 1) The eastern sector extends into the High Plains and is called the Central Plains orogeny.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.15" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.15.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.15.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.15.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.15.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Thought 3: The eastern sector of Colorado orogeny extends into the High Plains. So I need to search High Plains and find its elevation range.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.16" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.16.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.16.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.16.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.16.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Action 3: Search[High Plains]</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.17" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.17.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.17.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.17.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.17.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Observation 3: High Plains refers to one of two distinct land regions:</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.18" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.18.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.18.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.18.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.18.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Thought 4: I need to instead search High Plains (United States).</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.19" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.19.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.19.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.19.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.19.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Action 4: Search[High Plains (United States)]</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.20" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.20.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.20.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.20.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.20.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Observation 4: The High Plains are a subregion of the Great Plains. From east to west, the High Plains rise in elevation from around 1,800 to 7,000 ft (550 to 2,130 m).[3]</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.21" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.21.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.21.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.21.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.21.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Thought 5: High Plains rise in elevation from around 1,800 to 7,000 ft, so the answer is 1,800 to 7,000 ft.</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.22" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.22.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.22.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.22.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.22.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Action 5: Finish[1,800 to 7,000 ft]</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.23" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.23.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.23.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.23.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.23.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">…</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.24" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.24.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_t">
+<span id="A0.T9.p1.pic1.1.24.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.24.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.24.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User</span></span>
+</span></td></tr>
+<tr id="A0.T9.p1.pic1.1.25" class="ltx_tr">
+<td id="A0.T9.p1.pic1.1.25.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A0.T9.p1.pic1.1.25.1.1" class="ltx_inline-block ltx_align_top" style="width:281.6pt;">
+<span id="A0.T9.p1.pic1.1.25.1.1.1" class="ltx_p"><span id="A0.T9.p1.pic1.1.25.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question: </span><span id="A0.T9.p1.pic1.1.25.1.1.1.2" class="ltx_text" style="--ltx-fg-color:#CC0000;">{Input question}</span></span>
+</span></td></tr>
+</tbody>
+</table></span></span></foreignobject></g></g></svg>

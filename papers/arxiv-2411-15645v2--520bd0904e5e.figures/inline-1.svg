@@ -1,0 +1,31 @@
+<svg id="S1.SS2.p1.pic1" class="ltx_picture" height="353.04" overflow="visible" version="1.1" viewbox="0 0 477.38 353.04" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,353.04) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 347.13 C 0 350.39 2.64 353.04 5.91 353.04 L 471.47 353.04 C 474.73 353.04 477.38 350.39 477.38 347.13 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 328.93 L 475.41 328.93 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 337.52)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S1.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="S1.SS2.p1.pic1.1.1" class="ltx_p"><span id="S1.SS2.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt for Critique and Refinement</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:31.37em;--ltx-fo-height:21.67em;--ltx-fo-depth:0.25em;font-size:10pt;" height="303.34" overflow="visible" transform="matrix(1 0 0 -1 0 299.88)" width="434.07"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S1.SS2.p1.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:31.37em;">
+<span id="S1.SS2.p1.pic1.p4" class="ltx_para">
+<span id="S1.SS2.p1.pic1.p4.1" class="ltx_p"><span id="S1.SS2.p1.pic1.p4.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Provide a detailed and constructive critique to improve the answer. Highlight specific areas that need refinement or correction.<span id="S1.SS2.p1.pic1.p4.1.1.1" class="ltx_text"></span></span></span>
+</span>
+<span id="S1.SS2.p1.pic1.p1" class="ltx_para ltx_noindent">
+<span id="S1.SS2.p1.pic1.p1.1" class="ltx_p"><span id="S1.SS2.p1.pic1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instruction:</span><span id="S1.SS2.p1.pic1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Refine the answer based on the critique. Your refined answer should be a direct and concise solution to the problem.</span></span>
+</span>
+<span id="S1.SS2.p1.pic1.p2" class="ltx_para ltx_noindent">
+<span id="S1.SS2.p1.pic1.p2.1" class="ltx_p"><span id="S1.SS2.p1.pic1.p2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Additional Guidelines:</span></span>
+<span id="S1.I7" class="ltx_itemize">
+<span id="S1.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S1.I7.i1.p1" class="ltx_para">
+<span id="S1.I7.i1.p1.1" class="ltx_p"><span id="S1.I7.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your response should not refer to or discuss the criticisms.</span></span>
+</span></span>
+<span id="S1.I7.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S1.I7.i2.p1" class="ltx_para">
+<span id="S1.I7.i2.p1.1" class="ltx_p"><span id="S1.I7.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Do not repeat the problem statement.</span></span>
+</span></span>
+</span>
+</span>
+<span id="S1.SS2.p1.pic1.p3" class="ltx_para ltx_noindent">
+<span id="S1.SS2.p1.pic1.p3.1" class="ltx_p"><span id="S1.SS2.p1.pic1.p3.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">JSON Response format:</span></span><pre id="S1.SS2.p1.pic1.p3.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{
+    &quot;thought&quot;: &quot;The thought process behind the answer.&quot;,
+    &quot;answer&quot;: &quot;A float representing the answer to the problem.&quot;
+}
+</pre>
+</span></span></span></span></foreignobject></g></g></svg>

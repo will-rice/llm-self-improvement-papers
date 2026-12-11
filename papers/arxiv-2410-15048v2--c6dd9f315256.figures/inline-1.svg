@@ -1,0 +1,105 @@
+<svg id="A3.SS2.p1.pic1" class="ltx_picture" height="863.78" overflow="visible" version="1.1" viewbox="0 0 650 863.78" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,863.78) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 857.87 C 0 861.13 2.64 863.78 5.91 863.78 L 644.09 863.78 C 647.36 863.78 650 861.13 650 857.87 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 839.67 L 648.03 839.67 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 848.26)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A3.SS2.p1.pic1.1.1" class="ltx_p"><span id="A3.SS2.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Feedback Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 17.24)"><foreignobject style="--ltx-fo-width:41.76em;--ltx-fo-height:58.58em;--ltx-fo-depth:0.25em;font-size:10pt;" height="814.09" overflow="visible" transform="matrix(1 0 0 -1 0 810.63)" width="577.84"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.76em;">
+<span id="A3.SS2.p1.pic1.2.1" class="ltx_p"><span id="A3.SS2.p1.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on your own and other agents’ recent actions and results. You are tasked with providing feedback. Analyze the information provided and give constructive feedback.</span></span>
+<span id="A3.SS2.p1.pic1.2.2" class="ltx_p"><span id="A3.SS2.p1.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Current context (User Request, History of agents’ actions): {<span id="A3.SS2.p1.pic1.2.2.1.1" class="ltx_text ltx_font_italic">context</span>}</span></span>
+<span id="A3.SS2.p1.pic1.2.3" class="ltx_p"><span id="A3.SS2.p1.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your Latest Execution: {<span id="A3.SS2.p1.pic1.2.3.1.1" class="ltx_text ltx_font_italic">execution</span>}</span></span>
+<span id="A3.SS2.p1.pic1.2.4" class="ltx_p"><span id="A3.SS2.p1.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your Latest Execution result: {<span id="A3.SS2.p1.pic1.2.4.1.1" class="ltx_text ltx_font_italic">execution_result</span>}</span></span>
+<span id="A3.SS2.p1.pic1.2.5" class="ltx_p"><span id="A3.SS2.p1.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please provide feedback addressing the following points:</span></span>
+<span id="A3.I5" class="ltx_enumerate" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A3.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i1.p1.1" class="ltx_p"><span id="A3.I5.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Self-reflection:</span></span>
+<span id="A3.I5.i1.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I5.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i1.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i1.I1.i1.p1.1" class="ltx_p"><span id="A3.I5.i1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluate the effectiveness of your approach. Was it aligned with the task requirements?</span></span>
+</span></span>
+<span id="A3.I5.i1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i1.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i1.I1.i2.p1.1" class="ltx_p"><span id="A3.I5.i1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify strengths in your execution. What worked well?</span></span>
+</span></span>
+<span id="A3.I5.i1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i1.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i1.I1.i3.p1.1" class="ltx_p"><span id="A3.I5.i1.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Recognize areas for improvement. What could you have done differently?</span></span>
+</span></span>
+<span id="A3.I5.i1.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i1.I1.i4.p1" class="ltx_para">
+<span id="A3.I5.i1.I1.i4.p1.1" class="ltx_p"><span id="A3.I5.i1.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Assess the quality and relevance of your result. Does it contribute significantly to the overall task?</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A3.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A3.I5.i2.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i2.p1.1" class="ltx_p"><span id="A3.I5.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analysis of other agents:</span></span>
+<span id="A3.I5.i2.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I5.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i2.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i2.I1.i1.p1.1" class="ltx_p"><span id="A3.I5.i2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Compare your approach with those of other agents. What unique perspectives or methods did they bring?</span></span>
+</span></span>
+<span id="A3.I5.i2.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i2.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i2.I1.i2.p1.1" class="ltx_p"><span id="A3.I5.i2.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify any synergies or conflicts between your action and those of other agents.</span></span>
+</span></span>
+<span id="A3.I5.i2.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i2.I1.i3.p1" class="ltx_para">
+<span id="A3.I5.i2.I1.i3.p1.1" class="ltx_p"><span id="A3.I5.i2.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evaluate the collective progress towards the task goal. Are all agents contributing effectively?</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A3.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="A3.I5.i3.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i3.p1.1" class="ltx_p"><span id="A3.I5.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Task-oriented reflection:</span></span>
+<span id="A3.I5.i3.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I5.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i3.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i3.I1.i1.p1.1" class="ltx_p"><span id="A3.I5.i3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Consider how well the current approaches align with the overall task objective.</span></span>
+</span></span>
+<span id="A3.I5.i3.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i3.I1.i2.p1" class="ltx_para">
+<span id="A3.I5.i3.I1.i2.p1.1" class="ltx_p"><span id="A3.I5.i3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Suggest any adjustments in strategy or focus that might benefit the group’s performance.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A3.I5.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="A3.I5.i4.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i4.p1.1" class="ltx_p"><span id="A3.I5.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Learning and adaptation:</span></span>
+<span id="A3.I5.i4.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I5.i4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i4.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i4.I1.i1.p1.1" class="ltx_p"><span id="A3.I5.i4.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on this analysis, what key lessons can be drawn for future actions?</span></span>
+</span></span>
+<span id="A3.I5.i4.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i4.I1.i2.p1" class="ltx_para">
+<span id="A3.I5.i4.I1.i2.p1.1" class="ltx_p"><span id="A3.I5.i4.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Propose specific changes or improvements you plan to implement in your next action.</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="A3.I5.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="A3.I5.i5.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i5.p1.1" class="ltx_p"><span id="A3.I5.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Collaboration insights:</span></span>
+<span id="A3.I5.i5.I1" class="ltx_itemize" style="--ltx-enum-leftmargin:12pt;">
+<span id="A3.I5.i5.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i5.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A3.I5.i5.I1.i1.p1.1" class="ltx_p"><span id="A3.I5.i5.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Identify opportunities for better collaboration or task division among agents.</span></span>
+</span></span>
+<span id="A3.I5.i5.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I5.i5.I1.i2.p1" class="ltx_para">
+<span id="A3.I5.i5.I1.i2.p1.1" class="ltx_p"><span id="A3.I5.i5.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Suggest ways to leverage the diverse strengths of different agents more effectively.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="A3.SS2.p1.pic1.2.6" class="ltx_p"><span id="A3.SS2.p1.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Please structure your feedback clearly, addressing each point systematically. Be constructive, specific, and actionable in your analysis and suggestions.</span></span>
+<span id="A3.SS2.p1.pic1.2.7" class="ltx_p"><span id="A3.SS2.p1.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your feedback MUST be in the following JSON format (within 100 words):</span></span><pre id="A3.SS2.p1.pic1.2.8" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+{
+    &quot;self_reflection&quot;: &quot;Your self-reflection here&quot;,
+    &quot;agent_analysis&quot;: &quot;Your analysis of other agents here&quot;,
+    &quot;task_reflection&quot;: &quot;Your task-oriented reflection here&quot;,
+    &quot;learning_adaptation&quot;: &quot;Your learning and adaptation here&quot;,
+    &quot;collaboration_insights&quot;: &quot;Your collaboration insights here&quot;
+}
+</pre>
+</span></span></span></foreignobject></g></g></svg>

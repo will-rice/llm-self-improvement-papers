@@ -1,0 +1,13 @@
+<svg id="S3.F3.pic1" class="ltx_picture ltx_centering" height="260.68" overflow="visible" version="1.1" viewbox="0 0 328.52 260.68" width="328.52"><g transform="translate(0,260.68) matrix(1 0 0 -1 0 0) translate(164.26,0) translate(0,-302.74)"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.8pt"><path style="fill:none" d="M 158.17 562.85 L -158.17 562.85 C -161.23 562.85 -163.71 560.38 -163.71 557.32 L -163.71 308.82 C -163.71 305.76 -161.23 303.29 -158.17 303.29 L 158.17 303.29 C 161.23 303.29 163.71 305.76 163.71 308.82 L 163.71 557.32 C 163.71 560.38 161.23 562.85 158.17 562.85 Z M -163.71 303.29" /></g><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.8pt" transform="matrix(1.0 0.0 0.0 1.0 -159.56 429.96)"><foreignobject style="--ltx-fo-width:24.61em;--ltx-fo-height:10.34em;--ltx-fo-depth:9.84em;font-size:9pt;" height="251.27" overflow="visible" transform="matrix(1 0 0 -1 0 128.75)" width="306.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.F3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_middle" style="width:24.61em;">
+<span id="S3.F3.pic1.1.1" class="ltx_p"><span id="S3.F3.pic1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#0000FF;">Description Prompt</span></span>
+<span id="S3.F3.pic1.1.2" class="ltx_p"><span id="S3.F3.pic1.1.2.1" class="ltx_text" style="font-size:90%;">Explain the high-level functionality of the Verilog module.</span></span>
+<span id="S3.F3.pic1.1.3" class="ltx_p"><span id="S3.F3.pic1.1.3.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Task:
+<br class="ltx_break"></span><span id="S3.F3.pic1.1.3.2" class="ltx_text" style="font-size:90%;">Please analyze it and provide a detailed description of its signals and functionality.
+Use as many high-level concepts that are directly applicable to describe the code,
+but do not include extraneous details that aren’t immediately applicable.
+Speak concisely as if this was a specification for a circuit designer to implement. You should only reply with descriptive natural language and not use any code.</span></span>
+<span id="S3.F3.pic1.1.4" class="ltx_p"><span id="S3.F3.pic1.1.4.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Code:
+<br class="ltx_break"></span><span id="S3.F3.pic1.1.4.2" class="ltx_text" style="font-size:90%;">{code}</span></span>
+<span id="S3.F3.pic1.1.5" class="ltx_p"><span id="S3.F3.pic1.1.5.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Response:</span></span>
+</span></span></span></foreignobject></g></g></svg>
