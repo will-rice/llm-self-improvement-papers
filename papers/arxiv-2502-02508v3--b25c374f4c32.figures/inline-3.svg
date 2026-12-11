@@ -1,0 +1,86 @@
+<svg id="A4.SS1.SSS1.p3.pic1" class="ltx_picture" height="477.75" overflow="visible" version="1.1" viewbox="0 0 477.38 477.75" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,477.75) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#996633;" fill="#996633" fill-opacity="1.0"><path style="stroke:none" d="M 0 10.64 L 0 467.11 C 0 472.99 4.76 477.75 10.64 477.75 L 466.74 477.75 C 472.61 477.75 477.38 472.99 477.38 467.11 L 477.38 10.64 C 477.38 4.76 472.61 0 466.74 0 L 10.64 0 C 4.76 0 0 4.76 0 10.64 Z" /></g><g style="--ltx-fill-color:#F9F2EC;" fill="#F9F2EC" fill-opacity="1.0"><path style="stroke:none" d="M 2.77 10.64 L 2.77 435.44 L 474.61 435.44 L 474.61 10.64 C 474.61 6.29 471.08 2.77 466.74 2.77 L 10.64 2.77 C 6.29 2.77 2.77 6.29 2.77 10.64 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 8.09 444.83)"><foreignobject style="--ltx-fo-width:33.33em;--ltx-fo-height:1.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="28.9" overflow="visible" transform="matrix(1 0 0 -1 0 26.21)" width="461.19"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS1.SSS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.33em;">
+<span id="A4.SS1.SSS1.p3.pic1.1.1" class="ltx_p"><span id="A4.SS1.SSS1.p3.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt Template 1.2.2 — Generator generates continuations for incorrect partial solutions</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 8.09 9.82)"><foreignobject style="--ltx-fo-width:33.33em;--ltx-fo-height:30.38em;--ltx-fo-depth:0.13em;font-size:10pt;" class="ltx_minipage" height="422.03" overflow="visible" transform="matrix(1 0 0 -1 0 420.3)" width="63.49em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS1.SSS1.p3.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:50%;--ltx-fg-color:#000000;">&lt;|im_start|&gt;system
+Your task is to continue writing a solution to a problem. Given a problem, an incorrect partial solution where the last step is
+wrong, along with a revision feedback and a hint for next steps, you should continue the solution using the hint. Do not directly
+copy contents under &quot;## Incorrect partial solution with revision feedback and hint for next steps&quot;. Think step by step using
+English and adhere to the following format.
+
+Step: [Brief explanation and calculations]
+
+Step: [Brief explanation and calculations]
+
+...
+
+**Please do not use other language than English.**
+
+Your solution should conclude with &quot;Therefore, the final answer is: \(\boxed{answer}\)&quot;, where [answer] is the final number or
+expression that solves the problem. All steps in the solutions should be brief and always start with &quot;Step:&quot; and end with two
+line breaks. Each subsequent step should not explicitly refer to previous steps, and the steps should constitute a coherent
+progression towards the final answer.&lt;|im_end|&gt;
+&lt;|im_start|&gt;user
+## Problem
+Devanti wears her hair in various styles. A sleek bun is tied in top of the head, a half on the other with a long extension hanging
+down to the shoulders. To prepare for his next photo shoot, Devanti decides to ward off a few days of the daily grays until it
+reaches there full potential. Research shows that one-fourth of the gray hairs are deposited on the first day, and the second day
+is when half the remaining hair has disappeared,  leaving Devanti with 15 gray hairs on her full head. Calculate the total number
+of the gray hairs that Devanti was able to tadpoles from her hair.
+
+## Incorrect partial solution with revision feedback and hint for next steps
+
+Step: Let \( x \) be the total number of gray hairs Devanti had initially.
+
+Step: On the first day, one-fourth of the gray hairs are deposited on the head. Therefore, the number of gray hairs remaining
+after the first day is:
+\[
+x - \frac{1}{4}x = \frac{3}{4}x
+\]
+Wait. I subtracted one-fourth of x instead of adding it, but gray hairs are deposited (added) on the first day. Alternatively,
+I should add one-fourth of x to find the total number of gray hairs after the first day.&lt;|im_end|&gt;
+&lt;|im_start|&gt;assistant
+## Continued solution
+
+Step: Let me correct the first day’s calculation by adding one-fourth of the gray hairs.
+
+\[
+\text{Initial gray hairs} = x
+\]
+\[
+\text{Gray hairs deposited on the first day} = \frac{1}{4}x
+\]
+\[
+\text{Total gray hairs after the first day} = x + \frac{1}{4}x = \frac{5}{4}x
+\]
+
+Step: Then, calculate the number of gray hairs remaining after the second day, where half of them disappear.
+
+\[
+\text{Gray hairs after the second day} = \frac{1}{2} \times \frac{5}{4}x = \frac{5}{8}x
+\]
+
+Step: Next, set up the equation based on the information that 15 gray hairs remain after the second day.
+
+\[
+\frac{5}{8}x = 15
+\]
+
+Step: Finally, let’s solve for \( x \) to find the initial number of gray hairs.
+
+\[
+x = 15 \times \frac{8}{5} = 24
+\]
+
+Therefore, the final answer is: \(\boxed{24}\).&lt;|im_end|&gt;
+&lt;|im_start|&gt;user
+## Problem
+&lt;&lt;&lt;instruction&gt;&gt;&gt;
+
+## Incorrect partial solution with revision feedback and hint for next steps
+
+&lt;&lt;&lt;trajectory&gt;&gt;&gt;&lt;|im_end|&gt;
+&lt;|im_start|&gt;assistant
+## Continued solution
+
+Step:
+</pre></span></span></foreignobject></g></g></svg>
