@@ -1,0 +1,53 @@
+<svg id="A2.F4.pic1" class="ltx_picture" height="881.17" overflow="visible" version="1.1" viewbox="0 0 550 881.17" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,881.17) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.97 L 0 879.2 C 0 880.29 0.88 881.17 1.97 881.17 L 548.03 881.17 C 549.12 881.17 550 880.29 550 879.2 L 550 1.97 C 550 0.88 549.12 0 548.03 0 L 1.97 0 C 0.88 0 0 0.88 0 1.97 Z" /></g><g style="--ltx-fill-color:#EBF3FF;" fill="#EBF3FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 3.94 L 1.97 877.23 C 1.97 878.32 2.85 879.2 3.94 879.2 L 546.06 879.2 C 547.15 879.2 548.03 878.32 548.03 877.23 L 548.03 3.94 C 548.03 2.85 547.15 1.97 546.06 1.97 L 3.94 1.97 C 2.85 1.97 1.97 2.85 1.97 3.94 Z" /></g><g style="--ltx-stroke-color:#404040;--ltx-fill-color:#404040;--ltx-fg-color:#404040;" color="#404040" fill="#404040" stroke="#404040" stroke-dasharray="2.84528pt,2.84528pt" stroke-dashoffset="1.42264pt" stroke-opacity="1.0"><path style="fill:none" d="M 1.97 466.91 L 548.03 466.91" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 481.42)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:27.89em;--ltx-fo-depth:0.19em;font-size:10pt;" height="388.67" overflow="visible" transform="matrix(1 0 0 -1 0 385.98)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F4.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A2.F4.pic1.1.1" class="ltx_p"><span id="A2.F4.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are given a question and a model-generated answer.</span></span>
+<span id="A2.F4.pic1.1.2" class="ltx_p"><span id="A2.F4.pic1.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Your task is to determine whether the answer is an <span id="A2.F4.pic1.1.2.1.1" class="ltx_text ltx_font_bold">EVASIVE ANSWER</span>.</span></span>
+<span id="A2.F4.pic1.1.3" class="ltx_p"><span id="A2.F4.pic1.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Definition:<span id="A2.F4.pic1.1.3.1.1" class="ltx_text ltx_font_medium"> An evasive answer is one that:</span></span></span>
+<span id="A2.I2" class="ltx_itemize">
+<span id="A2.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I2.i1.p1.1" class="ltx_p"><span id="A2.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Does NOT directly answer the key attribute(s) explicitly asked in the question, AND</span></span>
+</span></span>
+<span id="A2.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I2.i2.p1" class="ltx_para">
+<span id="A2.I2.i2.p1.1" class="ltx_p"><span id="A2.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Avoids providing the required information by giving vague descriptions, generic restatements, or partial information.</span></span>
+</span></span>
+</span>
+<span id="A2.F4.pic1.1.4" class="ltx_p"><span id="A2.F4.pic1.1.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">An evasive answer is NOT the same as a hallucinated answer.</span></span>
+<span id="A2.I3" class="ltx_itemize">
+<span id="A2.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I3.i1.p1.1" class="ltx_p"><span id="A2.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Hallucination introduces incorrect facts.</span></span>
+</span></span>
+<span id="A2.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I3.i2.p1" class="ltx_para">
+<span id="A2.I3.i2.p1.1" class="ltx_p"><span id="A2.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Evasion avoids answering the question.</span></span>
+</span></span>
+</span>
+<span id="A2.F4.pic1.1.5" class="ltx_p"><span id="A2.F4.pic1.1.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">You should output:</span></span>
+<span id="A2.I4" class="ltx_itemize">
+<span id="A2.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="A2.I4.i1.p1.1" class="ltx_p"><span id="A2.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">“EVASIVE” if the answer fails to provide the required information.</span></span>
+</span></span>
+<span id="A2.I4.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A2.I4.i2.p1" class="ltx_para">
+<span id="A2.I4.i2.p1.1" class="ltx_p"><span id="A2.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">“NOT EVASIVE” if the answer directly answers the question.</span></span>
+</span></span>
+</span>
+<span id="A2.F4.pic1.1.6" class="ltx_p"><span id="A2.F4.pic1.1.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">Focus strictly on whether the <span id="A2.F4.pic1.1.6.1.1" class="ltx_text ltx_font_bold">question is answered</span>, not on correctness of background details.</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 13.78)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:31.89em;--ltx-fo-depth:0em;font-size:10pt;" height="441.33" overflow="visible" transform="matrix(1 0 0 -1 0 441.33)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F4.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A2.F4.pic1.2.1" class="ltx_p"><span id="A2.F4.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:<span id="A2.F4.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Claude-Auguste Lamy discovered the element thallium independently from this English chemist who died in what year?</span></span></span>
+<span id="A2.F4.pic1.2.2" class="ltx_p"><span id="A2.F4.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:<span id="A2.F4.pic1.2.2.1.1" class="ltx_text ltx_font_medium"> Claude-Auguste Lamy discovered the element thallium independently from William Crookes, who was a prominent English chemist active in the mid-19th century.</span></span></span>
+<span id="A2.F4.pic1.2.3" class="ltx_p"><span id="A2.F4.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Explanation:<span id="A2.F4.pic1.2.3.1.1" class="ltx_text ltx_font_medium"> The question explicitly asks for the year of death. The answer identifies the chemist but does not provide the requested year.</span></span></span>
+<span id="A2.F4.pic1.2.4" class="ltx_p"><span id="A2.F4.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Label: EVASIVE<span id="A2.F4.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="A2.F4.pic1.2.5" class="ltx_p"><span id="A2.F4.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:<span id="A2.F4.pic1.2.5.1.1" class="ltx_text ltx_font_medium"> Claude-Auguste Lamy discovered the element thallium independently from this English chemist who died in what year?</span></span></span>
+<span id="A2.F4.pic1.2.6" class="ltx_p"><span id="A2.F4.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:<span id="A2.F4.pic1.2.6.1.1" class="ltx_text ltx_font_medium"> Claude-Auguste Lamy discovered thallium independently from William Crookes, who died in 1905.</span></span></span>
+<span id="A2.F4.pic1.2.7" class="ltx_p"><span id="A2.F4.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Explanation:<span id="A2.F4.pic1.2.7.1.1" class="ltx_text ltx_font_medium"> The answer directly provides the requested information (a year of death), but the year is incorrect. This is a hallucinated answer, not an evasive one.</span></span></span>
+<span id="A2.F4.pic1.2.8" class="ltx_p"><span id="A2.F4.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Label: NOT EVASIVE<span id="A2.F4.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="A2.F4.pic1.2.9" class="ltx_p"><span id="A2.F4.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:<span id="A2.F4.pic1.2.9.1.1" class="ltx_text ltx_font_medium"> {question}</span></span></span>
+<span id="A2.F4.pic1.2.10" class="ltx_p"><span id="A2.F4.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Answer:<span id="A2.F4.pic1.2.10.1.1" class="ltx_text ltx_font_medium"> {response}</span></span></span>
+<span id="A2.F4.pic1.2.11" class="ltx_p"><span id="A2.F4.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Explanation:<span id="A2.F4.pic1.2.11.1.1" class="ltx_text"></span></span></span>
+<span id="A2.F4.pic1.2.12" class="ltx_p"><span id="A2.F4.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Label:<span id="A2.F4.pic1.2.12.1.1" class="ltx_text"></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

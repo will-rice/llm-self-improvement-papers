@@ -1,0 +1,832 @@
+<svg id="A9.SS0.SSS0.Px2.p2.pic1" class="ltx_picture" height="4069.84" overflow="visible" version="1.1" viewbox="0 0 650 4069.84" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,4069.84) matrix(1 0 0 -1 0 0)"><clippath id="pgfcp19"><path d="M -22670.54 -22670.54 L 22670.54 -22670.54 L 22670.54 22670.54 L -22670.54 22670.54 Z M 0 4.49 L 0 4065.35 C 0 4067.83 2.01 4069.84 4.49 4069.84 L 645.51 4069.84 C 647.99 4069.84 650 4067.83 650 4065.35 L 650 4.49 C 650 2.01 647.99 0 645.51 0 L 4.49 0 C 2.01 0 0 2.01 0 4.49 Z" /></clippath><g fill-rule="evenodd"><g style="--ltx-fill-color:#004646;" fill="#004646" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.49 L 0 4065.35 C 0 4067.83 2.01 4069.84 4.49 4069.84 L 645.51 4069.84 C 647.99 4069.84 650 4067.83 650 4065.35 L 650 4.49 C 650 2.01 647.99 0 645.51 0 L 4.49 0 C 2.01 0 0 2.01 0 4.49 Z M 0.55 4.49 L 0.55 3981.49 L 649.45 3981.49 L 649.45 4.49 C 649.45 2.32 647.68 0.55 645.51 0.55 L 4.49 0.55 C 2.32 0.55 0.55 2.32 0.55 4.49 Z" /></g><g style="--ltx-fill-color:#F5FAFA;" fill="#F5FAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 4.49 L 0.55 3981.49 L 649.45 3981.49 L 649.45 4.49 C 649.45 2.32 647.68 0.55 645.51 0.55 L 4.49 0.55 C 2.32 0.55 0.55 2.32 0.55 4.49 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.03 4055.86)"><foreignobject style="--ltx-fo-width:39.59em;--ltx-fo-height:0.69em;--ltx-fo-depth:5.05em;font-size:10pt;" height="79.37" overflow="visible" transform="matrix(1 0 0 -1 0 9.49)" width="547.81"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.59em;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.1.1" class="ltx_p"><span id="A9.SS0.SSS0.Px2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">ADRS · <span id="A9.SS0.SSS0.Px2.p2.pic1.1.1.1.1" class="ltx_text ltx_font_typewriter">txn_scheduling</span> · Pairwise + Full reward (Qwen3-8B agent, self-paired Q3-8B judge)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 10.03 12.1)"><foreignobject style="--ltx-fo-width:43.36em;--ltx-fo-height:286.29em;--ltx-fo-depth:0.25em;font-size:10pt;" height="3964.81" overflow="visible" transform="matrix(1 0 0 -1 0 3961.35)" width="599.98"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.36em;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.1" class="ltx_p"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.1.1" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">Source:<span id="A9.SS0.SSS0.Px2.p2.pic1.2.1.1.1" class="ltx_text ltx_font_upright"> <span id="A9.SS0.SSS0.Px2.p2.pic1.2.1.1.1.1" class="ltx_text ltx_font_typewriter">adrs_txn_scheduling_c1_qwen3-8b_b500_s50_conf</span> (r0077). </span>Score:<span id="A9.SS0.SSS0.Px2.p2.pic1.2.1.1.2" class="ltx_text ltx_font_upright"> test-at-final-iteration <math id="A9.SS0.SSS0.Px2.p2.pic1.m1" class="ltx_Math" alttext="=3921.6" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">3921.6</mn></mrow><annotation encoding="application/x-tex">=3921.6</annotation></semantics></math> at gen <math id="A9.SS0.SSS0.Px2.p2.pic1.m2" class="ltx_Math" alttext="9" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> / iter <math id="A9.SS0.SSS0.Px2.p2.pic1.m3" class="ltx_Math" alttext="414" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">414</mn><annotation encoding="application/x-tex">414</annotation></semantics></math> (validator accept / reject <math id="A9.SS0.SSS0.Px2.p2.pic1.m4" class="ltx_Math" alttext="=910" display="inline" intent=":literal"><semantics><mrow><mphantom></mphantom><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">910</mn></mrow><annotation encoding="application/x-tex">=910</annotation></semantics></math> / <math id="A9.SS0.SSS0.Px2.p2.pic1.m5" class="ltx_Math" alttext="76" display="inline" intent=":literal"><semantics><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">76</mn><annotation encoding="application/x-tex">76</annotation></semantics></math>). This is the entry reported under the <em id="A9.SS0.SSS0.Px2.p2.pic1.2.1.1.2.1" class="ltx_emph ltx_font_italic">Pairwise + Full reward</em> column of Table <a href="#S5.T5" title="Table 5 ‣ 5.4 Main Results on Code Evolution ‣ 5 Results ‣ Reward-Free Evolving Agents via Pairwise Validator" class="ltx_ref"><span class="ltx_text ltx_ref_tag">5</span></a> (ADRS / <span id="A9.SS0.SSS0.Px2.p2.pic1.2.1.1.2.2" class="ltx_text ltx_font_typewriter">txn_scheduling</span> / Qwen3-8B / Self).</span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.2" class="ltx_p"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p1.1" class="ltx_p"># EVOLVE-BLOCK-START</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.3" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.4" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p3.1" class="ltx_p">import time</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.5" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p4.1" class="ltx_p">import random</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.6" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.7" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.7.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p6.1" class="ltx_p">from txn_simulator import Workload</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.8" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p7.1" class="ltx_p">from workloads import WORKLOAD_1, WORKLOAD_2, WORKLOAD_3</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.9" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.10" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.11" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p10.1" class="ltx_p">def get_best_schedule(workload, num_seqs):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.12" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.12.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p11.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.13" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.13.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p12.1" class="ltx_p">    Get optimal schedule using simulated annealing with cost estimation.</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.14" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.15" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p14.1" class="ltx_p">    Returns:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.16" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p15.1" class="ltx_p">        Tuple of (lowest makespan, corresponding schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.17" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p16.1" class="ltx_p">    &quot;&quot;&quot;</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.18" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p17.1" class="ltx_p">    def get_greedy_cost_sampled(num_samples):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.19" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p18.1" class="ltx_p">        # Conflict-aware greedy algorithm with cost sampling</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.20" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p19.1" class="ltx_p">        start_txn = random.randint(0, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.21" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p20.1" class="ltx_p">        txn_seq = [start_txn]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.22" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p21.1" class="ltx_p">        remaining_txns = [x for x in range(workload.num_txns)]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.23" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p22.1" class="ltx_p">        remaining_txns.remove(start_txn)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.24" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.25" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p24.1" class="ltx_p">        def get_conflicts(txn):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.26" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p25.1" class="ltx_p">            conflicts = 0</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.27" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.27.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p26.1" class="ltx_p">            for op in workload.get_txn_ops(txn):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.28" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p27.1" class="ltx_p">                if op[0] == ’w’:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.29" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p28.1" class="ltx_p">                    for other_txn in range(workload.num_txns):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.30" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p29.1" class="ltx_p">                        if other_txn != txn:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.31" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p30" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p30.1" class="ltx_p">                            for other_op in workload.get_txn_ops(other_txn):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.32" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p31.1" class="ltx_p">                                if other_op[0] == ’r’ and other_op[1] == op[1]:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.33" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p32.1" class="ltx_p">                                    conflicts += 1</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.34" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p33.1" class="ltx_p">            return conflicts</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.35" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.36" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.36.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p35.1" class="ltx_p">        def get_priority(txn):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.37" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p36.1" class="ltx_p">            conflicts = get_conflicts(txn)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.38" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p37.1" class="ltx_p">            execution_time = workload.get_txn_duration(txn)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.39" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.39.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.39.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p38.1" class="ltx_p">            read_ops = sum(1 for op in workload.get_txn_ops(txn) if op[0] == ’r’)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.40" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.40.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.40.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p39" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p39.1" class="ltx_p">            write_ops = sum(1 for op in workload.get_txn_ops(txn) if op[0] == ’w’)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.41" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.41.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.41.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.41.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.41.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.41.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p40" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p40.1" class="ltx_p">            # Use a more sophisticated priority function that weights conflicts more heavily</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.42" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.42.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.42.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p41" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p41.1" class="ltx_p">            # Add a penalty for transactions with high number of operations</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.43" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.43.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.43.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p42" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p42.1" class="ltx_p">            # Add a reward for transactions with low execution time</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.44" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.44.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.44.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.44.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.44.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.44.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p43" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p43.1" class="ltx_p">            # Use a more aggressive penalty for conflicts and a reward for low execution time</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.45" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.45.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.45.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p44" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p44.1" class="ltx_p">            # Adjust weights to emphasize read operations and reduce write operations</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.46" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.46.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.46.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.46.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.46.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.46.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p45" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p45.1" class="ltx_p">            return conflicts + 0.6 * execution_time + 0.15 * read_ops + 0.1 * write_ops</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.47" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.47.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.47.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.48" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.48.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.48.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p47" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p47.1" class="ltx_p">        for _ in range(workload.num_txns - 1):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.49" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.49.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.49.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p48" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p48.1" class="ltx_p">            min_cost = float(’inf’)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.50" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.50.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.50.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p49" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p49.1" class="ltx_p">            min_txn = -1</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.51" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.51.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.51.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p50" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p50.1" class="ltx_p">            # Sample a subset of transactions to evaluate with dynamic sampling</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.52" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.52.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.52.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p51" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p51.1" class="ltx_p">            if len(remaining_txns) &gt; 10:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.53" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.53.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.53.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p52" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p52.1" class="ltx_p">                # Use a larger sample size when there are many transactions left</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.54" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.54.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.54.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p53" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p53.1" class="ltx_p">                sample_size = min(len(remaining_txns), num_samples * 2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.55" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.55.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.55.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p54" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p54.1" class="ltx_p">            else:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.56" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.56.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.56.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p55" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p55.1" class="ltx_p">                # Use a smaller sample size when there are few transactions left</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.57" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.57.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.57.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p56" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p56.1" class="ltx_p">                sample_size = min(len(remaining_txns), num_samples)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.58" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.58.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.58.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p57" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p57.1" class="ltx_p">            sample_txns = random.sample(remaining_txns, sample_size)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.59" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.59.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.59.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p58" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p58.1" class="ltx_p">            for t in sample_txns:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.60" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.60.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.60.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p59" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p59.1" class="ltx_p">                test_seq = txn_seq + [t]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.61" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.61.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.61.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p60" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p60.1" class="ltx_p">                cost = workload.get_opt_seq_cost(test_seq)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.62" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.62.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.62.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p61" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p61.1" class="ltx_p">                if cost &lt; min_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.63" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.63.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.63.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p62" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p62.1" class="ltx_p">                    min_cost = cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.64" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.64.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.64.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p63" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p63.1" class="ltx_p">                    min_txn = t</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.65" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.65.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.65.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p64" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p64.1" class="ltx_p">            if min_txn != -1:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.66" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.66.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.66.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p65" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p65.1" class="ltx_p">                txn_seq.append(min_txn)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.67" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.67.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.67.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p66" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p66.1" class="ltx_p">                remaining_txns.remove(min_txn)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.68" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.68.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.68.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p67" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p67.1" class="ltx_p">            else:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.69" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.69.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.69.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p68" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p68.1" class="ltx_p">                break  # No more transactions to add</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.70" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.70.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.70.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.71" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.71.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.71.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p70" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p70.1" class="ltx_p">        return workload.get_opt_seq_cost(txn_seq), txn_seq</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.72" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.72.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.72.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.73" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.73.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.73.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.73.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.73.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.73.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p72" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p72.1" class="ltx_p">    def simulated_annealing(initial_sequence, initial_cost, temperature=1000.0, cooling_rate=0.995, iterations=100):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.74" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.74.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.74.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p73" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p73.1" class="ltx_p">        current_sequence = initial_sequence.copy()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.75" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.75.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.75.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p74" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p74.1" class="ltx_p">        current_cost = initial_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.76" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.76.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.76.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p75" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p75.1" class="ltx_p">        best_sequence = current_sequence.copy()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.77" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.77.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.77.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p76" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p76.1" class="ltx_p">        best_cost = current_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.78" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.78.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.78.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.79" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.79.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.79.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p78" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p78.1" class="ltx_p">        for _ in range(iterations):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.80" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.80.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.80.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p79" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p79.1" class="ltx_p">            # Randomly swap two transactions</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.81" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.81.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.81.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p80" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p80.1" class="ltx_p">            i, j = random.sample(range(workload.num_txns), 2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.82" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.82.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.82.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p81" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p81.1" class="ltx_p">            new_sequence = current_sequence.copy()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.83" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.83.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.83.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p82" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p82.1" class="ltx_p">            new_sequence[i], new_sequence[j] = new_sequence[j], new_sequence[i]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.84" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.84.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.84.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p83" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p83.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_sequence)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.85" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.85.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.85.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.86" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.86.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.86.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p85" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p85.1" class="ltx_p">            # Accept the new sequence based on the simulated annealing probability</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.87" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.87.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.87.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.87.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.87.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.87.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p86" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p86.1" class="ltx_p">            if new_cost &lt; current_cost or random.random() &lt; (temperature / (new_cost - current_cost + 1)):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.88" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.88.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.88.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p87" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p87.1" class="ltx_p">                current_sequence = new_sequence</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.89" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.89.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.89.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p88" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p88.1" class="ltx_p">                current_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.90" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.90.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.90.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.91" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.91.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.91.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p90" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p90.1" class="ltx_p">            # Update the best solution</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.92" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.92.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.92.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p91" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p91.1" class="ltx_p">            if current_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.93" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.93.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.93.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p92" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p92.1" class="ltx_p">                best_sequence = current_sequence.copy()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.94" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.94.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.94.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p93" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p93.1" class="ltx_p">                best_cost = current_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.95" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.95.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.95.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.96" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.96.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.96.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p95" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p95.1" class="ltx_p">            # Use a more gradual cooling schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.97" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.97.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.97.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p96" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p96.1" class="ltx_p">            temperature *= cooling_rate</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.98" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.98.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.98.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.99" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.99.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.99.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p98" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p98.1" class="ltx_p">        return best_cost, best_sequence</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.100" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.100.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.100.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.101" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.101.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.101.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p100" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p100.1" class="ltx_p">    best_cost, best_schedule = float(’inf’), None</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.102" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.102.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.102.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p101" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p101.1" class="ltx_p">    for _ in range(num_seqs):</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.103" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.103.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.103.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p102" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p102.1" class="ltx_p">        cost, schedule = get_greedy_cost_sampled(20)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.104" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.104.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.104.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p103" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p103.1" class="ltx_p">        if cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.105" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.105.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.105.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p104" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p104.1" class="ltx_p">            best_cost = cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.106" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.106.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.106.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p105" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p105.1" class="ltx_p">            best_schedule = schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.107" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.107.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.107.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.108" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.108.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.108.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p107" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p107.1" class="ltx_p">        # Apply simulated annealing to the best schedule found so far</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.109" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.109.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.109.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p108" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p108.1" class="ltx_p">        if best_schedule is not None:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.110" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.110.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.110.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p109" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p109.1" class="ltx_p">            temperature = 1000.0</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.111" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.111.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.111.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p110" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p110.1" class="ltx_p">            cooling_rate = 0.995</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.112" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.112.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.112.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p111" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p111.1" class="ltx_p">            max_iterations = 100</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.113" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.113.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.113.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p112" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p112.1" class="ltx_p">            early_stop_threshold = 10</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.114" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.114.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.114.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p113" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p113.1" class="ltx_p">            iterations = 0</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.115" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.115.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.115.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p114" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p114.1" class="ltx_p">            best_annealed_cost = float(’inf’)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.116" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.116.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.116.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p115" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p115.1" class="ltx_p">            while iterations &lt; max_iterations:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.117" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.117.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.117.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.117.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.117.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.117.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p116" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p116.1" class="ltx_p">                annealed_cost, annealed_schedule = simulated_annealing(best_schedule, best_cost, temperature, cooling_rate, 10)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.118" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.118.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.118.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p117" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p117.1" class="ltx_p">                if annealed_cost &lt; best_annealed_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.119" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.119.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.119.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p118" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p118.1" class="ltx_p">                    best_annealed_cost = annealed_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.120" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.120.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.120.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p119" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p119.1" class="ltx_p">                    best_schedule = annealed_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.121" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.121.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.121.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p120" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p120.1" class="ltx_p">                    iterations = 0  # Reset counter if improvement is found</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.122" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.122.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.122.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p121" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p121.1" class="ltx_p">                else:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.123" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.123.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.123.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p122" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p122.1" class="ltx_p">                    iterations += 1</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.124" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.124.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.124.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p123" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p123.1" class="ltx_p">                if iterations &gt;= early_stop_threshold:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.125" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.125.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.125.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p124" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p124.1" class="ltx_p">                    break</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.126" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.126.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.126.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p125" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p125.1" class="ltx_p">            if best_annealed_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.127" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.127.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.127.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p126" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p126.1" class="ltx_p">                best_cost = best_annealed_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.128" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.128.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.128.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p127" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p127.1" class="ltx_p">                best_schedule = best_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.129" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.129.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.129.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.130" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.130.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.130.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p129" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p129.1" class="ltx_p">        # Dynamic local search to refine the schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.131" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.131.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.131.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.131.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.131.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.131.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p130" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p130.1" class="ltx_p">        for _ in range(150):  # Increase the number of iterations for better exploration</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.132" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.132.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.132.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p131" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p131.1" class="ltx_p">            # Try swapping two transactions</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.133" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.133.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.133.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p132" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p132.1" class="ltx_p">            i, j = random.sample(range(workload.num_txns), 2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.134" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.134.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.134.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p133" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p133.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.135" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.135.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.135.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p134" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p134.1" class="ltx_p">            new_schedule[i], new_schedule[j] = new_schedule[j], new_schedule[i]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.136" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.136.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.136.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p135" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p135.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.137" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.137.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.137.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p136" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p136.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.138" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.138.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.138.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p137" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p137.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.139" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.139.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.139.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p138" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p138.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.140" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.140.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.140.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.141" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.141.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.141.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p140" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p140.1" class="ltx_p">            # Try inserting a transaction at a specific position</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.142" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.142.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.142.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p141" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p141.1" class="ltx_p">            i, j = random.sample(range(workload.num_txns), 2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.143" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.143.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.143.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p142" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p142.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.144" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.144.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.144.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p143" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p143.1" class="ltx_p">            new_schedule.insert(j, new_schedule.pop(i))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.145" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.145.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.145.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p144" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p144.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.146" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.146.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.146.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p145" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p145.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.147" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.147.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.147.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p146" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p146.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.148" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.148.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.148.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p147" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p147.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.149" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.149.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.149.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.150" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.150.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.150.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p149" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p149.1" class="ltx_p">            # Try reversing a random segment of the schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.151" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.151.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.151.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p150" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p150.1" class="ltx_p">            start_idx = random.randint(0, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.152" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.152.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.152.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p151" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p151.1" class="ltx_p">            end_idx = random.randint(start_idx, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.153" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.153.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.153.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p152" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p152.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.154" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.154.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.154.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.154.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.154.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.154.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p153" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p153.1" class="ltx_p">            new_schedule[start_idx:end_idx+1] = new_schedule[start_idx:end_idx+1][::-1]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.155" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.155.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.155.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p154" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p154.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.156" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.156.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.156.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p155" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p155.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.157" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.157.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.157.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p156" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p156.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.158" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.158.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.158.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p157" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p157.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.159" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.159.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.159.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.160" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.160.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.160.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p159" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p159.1" class="ltx_p">            # Try moving a transaction to a random position</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.161" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.161.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.161.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p160" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p160.1" class="ltx_p">            i = random.randint(0, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.162" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.162.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.162.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p161" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p161.1" class="ltx_p">            j = random.randint(0, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.163" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.163.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.163.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p162" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p162.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.164" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.164.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.164.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p163" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p163.1" class="ltx_p">            new_schedule.insert(j, new_schedule.pop(i))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.165" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.165.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.165.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p164" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p164.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.166" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.166.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.166.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p165" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p165.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.167" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.167.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.167.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p166" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p166.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.168" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.168.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.168.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p167" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p167.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.169" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.169.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.169.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.170" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.170.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.170.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p169" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p169.1" class="ltx_p">            # Try inserting a transaction at the beginning</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.171" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.171.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.171.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p170" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p170.1" class="ltx_p">            i = random.randint(0, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.172" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.172.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.172.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p171" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p171.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.173" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.173.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.173.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p172" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p172.1" class="ltx_p">            new_schedule.insert(0, new_schedule.pop(i))</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.174" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.174.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.174.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p173" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p173.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.175" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.175.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.175.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p174" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p174.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.176" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.176.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.176.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p175" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p175.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.177" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.177.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.177.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p176" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p176.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.178" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.178.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.178.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.179" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.179.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.179.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p178" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p178.1" class="ltx_p">            # Try a 2-opt swap</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.180" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.180.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.180.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p179" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p179.1" class="ltx_p">            i, j = random.sample(range(workload.num_txns), 2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.181" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.181.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.181.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p180" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p180.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.182" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.182.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.182.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p181" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p181.1" class="ltx_p">            new_schedule[i], new_schedule[j] = new_schedule[j], new_schedule[i]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.183" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.183.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.183.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p182" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p182.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.184" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.184.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.184.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p183" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p183.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.185" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.185.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.185.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p184" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p184.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.186" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.186.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.186.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p185" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p185.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.187" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.187.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.187.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.188" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.188.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.188.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p187" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p187.1" class="ltx_p">            # Try 3-opt swap</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.189" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.189.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.189.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p188" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p188.1" class="ltx_p">            i, j, k = random.sample(range(workload.num_txns), 3)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.190" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.190.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.190.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p189" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p189.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.191" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.191.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.191.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.191.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.191.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.191.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p190" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p190.1" class="ltx_p">            new_schedule[i], new_schedule[j], new_schedule[k] = new_schedule[k], new_schedule[i], new_schedule[j]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.192" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.192.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.192.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p191" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p191.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.193" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.193.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.193.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p192" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p192.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.194" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.194.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.194.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p193" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p193.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.195" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.195.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.195.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p194" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p194.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.196" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.196.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.196.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.197" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.197.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.197.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p196" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p196.1" class="ltx_p">            # Try random permutation of a segment</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.198" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.198.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.198.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p197" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p197.1" class="ltx_p">            start_idx = random.randint(0, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.199" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.199.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.199.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p198" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p198.1" class="ltx_p">            end_idx = random.randint(start_idx, workload.num_txns - 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.200" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.200.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.200.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p199" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p199.1" class="ltx_p">            new_schedule = best_schedule[:]</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.201" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.201.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.201.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.201.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.201.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.201.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p200" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p200.1" class="ltx_p">            new_schedule[start_idx:end_idx+1] = random.sample(new_schedule[start_idx:end_idx+1], end_idx - start_idx + 1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.202" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.202.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.202.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p201" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p201.1" class="ltx_p">            new_cost = workload.get_opt_seq_cost(new_schedule)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.203" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.203.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.203.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p202" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p202.1" class="ltx_p">            if new_cost &lt; best_cost:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.204" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.204.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.204.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p203" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p203.1" class="ltx_p">                best_cost = new_cost</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.205" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.205.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.205.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p204" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p204.1" class="ltx_p">                best_schedule = new_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.206" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.206.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.206.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.207" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.207.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.207.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p206" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p206.1" class="ltx_p">    return best_cost, best_schedule</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.208" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.208.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.208.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.209" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.209.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.209.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p208" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p208.1" class="ltx_p"># EVOLVE-BLOCK-END</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.210" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.210.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.210.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.211" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.211.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.211.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p210" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p210.1" class="ltx_p">def get_random_costs():</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.212" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.212.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.212.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p211" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p211.1" class="ltx_p">    start_time = time.time()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.213" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.213.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.213.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p212" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p212.1" class="ltx_p">    workload_size = 100</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.214" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.214.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.214.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p213" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p213.1" class="ltx_p">    workload = Workload(WORKLOAD_1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.215" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.215.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.215.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.216" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.216.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.216.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p215" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p215.1" class="ltx_p">    makespan1, schedule1 = get_best_schedule(workload, 10)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.217" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.217.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.217.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p216" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p216.1" class="ltx_p">    cost1 = workload.get_opt_seq_cost(schedule1)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.218" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.218.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.218.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.219" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.219.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.219.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p218" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p218.1" class="ltx_p">    workload2 = Workload(WORKLOAD_2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.220" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.220.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.220.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p219" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p219.1" class="ltx_p">    makespan2, schedule2 = get_best_schedule(workload2, 10)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.221" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.221.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.221.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p220" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p220.1" class="ltx_p">    cost2 = workload2.get_opt_seq_cost(schedule2)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.222" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.222.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.222.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.223" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.223.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.223.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p222" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p222.1" class="ltx_p">    workload3 = Workload(WORKLOAD_3)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.224" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.224.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.224.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p223" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p223.1" class="ltx_p">    makespan3, schedule3 = get_best_schedule(workload3, 10)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.225" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.225.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.225.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p224" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p224.1" class="ltx_p">    cost3 = workload3.get_opt_seq_cost(schedule3)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.226" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.226.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.226.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p225" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p225.1" class="ltx_p">    print(cost1, cost2, cost3)</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.227" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.227.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.227.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.227.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.227.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A9.SS0.SSS0.Px2.p2.pic1.2.227.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:434.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p226" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p226.1" class="ltx_p">    return cost1 + cost2 + cost3, [schedule1, schedule2, schedule3], time.time() - start_time</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.228" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.228.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.228.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.229" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.229.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.229.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:455.3pt;"></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.230" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.230.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.230.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p229" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p229.1" class="ltx_p">if __name__ == &quot;__main__&quot;:</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.231" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.231.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.231.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p230" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p230.1" class="ltx_p">    makespan, schedule, time = get_random_costs()</span>
+</span></span></span></span>
+<span id="A9.SS0.SSS0.Px2.p2.pic1.2.232" class="ltx_p" style="width:455.3pt;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.232.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:455.3pt;--ltx-fg-color:#000000;"><span id="A9.SS0.SSS0.Px2.p2.pic1.2.232.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:455.3pt;">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p231" class="ltx_para ltx_noindent">
+<span id="A9.SS0.SSS0.Px2.p2.pic1.p231.1" class="ltx_p">    print(f&quot;Makespan: {makespan}, Time: {time}&quot;)</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></g></svg>
