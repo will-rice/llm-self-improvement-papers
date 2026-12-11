@@ -1,0 +1,85 @@
+<svg id="A4.SS6.SSS0.Px2.p3.pic1" class="ltx_picture" height="665.63" overflow="visible" version="1.1" viewbox="0 0 586.77 665.63" width="586.77"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,665.63) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#333333;" fill="#333333" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.08 L 0 663.55 C 0 664.7 0.93 665.63 2.08 665.63 L 584.7 665.63 C 585.84 665.63 586.77 664.7 586.77 663.55 L 586.77 2.08 C 586.77 0.93 585.84 0 584.7 0 L 2.08 0 C 0.93 0 0 0.93 0 2.08 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 2.08 L 0.69 646.76 L 586.08 646.76 L 586.08 2.08 C 586.08 1.31 585.46 0.69 584.7 0.69 L 2.08 0.69 C 1.31 0.69 0.69 1.31 0.69 2.08 Z" /></g><g style="--ltx-fill-color:#333333;" fill="#333333" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 647.45 L 0.69 663.55 C 0.69 664.31 1.31 664.93 2.08 664.93 L 584.7 664.93 C 585.46 664.93 586.08 664.31 586.08 663.55 L 586.08 647.45 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 651.39)"><foreignobject style="--ltx-fo-width:37.04em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="512.53"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:37.04em;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.1.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.1.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">B2. Full and demoted documentation of one tool</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.55 29.46)"><foreignobject style="--ltx-fo-width:40.74em;--ltx-fo-height:43.93em;--ltx-fo-depth:1.39em;font-size:10pt;" height="627.13" overflow="visible" transform="matrix(1 0 0 -1 0 607.84)" width="563.73"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A4.SS6.SSS0.Px2.p3.pic1.2" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:40.74em;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p16" class="ltx_para">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p16.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p16.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">get_transaction_history<span id="A4.SS6.SSS0.Px2.p3.pic1.p16.1.1.1" class="ltx_text ltx_font_serif"> is ranked 27 of 85 for this class, below <math id="A4.SS6.SSS0.Px2.p3.pic1.m1" class="ltx_Math" alttext="K{=}20" display="inline" intent=":literal"><semantics><mrow><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">K</mi><mo style="--ltx-fg-color:#000000;" mathcolor="#000000">=</mo><mn style="--ltx-fg-color:#000000;" mathcolor="#000000">20</mn></mrow><annotation encoding="application/x-tex">K{=}20</annotation></semantics></math>, so it is served with demoted documentation (function </span>_compress<span id="A4.SS6.SSS0.Px2.p3.pic1.p16.1.1.2" class="ltx_text ltx_font_serif"> of the implementation). The name, the parameter names, types and defaults, and the required list are kept; the class introduction and the per-parameter prose are removed; the first sentence of the tool’s own description is kept. The </span>response<span id="A4.SS6.SSS0.Px2.p3.pic1.p16.1.1.3" class="ltx_text ltx_font_serif"> field is unchanged and omitted here.</span></span></span>
+</span>
+<span id="A4.SS6.SSS0.Px2.p3.pic1.2.1" class="ltx_logical-block ltx_minipage ltx_align_top" style="width:197.6pt;">
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p9" class="ltx_para">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p9.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p9.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#666666;">Full documentation (265 tokens)</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p1.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;name&quot;: &quot;get_transaction_history&quot;</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p2.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p2.1.1.1" class="ltx_inline-block ltx_parbox ltx_align_top" style="width:191.6pt;--ltx-bg-color:#FFDEDE;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p2.1.1.1.1" class="ltx_p ltx_align_left"><span id="A4.SS6.SSS0.Px2.p3.pic1.p2.1.1.1.1.1" class="ltx_text ltx_font_typewriter">&quot;description&quot;: &quot;This tool belongs to the trading system, which allows users to trade stocks, manage their account, and view stock information.</span></span>
+</span></span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p3.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p3.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Tool description: Get the transaction history within a specified date range.&quot;</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p4.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p4.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;start_date&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;default&quot;: &quot;None&quot;}</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p5" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p5.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p5.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p5.1.1.1" class="ltx_inline-block ltx_parbox ltx_align_top" style="width:191.6pt;--ltx-bg-color:#FFDEDE;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p5.1.1.1.1" class="ltx_p ltx_align_left"><span id="A4.SS6.SSS0.Px2.p3.pic1.p5.1.1.1.1.1" class="ltx_text ltx_font_typewriter">&quot;description&quot;: &quot;Start date for the history (format: ’YYYY-MM-DD’).&quot;</span></span>
+</span></span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p6.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p6.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;end_date&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;default&quot;: &quot;None&quot;}</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p7.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p7.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p7.1.1.1" class="ltx_inline-block ltx_parbox ltx_align_top" style="width:191.6pt;--ltx-bg-color:#FFDEDE;">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p7.1.1.1.1" class="ltx_p ltx_align_left"><span id="A4.SS6.SSS0.Px2.p3.pic1.p7.1.1.1.1.1" class="ltx_text ltx_font_typewriter">&quot;description&quot;: &quot;End date for the history (format: ’YYYY-MM-DD’). &quot;</span></span>
+</span></span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p8.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p8.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;required&quot;: []</span></span>
+</span>
+                      
+</span>
+<span id="A4.SS6.SSS0.Px2.p3.pic1.2.2" class="ltx_logical-block ltx_minipage ltx_align_top" style="width:197.6pt;">
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p15" class="ltx_para">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p15.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p15.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#666666;">Demoted documentation (202 tokens)</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p10" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p10.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p10.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;name&quot;: &quot;get_transaction_history&quot;</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p11.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p11.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;description&quot;: &quot;Get the transaction history within a specified date range.&quot;</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p12.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p12.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;start_date&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;default&quot;: &quot;None&quot;}</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p13.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p13.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;end_date&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;default&quot;: &quot;None&quot;}</span></span>
+</span>
+                        
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p14.1" class="ltx_p ltx_align_left ltx_parbox ltx_align_top" style="width:197.6pt;"><span id="A4.SS6.SSS0.Px2.p3.pic1.p14.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">&quot;required&quot;: []</span></span>
+</span>
+                      
+</span>
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p17" class="ltx_para">
+<span id="A4.SS6.SSS0.Px2.p3.pic1.p17.1" class="ltx_p"><span id="A4.SS6.SSS0.Px2.p3.pic1.p17.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Token counts are of this tool’s JSON definition under the Qwen3-4B tokenizer; they are not the cost of a request.</span></span>
+</span></span></span></span></foreignobject></g></g></svg>
