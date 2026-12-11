@@ -1,0 +1,62 @@
+<svg id="A4.SS3.p1.pic1" class="ltx_picture" height="1002.47" overflow="visible" version="1.1" viewbox="0 0 477.38 1002.47" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1002.47) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#9999FF;" fill="#9999FF" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.57 L 0 993.9 C 0 998.63 3.84 1002.47 8.57 1002.47 L 468.81 1002.47 C 473.54 1002.47 477.38 998.63 477.38 993.9 L 477.38 8.57 C 477.38 3.84 473.54 0 468.81 0 L 8.57 0 C 3.84 0 0 3.84 0 8.57 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 8.57 L 0.69 980.91 L 476.68 980.91 L 476.68 8.57 C 476.68 4.22 473.16 0.69 468.81 0.69 L 8.57 0.69 C 4.22 0.69 0.69 4.22 0.69 8.57 Z" /></g><g style="--ltx-fill-color:#D9D9FF;" fill="#D9D9FF" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 981.6 L 0.69 993.9 C 0.69 998.25 4.22 1001.78 8.57 1001.78 L 468.81 1001.78 C 473.16 1001.78 476.68 998.25 476.68 993.9 L 476.68 981.6 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 988.23)"><foreignobject style="--ltx-fo-width:31.56em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="436.7"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.56em;">
+<span id="A4.SS3.p1.pic1.1.1" class="ltx_p"><span id="A4.SS3.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">8-shot examples used in GSM8k and SVAMP</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 15.19)"><foreignobject style="--ltx-fo-width:31.56em;--ltx-fo-height:68.94em;--ltx-fo-depth:0.19em;font-size:10pt;" height="956.61" overflow="visible" transform="matrix(1 0 0 -1 0 953.92)" width="436.7"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS3.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.56em;">
+<span id="A4.SS3.p1.pic1.2.1" class="ltx_p"><span id="A4.SS3.p1.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#0000FF;">Few-shot examples are from <span id="A4.SS3.p1.pic1.2.1.1.1" class="ltx_text ltx_font_typewriter">FEWSHOT-SOURCES[&quot;STD:GSM8k&quot;]</span> of <a href="https://github.com/allenai/olmes/blob/main/oe_eval/tasks/fewshot_sources.py" title class="ltx_ref ltx_href">the OLMES repository</a>.<span id="A4.SS3.p1.pic1.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 
+<br class="ltx_break">
+<br class="ltx_break">FEWSHOT SOURCES = [ 
+<br class="ltx_break">{
+”question”: ”There are 15 trees in the grove. Grove workers will plant trees in the grove today. After they are done, there will be 21 trees. How many trees did the grove workers plant today?”,
+”answer”: ”There are 15 trees originally. Then there were 21 trees after some more were planted. So there must have been 21 - 15 = 6. So the answer is 6.”,
+”short answer”: ”6”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”If there are 3 cars in the parking lot and 2 more cars arrive, how many cars are in the parking lot?”,
+”answer”: ”There are originally 3 cars. 2 more cars arrive. 3 + 2 = 5. So the answer is 5.”,
+”short answer”: ”5”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”Leah had 32 chocolates and her sister had 42. If they ate 35, how many pieces do they have left in total?”,
+”answer”: ”Originally, Leah had 32 chocolates. Her sister had 42. So in total they had 32 + 42 = 74. After eating 35, they had 74 - 35 = 39. So the answer is 39.”,
+”short answer”: ”39”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?”,
+”answer”: ”Jason started with 20 lollipops. Then he had 12 after giving some to Denny. So he gave Denny 20 - 12 = 8. So the answer is 8.”,
+”short answer”: ”8”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”Shawn has five toys. For Christmas, he got two toys each from his mom and dad. How many toys does he have now?”,
+”answer”: ”Shawn started with 5 toys. If he got 2 toys each from his mom and dad, then that is 4 more toys. 5 + 4 = 9. So the answer is 9.”,
+”short answer”: ”9”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”There were nine computers in the server room. Five more computers were installed each day, from monday to thursday. How many computers are now in the server room?”,
+”answer”: ”There were originally 9 computers. For each of 4 days, 5 more computers were added. So 5 * 4 = 20 computers were added. 9 + 20 is 29. So the answer is 29.”,
+”short answer”: ”29”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”Michael had 58 golf balls. On tuesday, he lost 23 golf balls. On wednesday, he lost 2 more. How many golf balls did he have at the end of wednesday?”,
+”answer”: ”Michael started with 58 golf balls. After losing 23 on tuesday, he had 58 - 23 = 35. After losing 2 more, he had 35 - 2 = 33 golf balls. So the answer is 33.”,
+”short answer”: ”33”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">{
+”question”: ”Olivia has $23. She bought five bagels for $3 each. How much money does she have left?”,
+”answer”: ”Olivia had 23 dollars. 5 bagels for 3 dollars each will be 5 x 3 = 15 dollars. So she has 23 - 15 dollars left. 23 - 15 is 8. So the answer is 8.”,
+”short answer”: ”8”,
+}, 
+<br class="ltx_break">
+<br class="ltx_break">] 
+<br class="ltx_break">
+<br class="ltx_break">examples = [f”Example i+1: ” + f”Question: x[’question’] Answer: x[’answer’] #### x[’short answer’]” for i, x in enumerate(FEWSHOT SOURCES)] 
+<br class="ltx_break">
+<br class="ltx_break"><span id="A4.SS3.p1.pic1.2.1.1.2.1" class="ltx_text ltx_font_bold">User message:</span> You are a helpful math assistant. Solve the following problem step-by-step and give the final answer after ####. + examples</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

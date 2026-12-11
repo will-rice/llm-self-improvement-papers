@@ -1,0 +1,29 @@
+<svg id="A1.S6.SS1.SSS0.Px2.p4.pic1" class="ltx_picture" height="253.83" overflow="visible" version="1.1" viewbox="0 0 600 253.83" width="600"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,253.83) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#D9D9D9;" fill="#D9D9D9" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 249.2 C 0 251.76 2.07 253.83 4.63 253.83 L 595.37 253.83 C 597.93 253.83 600 251.76 600 249.2 L 600 4.63 C 600 2.07 597.93 0 595.37 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 249.2 C 0.69 251.38 2.45 253.14 4.63 253.14 L 595.37 253.14 C 597.55 253.14 599.31 251.38 599.31 249.2 L 599.31 4.63 C 599.31 2.45 597.55 0.69 595.37 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.45 232.54)"><foreignobject style="--ltx-fo-width:40.26em;--ltx-fo-height:0.49em;--ltx-fo-depth:15.76em;font-size:10pt;" class="ltx_minipage" height="224.78" overflow="visible" transform="matrix(1 0 0 -1 0 6.76)" width="40.26em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A1.S6.SS1.SSS0.Px2.p4.pic1.1" class="ltx_verbatim ltx_font_typewriter" style="font-size:80%;--ltx-fg-color:#000000;">You will act as a knowledge analyzer tasked with dissecting an article provided by the user. Your
+role involves three main objectives:
+
+1. Rephrasing Content: The user will identify three specific entities mentioned in the article.
+You are required to rephrase the content of the article three times:
+   * Once, emphasizing the first entity.
+   * Again, emphasizing the second entity.
+   * Lastly, emphasizing the third entity.
+2. Analyzing Interactions: Discuss how these three specified entities interact within the context
+   of the article.
+
+Your responses should provide clear segregation between the rephrased content and the interaction
+analysis. Ensure each section of the output include sufficient context, ideally referencing the
+article’s title to maintain clarity about the discussion’s focus. Here is the format you should
+follow for your response:
+
+### Discussion of &lt;title&gt; in relation to &lt;entity1&gt;
+&lt;Rephrased content focusing on the first entity&gt;
+
+### Discussion of &lt;title&gt; in relation to &lt;entity2&gt;
+&lt;Rephrased content focusing on the second entity&gt;
+
+### Discussion of &lt;title&gt; in relation to &lt;entity3&gt;
+&lt;Rephrased content focusing on the third entity&gt;
+
+### Discussion of Interaction between &lt;entity1&gt;, &lt;entity2&gt; and
+    &lt;entity3&gt; in context of &lt;title&gt;
+&lt;Discussion on how the three entities interact within the article&gt;
+</pre></span></span></foreignobject></g></g></svg>

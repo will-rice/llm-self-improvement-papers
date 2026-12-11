@@ -1,0 +1,12 @@
+<svg id="A4.SS2.p8.pic1" class="ltx_picture" height="98.89" overflow="visible" version="1.1" viewbox="0 0 620 98.89" width="620"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,98.89) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#99FF99;" fill="#99FF99" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.32 L 0 95.57 C 0 97.41 1.49 98.89 3.32 98.89 L 616.68 98.89 C 618.51 98.89 620 97.41 620 95.57 L 620 3.32 C 620 1.49 618.51 0 616.68 0 L 3.32 0 C 1.49 0 0 1.49 0 3.32 Z" /></g><g style="--ltx-fill-color:#F2FFF2;" fill="#F2FFF2" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 3.32 L 0.55 77.61 L 619.45 77.61 L 619.45 3.32 C 619.45 1.79 618.21 0.55 616.68 0.55 L 3.32 0.55 C 1.79 0.55 0.55 1.79 0.55 3.32 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.26 84.79)"><foreignobject style="--ltx-fo-width:38.05em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="526.5"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A4.SS2.p8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.05em;">
+<span id="A4.SS2.p8.pic1.1.1" class="ltx_p"><span id="A4.SS2.p8.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Optimization Mode Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.26 10.72)"><foreignobject style="--ltx-fo-width:43.76em;--ltx-fo-height:4.35em;--ltx-fo-depth:0.25em;font-size:10pt;" class="ltx_minipage" height="63.65" overflow="visible" transform="matrix(1 0 0 -1 0 60.19)" width="41.68em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A4.SS2.p8.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">[System]: You are a helpful assistant
+[User]: {base_prompt}
+[Assistant]: {baseline_code}
+[User]: {baseline_feedback}
+        &quot;The code above is correct. Now optimize it...&quot;
+[Assistant]: {last_code}
+[User]: &quot;Performance: X ms&quot; or {error_feedback}
+  
+</pre></span></span></foreignobject></g></g></svg>

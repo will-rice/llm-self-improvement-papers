@@ -1,0 +1,41 @@
+<svg id="S3.SS3.SSS2.p2.pic1" class="ltx_picture" height="347.36" overflow="visible" version="1.1" viewbox="0 0 650 347.36" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,347.36) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.74 L 0 343.62 C 0 345.69 1.67 347.36 3.74 347.36 L 646.26 347.36 C 648.33 347.36 650 345.69 650 343.62 L 650 3.74 C 650 1.67 648.33 0 646.26 0 L 3.74 0 C 1.67 0 0 1.67 0 3.74 Z" /></g><g style="--ltx-fill-color:#FAFAFA;" fill="#FAFAFA" fill-opacity="1.0"><path style="stroke:none" d="M 0.97 3.74 L 0.97 325.25 L 649.03 325.25 L 649.03 3.74 C 649.03 2.21 647.79 0.97 646.26 0.97 L 3.74 0.97 C 2.21 0.97 0.97 2.21 0.97 3.74 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.21 332.84)"><foreignobject style="--ltx-fo-width:39.19em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="542.28"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS3.SSS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.19em;">
+<span id="S3.SS3.SSS2.p2.pic1.1.1" class="ltx_p"><math id="S3.SS3.SSS2.p2.pic1.m1" class="ltx_Math" alttext="P_{\mathrm{chat}}" display="inline" intent=":literal"><semantics><msub><mi style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">𝑷</mi><mi style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">𝐜𝐡𝐚𝐭</mi></msub><annotation encoding="application/x-tex">P_{\mathrm{chat}}</annotation></semantics></math><span id="S3.SS3.SSS2.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;"> : Dialogue Generation</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.21 32.5)"><foreignobject style="--ltx-fo-width:45.07em;--ltx-fo-height:20.27em;--ltx-fo-depth:1.39em;font-size:10pt;" height="299.81" overflow="visible" transform="matrix(1 0 0 -1 0 280.51)" width="623.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S3.SS3.SSS2.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.07em;">
+<span id="S3.SS3.SSS2.p2.pic1.2.1" class="ltx_p"><span id="S3.SS3.SSS2.p2.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role.<span id="S3.SS3.SSS2.p2.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> Response generator with retrieved skill context.</span></span></span>
+<span id="S3.SS3.SSS2.p2.pic1.2.2" class="ltx_p"><span id="S3.SS3.SSS2.p2.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">System policy.<span id="S3.SS3.SSS2.p2.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="S3.I2" class="ltx_itemize" style="--ltx-enum-leftmargin:1.2em;">
+<span id="S3.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="S3.I2.i1.p1.1" class="ltx_p"><span id="S3.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Behave as a helpful assistant.</span></span>
+</span></span>
+<span id="S3.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="S3.I2.i2.p1.1" class="ltx_p"><span id="S3.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Retrieved skills may be irrelevant.</span></span>
+</span></span>
+<span id="S3.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="S3.I2.i3.p1.1" class="ltx_p"><span id="S3.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use a skill only when it directly matches the user’s current intent.</span></span>
+</span></span>
+<span id="S3.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i4.p1" class="ltx_para ltx_noindent">
+<span id="S3.I2.i4.p1.1" class="ltx_p"><span id="S3.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Otherwise, ignore all retrieved skills and answer normally.</span></span>
+</span></span>
+<span id="S3.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I2.i5.p1" class="ltx_para">
+<span id="S3.I2.i5.p1.1" class="ltx_p"><span id="S3.I2.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Never explicitly mention that such skills were retrieved/injected.</span></span>
+</span></span>
+</span>
+<span id="S3.SS3.SSS2.p2.pic1.2.3" class="ltx_p"><span id="S3.SS3.SSS2.p2.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Injected context template.<span id="S3.SS3.SSS2.p2.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="S3.SS3.SSS2.p2.pic1.2.4" class="ltx_quote">
+<span id="S3.SS3.SSS2.p2.pic1.2.4.1" class="ltx_p"><span id="S3.SS3.SSS2.p2.pic1.2.4.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Retrieved skill list </span>
+<br class="ltx_break"><span id="S3.SS3.SSS2.p2.pic1.2.4.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">Search query: </span><math id="S3.SS3.SSS2.p2.pic1.m2" class="ltx_Math" alttext="\langle q\rangle" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">⟨</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">q</mi><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\langle q\rangle</annotation></semantics></math><span id="S3.SS3.SSS2.p2.pic1.2.4.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> </span>
+<br class="ltx_break"><span id="S3.SS3.SSS2.p2.pic1.2.4.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">For each skill: {name, id, description, tags, triggers, prompt}</span></span>
+</span>
+<span id="S3.SS3.SSS2.p2.pic1.2.5" class="ltx_p"><span id="S3.SS3.SSS2.p2.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">User-side input template.<span id="S3.SS3.SSS2.p2.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S3.SS3.SSS2.p2.pic1.2.6" class="ltx_quote">
+<span id="S3.SS3.SSS2.p2.pic1.2.6.1" class="ltx_p"><span id="S3.SS3.SSS2.p2.pic1.2.6.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Conversation history: </span><math id="S3.SS3.SSS2.p2.pic1.m3" class="ltx_Math" alttext="\langle h\rangle" display="inline" intent=":literal"><semantics><mrow><mo stretchy="false">⟨</mo><mi style="--ltx-fg-color:#000000;" mathcolor="#000000">h</mi><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\langle h\rangle</annotation></semantics></math><span id="S3.SS3.SSS2.p2.pic1.2.6.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span>
+<br class="ltx_break"><span id="S3.SS3.SSS2.p2.pic1.2.6.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">Respond to the latest user message.</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

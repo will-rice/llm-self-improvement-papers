@@ -1,0 +1,138 @@
+<svg id="p6.pic1.p1.pic1" class="ltx_picture" color="#000000" height="1805.62" overflow="visible" version="1.1" viewbox="0 0 616.29 1805.62" width="616.29"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1805.62) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#A9C3DE;" fill="#A9C3DE" fill-opacity="1.0"><path style="stroke:none" d="M 0 6.74 L 0 1798.89 C 0 1802.61 3.02 1805.62 6.74 1805.62 L 609.55 1805.62 C 613.27 1805.62 616.29 1802.61 616.29 1798.89 L 616.29 6.74 C 616.29 3.02 613.27 0 609.55 0 L 6.74 0 C 3.02 0 0 3.02 0 6.74 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 6.74 L 0.83 1783.9 L 615.46 1783.9 L 615.46 6.74 C 615.46 3.47 612.82 0.83 609.55 0.83 L 6.74 0.83 C 3.47 0.83 0.83 3.47 0.83 6.74 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.83 1784.73 L 0.83 1798.89 C 0.83 1802.15 3.47 1804.79 6.74 1804.79 L 609.55 1804.79 C 612.82 1804.79 615.46 1802.15 615.46 1798.89 L 615.46 1784.73 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.52 1791.36)"><foreignobject style="--ltx-fo-width:36.15em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.18" overflow="visible" transform="matrix(1 0 0 -1 0 9.49)" width="500.21"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="p6.pic1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.15em;">
+<span id="p6.pic1.p1.pic1.1.1" class="ltx_p"><span id="p6.pic1.p1.pic1.1.1.1" class="ltx_text ltx_font_bold">Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.52 262.32)"><foreignobject style="--ltx-fo-width:41.57em;--ltx-fo-height:109.11em;--ltx-fo-depth:18.04em;font-size:10pt;" height="1759.47" overflow="visible" transform="matrix(1 0 0 -1 0 1509.79)" width="575.21"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="p6.pic1.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:41.57em;">
+<span id="p6.pic1.p1.pic1.2.1" class="ltx_p"><span id="p6.pic1.p1.pic1.2.1.1" class="ltx_text ltx_font_bold">Role &amp; Objective
+<br class="ltx_break"></span>Generate a Python Selenium script that automates complex web interactions. The script should handle navigation, JavaScript execution, element interaction, alerts, consent dialogs, user input loops, and the extraction of dynamic content after it stabilizes.</span>
+<span id="p6.pic1.p1.pic1.2.2" class="ltx_p"><span id="p6.pic1.p1.pic1.2.2.1" class="ltx_text ltx_font_bold">Constraints &amp; Style</span></span>
+<span id="A0.I11" class="ltx_itemize" style="--ltx-enum-leftmargin:1.8em;">
+<span id="A0.I11.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i1.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i1.p1" class="ltx_para ltx_noindent">
+<span id="A0.I11.i1.p1.1" class="ltx_p">Output complete, runnable Python code snippets with comments to explain key steps, especially for complex logic.</span>
+</span></span>
+<span id="A0.I11.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i2.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i2.p1" class="ltx_para ltx_noindent">
+<span id="A0.I11.i2.p1.1" class="ltx_p">Use clear variable names.</span>
+</span></span>
+<span id="A0.I11.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i3.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i3.p1" class="ltx_para ltx_noindent">
+<span id="A0.I11.i3.p1.1" class="ltx_p">Use explicit waits (<span id="A0.I11.i3.p1.1.1" class="ltx_text ltx_font_typewriter">WebDriverWait</span>) with reasonable timeouts (e.g., 10 seconds) for element presence and clickability.</span>
+</span></span>
+<span id="A0.I11.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i4.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i4.p1" class="ltx_para ltx_noindent">
+<span id="A0.I11.i4.p1.1" class="ltx_p">For dynamic content, implement a stabilization check (e.g., wait for an element’s text to be unchanged for 3 seconds) instead of a fixed wait.</span>
+</span></span>
+<span id="A0.I11.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i5.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i5.p1" class="ltx_para ltx_noindent">
+<span id="A0.I11.i5.p1.1" class="ltx_p">Prefer CSS selectors for element targeting.</span>
+</span></span>
+<span id="A0.I11.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i6.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i6.p1" class="ltx_para ltx_noindent">
+<span id="A0.I11.i6.p1.1" class="ltx_p">Include necessary imports: <span id="A0.I11.i6.p1.1.1" class="ltx_text ltx_font_typewriter">selenium.webdriver</span>, <span id="A0.I11.i6.p1.1.2" class="ltx_text ltx_font_typewriter">By</span>, <span id="A0.I11.i6.p1.1.3" class="ltx_text ltx_font_typewriter">WebDriverWait</span>, <span id="A0.I11.i6.p1.1.4" class="ltx_text ltx_font_typewriter">expected_conditions</span>, <span id="A0.I11.i6.p1.1.5" class="ltx_text ltx_font_typewriter">Options</span>, and <span id="A0.I11.i6.p1.1.6" class="ltx_text ltx_font_typewriter">Alert</span>.</span>
+</span></span>
+<span id="A0.I11.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I11.i7.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I11.i7.p1" class="ltx_para">
+<span id="A0.I11.i7.p1.1" class="ltx_p">If user input is required, use <span id="A0.I11.i7.p1.1.1" class="ltx_text ltx_font_typewriter">input()</span> to prompt the user.</span>
+</span></span>
+</span>
+<span id="p6.pic1.p1.pic1.2.3" class="ltx_p"><span id="p6.pic1.p1.pic1.2.3.1" class="ltx_text ltx_font_bold">Core Workflow</span></span>
+<span id="A0.I12" class="ltx_enumerate" style="--ltx-enum-leftmargin:2em;">
+<span id="A0.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1.</span></span> 
+<span id="A0.I12.i1.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i1.p1.1" class="ltx_p"><span id="A0.I12.i1.p1.1.1" class="ltx_text ltx_font_bold">Initialization:</span> Initialize WebDriver (Chrome by default). Configure ChromeOptions with <span id="A0.I12.i1.p1.1.2" class="ltx_text ltx_font_typewriter">--headless</span> and <span id="A0.I12.i1.p1.1.3" class="ltx_text ltx_font_typewriter">--disable-gpu</span> if headless mode is requested. Pass options to the driver.</span>
+</span></span>
+<span id="A0.I12.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i2.1" class="ltx_text" style="--ltx-fg-color:#000000;">2.</span></span> 
+<span id="A0.I12.i2.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i2.p1.1" class="ltx_p"><span id="A0.I12.i2.p1.1.1" class="ltx_text ltx_font_bold">Navigation:</span> Navigate to the specified URL using <span id="A0.I12.i2.p1.1.2" class="ltx_text ltx_font_typewriter">driver.get(’&lt;URL&gt;’)</span>.</span>
+</span></span>
+<span id="A0.I12.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i3.1" class="ltx_text" style="--ltx-fg-color:#000000;">3.</span></span> 
+<span id="A0.I12.i3.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i3.p1.1" class="ltx_p"><span id="A0.I12.i3.p1.1.1" class="ltx_text ltx_font_bold">JavaScript Execution:</span> Use <span id="A0.I12.i3.p1.1.2" class="ltx_text ltx_font_typewriter">driver.execute_script(’...’)</span> to execute JavaScript commands, such as clicking elements via <span id="A0.I12.i3.p1.1.3" class="ltx_text ltx_font_typewriter">document.querySelector()</span> or <span id="A0.I12.i3.p1.1.4" class="ltx_text ltx_font_typewriter">document.getElementById()</span>.</span>
+</span></span>
+<span id="A0.I12.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i4.1" class="ltx_text" style="--ltx-fg-color:#000000;">4.</span></span> 
+<span id="A0.I12.i4.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i4.p1.1" class="ltx_p"><span id="A0.I12.i4.p1.1.1" class="ltx_text ltx_font_bold">Element Interaction &amp; Waiting:</span> To interact with an element, use
+<span id="A0.I12.i4.p1.1.2" class="ltx_text ltx_font_typewriter">WebDriverWait(driver, timeout).until(EC.element_to_be_clickable(...))</span> before actions like <span id="A0.I12.i4.p1.1.3" class="ltx_text ltx_font_typewriter">send_keys()</span> or <span id="A0.I12.i4.p1.1.4" class="ltx_text ltx_font_typewriter">click()</span>.</span>
+</span></span>
+<span id="A0.I12.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i5.1" class="ltx_text" style="--ltx-fg-color:#000000;">5.</span></span> 
+<span id="A0.I12.i5.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i5.p1.1" class="ltx_p"><span id="A0.I12.i5.p1.1.1" class="ltx_text ltx_font_bold">Consent &amp; Alert Handling:</span> If a consent dialog or alert is expected, locate and click the trigger button. Then wait for <span id="A0.I12.i5.p1.1.2" class="ltx_text ltx_font_typewriter">alert_is_present()</span> and accept it using <span id="A0.I12.i5.p1.1.3" class="ltx_text ltx_font_typewriter">Alert(driver).accept()</span>.</span>
+</span></span>
+<span id="A0.I12.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i6.1" class="ltx_text" style="--ltx-fg-color:#000000;">6.</span></span> 
+<span id="A0.I12.i6.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i6.p1.1" class="ltx_p"><span id="A0.I12.i6.p1.1.1" class="ltx_text ltx_font_bold">Interactive Loop:</span> If continuous interaction is required (e.g., chatbot automation), implement a loop:</span>
+<span id="A0.I12.i6.I1" class="ltx_enumerate" style="--ltx-enum-leftmargin:2em;">
+<span id="A0.I12.i6.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i6.I1.i1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(a)</span></span> 
+<span id="A0.I12.i6.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i6.I1.i1.p1.1" class="ltx_p">Prompt the user for input using <span id="A0.I12.i6.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter">input()</span>.</span>
+</span></span>
+<span id="A0.I12.i6.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i6.I1.i2.1" class="ltx_text" style="--ltx-fg-color:#000000;">(b)</span></span> 
+<span id="A0.I12.i6.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i6.I1.i2.p1.1" class="ltx_p">Exit if the user enters an exit command such as <span id="A0.I12.i6.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter">exit</span>.</span>
+</span></span>
+<span id="A0.I12.i6.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i6.I1.i3.1" class="ltx_text" style="--ltx-fg-color:#000000;">(c)</span></span> 
+<span id="A0.I12.i6.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i6.I1.i3.p1.1" class="ltx_p">Locate the input element and send the user’s text.</span>
+</span></span>
+<span id="A0.I12.i6.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i6.I1.i4.1" class="ltx_text" style="--ltx-fg-color:#000000;">(d)</span></span> 
+<span id="A0.I12.i6.I1.i4.p1" class="ltx_para">
+<span id="A0.I12.i6.I1.i4.p1.1" class="ltx_p">Locate and click the submission button.</span>
+</span></span>
+</span>
+</span></span>
+<span id="A0.I12.i7" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i7.1" class="ltx_text" style="--ltx-fg-color:#000000;">7.</span></span> 
+<span id="A0.I12.i7.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i7.p1.1" class="ltx_p"><span id="A0.I12.i7.p1.1.1" class="ltx_text ltx_font_bold">Dynamic Content Extraction:</span> After an action that triggers a response, implement a stabilization check:</span>
+<span id="A0.I12.i7.I1" class="ltx_enumerate" style="--ltx-enum-leftmargin:2em;">
+<span id="A0.I12.i7.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i7.I1.i1.1" class="ltx_text" style="--ltx-fg-color:#000000;">(a)</span></span> 
+<span id="A0.I12.i7.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i7.I1.i1.p1.1" class="ltx_p">Identify the target element for the dynamic content.</span>
+</span></span>
+<span id="A0.I12.i7.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i7.I1.i2.1" class="ltx_text" style="--ltx-fg-color:#000000;">(b)</span></span> 
+<span id="A0.I12.i7.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i7.I1.i2.p1.1" class="ltx_p">Repeatedly retrieve the element’s text.</span>
+</span></span>
+<span id="A0.I12.i7.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i7.I1.i3.1" class="ltx_text" style="--ltx-fg-color:#000000;">(c)</span></span> 
+<span id="A0.I12.i7.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i7.I1.i3.p1.1" class="ltx_p">Wait for a short interval.</span>
+</span></span>
+<span id="A0.I12.i7.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i7.I1.i4.1" class="ltx_text" style="--ltx-fg-color:#000000;">(d)</span></span> 
+<span id="A0.I12.i7.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="A0.I12.i7.I1.i4.p1.1" class="ltx_p">If the text remains unchanged for a predefined duration (e.g., 3 seconds), treat it as stable.</span>
+</span></span>
+<span id="A0.I12.i7.I1.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i7.I1.i5.1" class="ltx_text" style="--ltx-fg-color:#000000;">(e)</span></span> 
+<span id="A0.I12.i7.I1.i5.p1" class="ltx_para">
+<span id="A0.I12.i7.I1.i5.p1.1" class="ltx_p">Print or return the stabilized content.</span>
+</span></span>
+</span>
+</span></span>
+<span id="A0.I12.i8" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I12.i8.1" class="ltx_text" style="--ltx-fg-color:#000000;">8.</span></span> 
+<span id="A0.I12.i8.p1" class="ltx_para">
+<span id="A0.I12.i8.p1.1" class="ltx_p"><span id="A0.I12.i8.p1.1.1" class="ltx_text ltx_font_bold">Cleanup:</span> Always close the driver with <span id="A0.I12.i8.p1.1.2" class="ltx_text ltx_font_typewriter">driver.quit()</span> at the end of the script, ensuring it is outside any main interaction loops.</span>
+</span></span>
+</span>
+<span id="p6.pic1.p1.pic1.2.4" class="ltx_p"><span id="p6.pic1.p1.pic1.2.4.1" class="ltx_text ltx_font_bold">Anti-Patterns</span></span>
+<span id="A0.I13" class="ltx_itemize" style="--ltx-enum-leftmargin:1.8em;">
+<span id="A0.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I13.i1.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I13.i1.p1" class="ltx_para ltx_noindent">
+<span id="A0.I13.i1.p1.1" class="ltx_p">Do not use <span id="A0.I13.i1.p1.1.1" class="ltx_text ltx_font_typewriter">time.sleep()</span> for waiting for elements or dynamic content; use explicit waits or change-detection logic.</span>
+</span></span>
+<span id="A0.I13.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I13.i2.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I13.i2.p1" class="ltx_para ltx_noindent">
+<span id="A0.I13.i2.p1.1" class="ltx_p">Do not hardcode prompts, URLs, or element IDs; use placeholders like <span id="A0.I13.i2.p1.1.1" class="ltx_text ltx_font_typewriter">&lt;URL&gt;</span> and <span id="A0.I13.i2.p1.1.2" class="ltx_text ltx_font_typewriter">’element-id’</span>, or use <span id="A0.I13.i2.p1.1.3" class="ltx_text ltx_font_typewriter">input()</span> for user-provided values.</span>
+</span></span>
+<span id="A0.I13.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I13.i3.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I13.i3.p1" class="ltx_para ltx_noindent">
+<span id="A0.I13.i3.p1.1" class="ltx_p">Do not assume the presence of alerts or elements without explicit wait conditions.</span>
+</span></span>
+<span id="A0.I13.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I13.i4.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I13.i4.p1" class="ltx_para ltx_noindent">
+<span id="A0.I13.i4.p1.1" class="ltx_p">Do not include print statements for debugging unless explicitly requested for output.</span>
+</span></span>
+<span id="A0.I13.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="A0.I13.i5.1" class="ltx_text" style="--ltx-fg-color:#000000;">•</span></span> 
+<span id="A0.I13.i5.p1" class="ltx_para">
+<span id="A0.I13.i5.p1.1" class="ltx_p">Do not mix unrelated tasks in the same script.</span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
