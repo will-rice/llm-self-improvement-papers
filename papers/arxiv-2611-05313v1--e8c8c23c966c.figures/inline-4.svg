@@ -1,0 +1,33 @@
+<svg id="A6.F9.pic4" class="ltx_picture ltx_centering ltx_figure_panel" height="351.67" overflow="visible" version="1.1" viewbox="0 0 550 351.67" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,351.67) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#73C59C;" fill="#73C59C" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.98 L 0 342.69 C 0 347.65 4.02 351.67 8.98 351.67 L 541.02 351.67 C 545.98 351.67 550 347.65 550 342.69 L 550 8.98 C 550 4.02 545.98 0 541.02 0 L 8.98 0 C 4.02 0 0 4.02 0 8.98 Z" /></g><g style="--ltx-fill-color:#F6FBF9;" fill="#F6FBF9" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 8.98 L 1.11 331.97 L 548.89 331.97 L 548.89 8.98 C 548.89 4.63 545.37 1.11 541.02 1.11 L 8.98 1.11 C 4.63 1.11 1.11 4.63 1.11 8.98 Z" /></g><g style="--ltx-stroke-color:#73C59C;" fill-opacity="1.0" stroke="#73C59C" stroke-dasharray="none" stroke-dashoffset="0.0pt" stroke-width="0.7pt"><path style="fill:none" d="M 297.76 331.97 L 297.76 1.11" /></g><g style="--ltx-fill-color:#E1F2EA;" fill="#E1F2EA" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 333.08 L 1.11 342.69 C 1.11 347.04 4.63 350.56 8.98 350.56 L 541.02 350.56 C 545.37 350.56 548.89 347.04 548.89 342.69 L 548.89 333.08 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.89 337.01)"><foreignobject style="--ltx-fo-width:32.7em;--ltx-fo-height:0.69em;--ltx-fo-depth:0em;font-size:10pt;" height="9.61" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="452.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A6.F9.pic4.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.7em;">
+<span id="A6.F9.pic4.1.1" class="ltx_p"><span id="A6.F9.pic4.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Execution-Control Reflection</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 14.89 312.52)"><foreignobject style="--ltx-fo-width:37.6em;--ltx-fo-height:0.69em;--ltx-fo-depth:21.79em;font-size:10pt;" height="311.18" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="520.28"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A6.F9.pic4.2" class="ltx_inline-logical-block ltx_minipage ltx_align_top" style="width:37.6em;">
+<span id="A6.F9.pic4.p1" class="ltx_para ltx_noindent">
+<span id="A6.F9.pic4.p1.1" class="ltx_p"><span id="A6.F9.pic4.p1.1.1" class="ltx_text">
+<span id="A6.F9.pic4.p1.1.1.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:198.7pt;">
+<span id="A6.F9.pic4.p1.1.1.1.1" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">View-specific instructions.<span id="A6.F9.pic4.p1.1.1.1.1.1.1" class="ltx_text"></span></span></span>
+<span id="A6.F9.pic4.p1.1.1.1.2" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write one high-level control skill that helps a future agent detect,
+avoid, or repair execution errors.</span></span>
+<span id="A6.F9.pic4.p1.1.1.1.3" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Think about:<span id="A6.F9.pic4.p1.1.1.1.3.1.1" class="ltx_text"></span></span></span>
+<span id="A6.F9.pic4.p1.1.1.1.4" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Which action precondition, task constraint, or completion condition
+was violated or overlooked?</span></span>
+<span id="A6.F9.pic4.p1.1.1.1.5" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Did the agent repeat an ineffective action, act on the wrong object,
+or advance before verifying the required state?</span></span>
+<span id="A6.F9.pic4.p1.1.1.1.6" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. What should the agent verify, retry differently, or backtrack from?</span></span>
+<span id="A6.F9.pic4.p1.1.1.1.7" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.1.1.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Functional boundary.<span id="A6.F9.pic4.p1.1.1.1.7.1.1" class="ltx_text ltx_font_medium">
+Focus on verification and correction, not ordinary planning or
+initial state discovery.</span></span></span>
+</span></span><span id="A6.F9.pic4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">  </span><span id="A6.F9.pic4.p1.1.3" class="ltx_text">
+<span id="A6.F9.pic4.p1.1.3.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="width:165.8pt;">
+<span id="A6.F9.pic4.p1.1.3.1.1" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Skill-bank example.<span id="A6.F9.pic4.p1.1.3.1.1.1.1" class="ltx_text"></span></span></span>
+<span id="A6.F9.pic4.p1.1.3.1.2" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.3.1.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Title:<span id="A6.F9.pic4.p1.1.3.1.2.1.1" class="ltx_text ltx_font_medium"> Verify Preconditions Before Cleaning</span></span></span>
+<span id="A6.F9.pic4.p1.1.3.1.3" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.3.1.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Principle:<span id="A6.F9.pic4.p1.1.3.1.3.1.1" class="ltx_text ltx_font_medium"> Verify that the object is in the correct location
+and that a cleaning facility, such as a sinkbasin, is available before
+performing the cleaning action.</span></span></span>
+<span id="A6.F9.pic4.p1.1.3.1.4" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.3.1.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">When to apply:<span id="A6.F9.pic4.p1.1.3.1.4.1.1" class="ltx_text ltx_font_medium"> When a cleaning action fails because the object
+location or required preconditions have not been confirmed.</span></span></span>
+<span id="A6.F9.pic4.p1.1.3.1.5" class="ltx_p ltx_align_left"><span id="A6.F9.pic4.p1.1.3.1.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Evidence:<span id="A6.F9.pic4.p1.1.3.1.5.1.1" class="ltx_text ltx_font_medium"> The agent repeatedly examined incorrect objects and
+attempted cleaning without first verifying the kettle’s location or
+the availability of a valid cleaning facility.</span></span></span>
+</span></span></span>
+</span></span></span></span></foreignobject></g></g></svg>
