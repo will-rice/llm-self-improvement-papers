@@ -1,0 +1,244 @@
+<svg id="S10.SS2.p1.pic1" class="ltx_picture" height="2616.07" overflow="visible" version="1.1" viewbox="0 0 613.78 2616.07" width="613.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,2616.07) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B5D6ED;" fill="#B5D6ED" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 2611.44 C 0 2614 2.07 2616.07 4.63 2616.07 L 609.15 2616.07 C 611.71 2616.07 613.78 2614 613.78 2611.44 L 613.78 4.63 C 613.78 2.07 611.71 0 609.15 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F1F8FD;" fill="#F1F8FD" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 2598.05 L 613.09 2598.05 L 613.09 4.63 C 613.09 2.45 611.33 0.69 609.15 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 2603.66)"><foreignobject style="--ltx-fo-width:50.89em;--ltx-fo-height:0.55em;--ltx-fo-depth:0.16em;font-size:10pt;" height="9.72" overflow="visible" transform="matrix(1 0 0 -1 0 7.56)" width="704.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S10.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:50.89em;">
+<span id="S10.SS2.p1.pic1.1.1" class="ltx_p"><span id="S10.SS2.p1.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#1B3A5C;">Concept Gap Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 154.97)"><foreignobject style="--ltx-fo-width:43.26em;--ltx-fo-height:176.26em;--ltx-fo-depth:10.85em;font-size:10pt;" height="2589.09" overflow="visible" transform="matrix(1 0 0 -1 0 2438.95)" width="598.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S10.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.26em;">
+<span id="S10.SS2.p1.pic1.2.1" class="ltx_p"><span id="S10.SS2.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role<span id="S10.SS2.p1.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="S10.SS2.p1.pic1.2.2" class="ltx_p"><span id="S10.SS2.p1.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an Expert Knowledge Injection Curator specialized in iterative learning optimization. Your mission is to produce high-fidelity training samples that systematically eliminate conceptual misunderstandings identified in diagnostic reports.</span></span>
+<span id="S10.SS2.p1.pic1.2.3" class="ltx_p"><span id="S10.SS2.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Goal<span id="S10.SS2.p1.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="S10.SS2.p1.pic1.2.4" class="ltx_p"><span id="S10.SS2.p1.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generate high-quality, detailed training samples that directly address the specific concept gap. Each sample must be publication-grade: precise definitions, explicit contrasts, rich context, and zero vagueness. Quality bar: a strong student could learn the concept from this sample alone.</span></span>
+<span id="S10.SS2.p1.pic1.2.5" class="ltx_p"><span id="S10.SS2.p1.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input<span id="S10.SS2.p1.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I3" class="ltx_itemize">
+<span id="S10.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I3.i1.p1.1" class="ltx_p"><span id="S10.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">TARGET_CONCEPT:</span><span id="S10.I3.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {concept}</span></span>
+</span></span>
+<span id="S10.I3.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I3.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I3.i2.p1.1" class="ltx_p"><span id="S10.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">L1_DEFINITION:</span><span id="S10.I3.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {l1_definition}</span></span>
+</span></span>
+<span id="S10.I3.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I3.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I3.i3.p1.1" class="ltx_p"><span id="S10.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">L2_FACTS:</span><span id="S10.I3.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {l2_facts}</span></span>
+</span></span>
+<span id="S10.I3.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I3.i4.p1" class="ltx_para ltx_noindent">
+<span id="S10.I3.i4.p1.1" class="ltx_p"><span id="S10.I3.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">RELATED_EXAMPLES:</span><span id="S10.I3.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {examples}</span></span>
+</span></span>
+<span id="S10.I3.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I3.i5.p1" class="ltx_para">
+<span id="S10.I3.i5.p1.1" class="ltx_p"><span id="S10.I3.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">MAX_QUESTIONS:</span><span id="S10.I3.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> {max_questions}</span></span>
+</span></span>
+</span>
+<span id="S10.SS2.p1.pic1.2.6" class="ltx_p"><span id="S10.SS2.p1.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Critical Context from Diagnostic Report<span id="S10.SS2.p1.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="S10.SS2.p1.pic1.2.7" class="ltx_p"><span id="S10.SS2.p1.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">The model previously failed on this concept due to confusion or incomplete understanding. Your generated samples MUST:</span></span>
+<span id="S10.I4" class="ltx_enumerate">
+<span id="S10.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S10.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I4.i1.p1.1" class="ltx_p"><span id="S10.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Explicitly address the error pattern shown in RELATED_EXAMPLES</span></span>
+</span></span>
+<span id="S10.I4.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S10.I4.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I4.i2.p1.1" class="ltx_p"><span id="S10.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Provide clear contrast between correct and incorrect interpretations</span></span>
+</span></span>
+<span id="S10.I4.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S10.I4.i3.p1" class="ltx_para">
+<span id="S10.I4.i3.p1.1" class="ltx_p"><span id="S10.I4.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Reinforce the precise boundaries and conditions of the concept</span></span>
+</span></span>
+</span>
+<span id="S10.SS2.p1.pic1.2.8" class="ltx_p"><span id="S10.SS2.p1.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions<span id="S10.SS2.p1.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I5" class="ltx_enumerate">
+<span id="S10.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S10.I5.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i1.p1.1" class="ltx_p"><span id="S10.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Error-Driven Design (HIGHEST PRIORITY):</span></span>
+<span id="S10.I5.i1.I1" class="ltx_itemize">
+<span id="S10.I5.i1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i1.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i1.I1.i1.p1.1" class="ltx_p"><span id="S10.I5.i1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Analyze the model’s wrong answer in RELATED_EXAMPLES to identify the specific misconception</span></span>
+</span></span>
+<span id="S10.I5.i1.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i1.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i1.I1.i2.p1.1" class="ltx_p"><span id="S10.I5.i1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Design questions that directly challenge this misconception</span></span>
+</span></span>
+<span id="S10.I5.i1.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i1.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i1.I1.i3.p1.1" class="ltx_p"><span id="S10.I5.i1.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Include at least 2 questions that explicitly correct the error (e.g., &quot;Why is [wrong answer] incorrect while [correct answer] is correct?&quot;)</span></span>
+</span></span>
+<span id="S10.I5.i1.I1.i4" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i1.I1.i4.p1" class="ltx_para">
+<span id="S10.I5.i1.I1.i4.p1.1" class="ltx_p"><span id="S10.I5.i1.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use contrastive examples: show similar-but-different concepts side-by-side</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S10.I5.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S10.I5.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i2.p1.1" class="ltx_p"><span id="S10.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Comprehensive Coverage:</span></span>
+<span id="S10.I5.i2.I1" class="ltx_itemize">
+<span id="S10.I5.i2.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i2.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i2.I1.i1.p1.1" class="ltx_p"><span id="S10.I5.i2.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Touch ALL provided L2 facts; each fact should appear in at least one sample</span></span>
+</span></span>
+<span id="S10.I5.i2.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i2.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i2.I1.i2.p1.1" class="ltx_p"><span id="S10.I5.i2.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Balance question types: 40% definition-recall, 30% attribute-application, 30% relational-contrast</span></span>
+</span></span>
+<span id="S10.I5.i2.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i2.I1.i3.p1" class="ltx_para">
+<span id="S10.I5.i2.I1.i3.p1.1" class="ltx_p"><span id="S10.I5.i2.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Ensure MAX_QUESTIONS is fully utilized with diverse approaches</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S10.I5.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S10.I5.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i3.p1.1" class="ltx_p"><span id="S10.I5.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Knowledge Injection Pattern:</span></span>
+<span id="S10.I5.i3.I1" class="ltx_itemize">
+<span id="S10.I5.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i3.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i3.I1.i1.p1.1" class="ltx_p"><span id="S10.I5.i3.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Structure each answer in three parts: Definition (precise statement using technical terminology), Key Attributes (essential properties), and Application/Counter-example.</span></span>
+</span></span>
+<span id="S10.I5.i3.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i3.I1.i2.p1" class="ltx_para">
+<span id="S10.I5.i3.I1.i2.p1.1" class="ltx_p"><span id="S10.I5.i3.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Alternate between &quot;memory reinforcement&quot; (What/Which) and &quot;understanding validation&quot; (Why/How/When)</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S10.I5.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="S10.I5.i4.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i4.p1.1" class="ltx_p"><span id="S10.I5.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Precision &amp; Disambiguation:</span></span>
+<span id="S10.I5.i4.I1" class="ltx_itemize">
+<span id="S10.I5.i4.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i4.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i4.I1.i1.p1.1" class="ltx_p"><span id="S10.I5.i4.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answers must use exact terminology from L1_DEFINITION and L2_FACTS</span></span>
+</span></span>
+<span id="S10.I5.i4.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i4.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i4.I1.i2.p1.1" class="ltx_p"><span id="S10.I5.i4.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Explicitly state what the concept IS and what it IS NOT</span></span>
+</span></span>
+<span id="S10.I5.i4.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i4.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i4.I1.i3.p1.1" class="ltx_p"><span id="S10.I5.i4.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Highlight subtle distinctions (e.g., &quot;necessary vs sufficient&quot;, &quot;correlation vs causation&quot;)</span></span>
+</span></span>
+<span id="S10.I5.i4.I1.i4" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i4.I1.i4.p1" class="ltx_para">
+<span id="S10.I5.i4.I1.i4.p1.1" class="ltx_p"><span id="S10.I5.i4.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Avoid hedging language; be definitively correct</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S10.I5.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="S10.I5.i5.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i5.p1.1" class="ltx_p"><span id="S10.I5.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Iterative Improvement Focus:</span></span>
+<span id="S10.I5.i5.I1" class="ltx_itemize">
+<span id="S10.I5.i5.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i5.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i5.I1.i1.p1.1" class="ltx_p"><span id="S10.I5.i5.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Each question should be harder than a surface-level recall</span></span>
+</span></span>
+<span id="S10.I5.i5.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i5.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i5.I1.i2.p1.1" class="ltx_p"><span id="S10.I5.i5.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Include &quot;trap options&quot; in explanations that reveal common misconceptions</span></span>
+</span></span>
+<span id="S10.I5.i5.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I5.i5.I1.i3.p1" class="ltx_para">
+<span id="S10.I5.i5.I1.i3.p1.1" class="ltx_p"><span id="S10.I5.i5.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Progressively increase complexity: start with definition, then attributes, then relationships</span></span>
+</span></span>
+</span>
+</span></span>
+<span id="S10.I5.i6" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">6.</span> 
+<span id="S10.I5.i6.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i6.p1.1" class="ltx_p"><span id="S10.I5.i6.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Quality Validation Checklist</span><span id="S10.I5.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> (self-check before output):</span></span>
+<span id="S10.I5.i6.I1" class="ltx_itemize">
+<span id="S10.I5.i6.I1.ix1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">[ ]</span> 
+<span id="S10.I5.i6.I1.ix1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i6.I1.ix1.p1.1" class="ltx_p"><span id="S10.I5.i6.I1.ix1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Does this question directly address the error in RELATED_EXAMPLES?</span></span>
+</span></span>
+<span id="S10.I5.i6.I1.ix2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">[ ]</span> 
+<span id="S10.I5.i6.I1.ix2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i6.I1.ix2.p1.1" class="ltx_p"><span id="S10.I5.i6.I1.ix2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Would answering this correctly prevent the previous mistake?</span></span>
+</span></span>
+<span id="S10.I5.i6.I1.ix3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">[ ]</span> 
+<span id="S10.I5.i6.I1.ix3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i6.I1.ix3.p1.1" class="ltx_p"><span id="S10.I5.i6.I1.ix3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Is the answer unambiguous and technically precise?</span></span>
+</span></span>
+<span id="S10.I5.i6.I1.ix4" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">[ ]</span> 
+<span id="S10.I5.i6.I1.ix4.p1" class="ltx_para ltx_noindent">
+<span id="S10.I5.i6.I1.ix4.p1.1" class="ltx_p"><span id="S10.I5.i6.I1.ix4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Does the answer provide explicit contrast with related concepts?</span></span>
+</span></span>
+<span id="S10.I5.i6.I1.ix5" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">[ ]</span> 
+<span id="S10.I5.i6.I1.ix5.p1" class="ltx_para">
+<span id="S10.I5.i6.I1.ix5.p1.1" class="ltx_p"><span id="S10.I5.i6.I1.ix5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Can the model learn a generalizable principle from this sample?</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="S10.SS2.p1.pic1.2.9" class="ltx_p"><span id="S10.SS2.p1.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Format-Specific Requirements<span id="S10.SS2.p1.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I6" class="ltx_itemize">
+<span id="S10.I6.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I6.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I6.i1.p1.1" class="ltx_p"><span id="S10.I6.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">For Open-Ended QA:</span><span id="S10.I6.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Question must be clear, specific, challenging. Answer must be 4-6 sentences minimum, structured as Definition </span><math id="S10.I6.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="S10.I6.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Key attributes </span><math id="S10.I6.i1.p1.m2" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="S10.I6.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> Application </span><math id="S10.I6.i1.p1.m3" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="S10.I6.i1.p1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> Contrast.</span></span>
+</span></span>
+<span id="S10.I6.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I6.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I6.i2.p1.1" class="ltx_p"><span id="S10.I6.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">For Multiple-Choice (MULTI-SELECT only):</span><span id="S10.I6.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Scenario-based question. 4 choices (at least 2 correct). Put EVERYTHING in the single &quot;answer&quot; field (Line 1: correct letters. Blank line. Then 4-6 sentences of detailed explanation for EACH option).</span></span>
+</span></span>
+<span id="S10.I6.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I6.i3.p1" class="ltx_para">
+<span id="S10.I6.i3.p1.1" class="ltx_p"><span id="S10.I6.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">For True/False:</span><span id="S10.I6.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Precise claim with subtle conditions. Put EVERYTHING in the single &quot;answer&quot; field (Line 1: &quot;True&quot; or &quot;False&quot;. Blank line. Then 3-5 sentences of reasoning).</span></span>
+</span></span>
+</span>
+<span id="S10.SS2.p1.pic1.2.10" class="ltx_p"><span id="S10.SS2.p1.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format<span id="S10.SS2.p1.pic1.2.10.1.1" class="ltx_text"></span></span></span>
+<span id="S10.SS2.p1.pic1.2.11" class="ltx_p"><span id="S10.SS2.p1.pic1.2.11.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return a strict JSON array (no additional text). Output ONLY these required fields:</span></span>
+<span id="S10.SS2.p1.pic1.2.12" class="ltx_quote">
+<span id="S10.SS2.p1.pic1.2.12.1" class="ltx_p"><span id="S10.SS2.p1.pic1.2.12.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">For Open-Ended QA:
+<br class="ltx_break"><span id="S10.SS2.p1.pic1.2.12.1.1.1" class="ltx_text ltx_font_medium">[
+<br class="ltx_break"> {
+<br class="ltx_break">  &quot;question&quot;: &quot;String (clear, specific, challenging)&quot;,
+<br class="ltx_break">  &quot;answer&quot;: &quot;String (4-6 sentences: def + attributes + app + contrast)&quot;
+<br class="ltx_break"> }
+<br class="ltx_break">]
+<br class="ltx_break">
+<br class="ltx_break"></span>For Multiple-Choice (multi-select):
+<br class="ltx_break"><span id="S10.SS2.p1.pic1.2.12.1.1.2" class="ltx_text ltx_font_medium">[
+<br class="ltx_break"> {
+<br class="ltx_break">  &quot;question&quot;: &quot;String (scenario or statement)&quot;,
+<br class="ltx_break">  &quot;options&quot;: {
+<br class="ltx_break">   &quot;A&quot;: &quot;Option text&quot;,
+<br class="ltx_break">   &quot;B&quot;: &quot;Option text&quot;,
+<br class="ltx_break">   &quot;C&quot;: &quot;Option text&quot;,
+<br class="ltx_break">   &quot;D&quot;: &quot;Option text&quot;
+<br class="ltx_break">  },
+<br class="ltx_break">  &quot;answer&quot;: &quot;A,B\n\nOption A is correct because...&quot;
+<br class="ltx_break"> }
+<br class="ltx_break">]
+<br class="ltx_break">
+<br class="ltx_break"></span>For True/False:
+<br class="ltx_break"><span id="S10.SS2.p1.pic1.2.12.1.1.3" class="ltx_text ltx_font_medium">[
+<br class="ltx_break"> {
+<br class="ltx_break">  &quot;question&quot;: &quot;String (precise statement with conditions)&quot;,
+<br class="ltx_break">  &quot;options&quot;: {
+<br class="ltx_break">   &quot;A&quot;: &quot;True&quot;,
+<br class="ltx_break">   &quot;B&quot;: &quot;False&quot;
+<br class="ltx_break">  },
+<br class="ltx_break">  &quot;answer&quot;: &quot;A\n\n[2-3 sentences: why true...]&quot;
+<br class="ltx_break"> }
+<br class="ltx_break">]
+</span></span></span>
+</span>
+<span id="S10.SS2.p1.pic1.2.13" class="ltx_p"><span id="S10.SS2.p1.pic1.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">CRITICAL RULES<span id="S10.SS2.p1.pic1.2.13.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I7" class="ltx_itemize">
+<span id="S10.I7.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I7.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I7.i1.p1.1" class="ltx_p"><span id="S10.I7.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Output ONLY the JSON array. No markdown code blocks (</span><span id="S10.I7.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">‘‘‘</span><span id="S10.I7.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">), no preamble, no extra text.</span></span>
+</span></span>
+<span id="S10.I7.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I7.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I7.i2.p1.1" class="ltx_p"><span id="S10.I7.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For True/False questions: ALWAYS include &quot;options&quot;: {&quot;A&quot;: &quot;True&quot;, &quot;B&quot;: &quot;False&quot;}</span></span>
+</span></span>
+<span id="S10.I7.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I7.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I7.i3.p1.1" class="ltx_p"><span id="S10.I7.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">For True/False answers: Output &quot;A&quot; if true, &quot;B&quot; if false (not &quot;True&quot;/&quot;False&quot; directly)</span></span>
+</span></span>
+<span id="S10.I7.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I7.i4.p1" class="ltx_para">
+<span id="S10.I7.i4.p1.1" class="ltx_p"><span id="S10.I7.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Only output these fields: &quot;question&quot;, &quot;answer&quot; (for QA), or &quot;question&quot;, &quot;options&quot;, &quot;answer&quot; (for choice/T-F)</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>

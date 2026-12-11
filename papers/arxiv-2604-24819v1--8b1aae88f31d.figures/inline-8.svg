@@ -1,0 +1,132 @@
+<svg id="S9.SS1.p1.pic1" class="ltx_picture" height="1584.41" overflow="visible" version="1.1" viewbox="0 0 613.78 1584.41" width="613.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1584.41) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B5D6ED;" fill="#B5D6ED" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 1579.78 C 0 1582.34 2.07 1584.41 4.63 1584.41 L 609.15 1584.41 C 611.71 1584.41 613.78 1582.34 613.78 1579.78 L 613.78 4.63 C 613.78 2.07 611.71 0 609.15 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F1F8FD;" fill="#F1F8FD" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 1566.27 L 613.09 1566.27 L 613.09 4.63 C 613.09 2.45 611.33 0.69 609.15 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 1571.88)"><foreignobject style="--ltx-fo-width:50.89em;--ltx-fo-height:0.56em;--ltx-fo-depth:0.16em;font-size:10pt;" height="9.84" overflow="visible" transform="matrix(1 0 0 -1 0 7.69)" width="704.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S9.SS1.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:50.89em;">
+<span id="S9.SS1.p1.pic1.1.1" class="ltx_p"><span id="S9.SS1.p1.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#1B3A5C;">Choice Finetune Data Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 6)"><foreignobject style="--ltx-fo-width:43.26em;--ltx-fo-height:112.46em;--ltx-fo-depth:0.08em;font-size:10pt;" height="1557.3" overflow="visible" transform="matrix(1 0 0 -1 0 1556.14)" width="598.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S9.SS1.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.26em;">
+<span id="S9.SS1.p1.pic1.2.1" class="ltx_p"><span id="S9.SS1.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role.<span id="S9.SS1.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You are an Expert Choice Question Designer for LLM Fine-tuning. Your goal is to create high-quality single-choice and multiple-choice questions based on atomic L1/L2 knowledge points.</span></span></span>
+<span id="S9.SS1.p1.pic1.2.2" class="ltx_p"><span id="S9.SS1.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Goal<span id="S9.SS1.p1.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="S9.SS1.p1.pic1.2.3" class="ltx_p"><span id="S9.SS1.p1.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generate diverse choice questions (both single and multiple) from L1 concepts and L2 factual statements. The output must be educational and test precise understanding of relationships.</span></span>
+<span id="S9.SS1.p1.pic1.2.4" class="ltx_p"><span id="S9.SS1.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Inputs<span id="S9.SS1.p1.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I1" class="ltx_itemize">
+<span id="S9.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I1.i1.p1.1" class="ltx_p"><span id="S9.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">L2_STATEMENTS: </span><span id="S9.I1.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{L2_STATEMENTS}</span></span>
+</span></span>
+<span id="S9.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I1.i2.p1.1" class="ltx_p"><span id="S9.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">L1_CONCEPTS: </span><span id="S9.I1.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{L1_CONCEPTS}</span></span>
+</span></span>
+<span id="S9.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I1.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I1.i3.p1.1" class="ltx_p"><span id="S9.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">AUTHOR_NOTES: </span><span id="S9.I1.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{AUTHOR_NOTES}</span></span>
+</span></span>
+<span id="S9.I1.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I1.i4.p1" class="ltx_para ltx_noindent">
+<span id="S9.I1.i4.p1.1" class="ltx_p"><span id="S9.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">MAX_QUESTIONS: </span><span id="S9.I1.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{MAX_QUESTIONS}</span></span>
+</span></span>
+<span id="S9.I1.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I1.i5.p1" class="ltx_para">
+<span id="S9.I1.i5.p1.1" class="ltx_p"><span id="S9.I1.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">SINGLE_CHOICE_RATIO: </span><span id="S9.I1.i5.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{SINGLE_CHOICE_RATIO}</span></span>
+</span></span>
+</span>
+<span id="S9.SS1.p1.pic1.2.5" class="ltx_p"><span id="S9.SS1.p1.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions<span id="S9.SS1.p1.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S9.SS1.p1.pic1.2.6" class="ltx_p"><span id="S9.SS1.p1.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Question Distribution
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.6.1.1" class="ltx_text ltx_font_medium">Generate approximately <span id="S9.SS1.p1.pic1.2.6.1.1.1" class="ltx_text ltx_font_typewriter">{SINGLE_CHOICE_RATIO}</span>% single-choice and the rest multiple-choice questions. Total questions MUST reach or exceed <span id="S9.SS1.p1.pic1.2.6.1.1.2" class="ltx_text ltx_font_typewriter">{MAX_QUESTIONS}</span>.</span></span></span>
+<span id="S9.SS1.p1.pic1.2.7" class="ltx_p"><span id="S9.SS1.p1.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Single-Choice Question Construction<span id="S9.SS1.p1.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I2" class="ltx_itemize">
+<span id="S9.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I2.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I2.i1.p1.1" class="ltx_p"><span id="S9.I2.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Pick one L2 statement (Subject </span><math id="S9.I2.i1.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="S9.I2.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Predicate </span><math id="S9.I2.i1.p1.m2" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="S9.I2.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Object).</span></span>
+</span></span>
+<span id="S9.I2.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I2.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I2.i2.p1.1" class="ltx_p"><span id="S9.I2.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Use the Subject as the question stem.</span></span>
+</span></span>
+<span id="S9.I2.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I2.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I2.i3.p1.1" class="ltx_p"><span id="S9.I2.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Correct answer: the actual Object/Predicate combination.</span></span>
+</span></span>
+<span id="S9.I2.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I2.i4.p1" class="ltx_para ltx_noindent">
+<span id="S9.I2.i4.p1.1" class="ltx_p"><span id="S9.I2.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Distractors (3): extract from other unrelated L2 statements or generate plausible alternatives.</span></span>
+</span></span>
+<span id="S9.I2.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I2.i5.p1" class="ltx_para">
+<span id="S9.I2.i5.p1.1" class="ltx_p"><span id="S9.I2.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: “What is the primary function of the diaphragm?” Options: A. Increases thoracic volume (correct) B. Decreases blood pressure C. Filters air D. Stores oxygen.</span></span>
+</span></span>
+</span>
+<span id="S9.SS1.p1.pic1.2.8" class="ltx_p"><span id="S9.SS1.p1.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Multiple-Choice Question Construction<span id="S9.SS1.p1.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I3" class="ltx_itemize">
+<span id="S9.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I3.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I3.i1.p1.1" class="ltx_p"><span id="S9.I3.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Pick one L1 concept as the core topic.</span></span>
+</span></span>
+<span id="S9.I3.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I3.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I3.i2.p1.1" class="ltx_p"><span id="S9.I3.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Find 2–4 related L2 statements involving this concept.</span></span>
+</span></span>
+<span id="S9.I3.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I3.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I3.i3.p1.1" class="ltx_p"><span id="S9.I3.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Question stem: “Which of the following are correct about [the concept]? (Select all that apply)”.</span></span>
+</span></span>
+<span id="S9.I3.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I3.i4.p1" class="ltx_para ltx_noindent">
+<span id="S9.I3.i4.p1.1" class="ltx_p"><span id="S9.I3.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Correct options: real L2 facts (2–3 correct answers).</span></span>
+</span></span>
+<span id="S9.I3.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I3.i5.p1" class="ltx_para ltx_noindent">
+<span id="S9.I3.i5.p1.1" class="ltx_p"><span id="S9.I3.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Distractors: slightly modified incorrect statements.</span></span>
+</span></span>
+<span id="S9.I3.i6" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I3.i6.p1" class="ltx_para">
+<span id="S9.I3.i6.p1.1" class="ltx_p"><span id="S9.I3.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Answer format: </span><span id="S9.I3.i6.p1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[&quot;A&quot;, &quot;C&quot;, &quot;D&quot;]</span><span id="S9.I3.i6.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+</span>
+<span id="S9.SS1.p1.pic1.2.9" class="ltx_p"><span id="S9.SS1.p1.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">4. Coverage Requirement
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.9.1.1" class="ltx_text ltx_font_medium">Cover at least 70% of the provided L2 statements. If <span id="S9.SS1.p1.pic1.2.9.1.1.1" class="ltx_text ltx_font_typewriter">{MAX_QUESTIONS}</span> is large, generate multiple questions per statement using different angles.</span></span></span>
+<span id="S9.SS1.p1.pic1.2.10" class="ltx_p"><span id="S9.SS1.p1.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">5. Natural Language
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.10.1.1" class="ltx_text ltx_font_medium">Write questions in fluent, educational language. Avoid mechanical JSON-to-sentence conversion.</span></span></span>
+<span id="S9.SS1.p1.pic1.2.11" class="ltx_p"><span id="S9.SS1.p1.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">6. Explanation (CRITICAL)
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.11.1.1" class="ltx_text ltx_font_medium">Every question MUST include a detailed explanation in the metadata, explaining why the answer is correct and why distractors are wrong.</span></span></span>
+<span id="S9.SS1.p1.pic1.2.12" class="ltx_p"><em id="S9.SS1.p1.pic1.2.12.1" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">IMPORTANT - Explanation Quality Rules:</em><span id="S9.SS1.p1.pic1.2.12.2" class="ltx_text"></span></span>
+<span id="S9.I4" class="ltx_itemize">
+<span id="S9.I4.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I4.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I4.i1.p1.1" class="ltx_p"><span id="S9.I4.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Write explanations in natural, educational language using domain knowledge.</span></span>
+</span></span>
+<span id="S9.I4.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I4.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I4.i2.p1.1" class="ltx_p"><span id="S9.I4.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">DO NOT reference internal identifiers like “stmt-XXX” or “concept-XXX” in explanations.</span></span>
+</span></span>
+<span id="S9.I4.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I4.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I4.i3.p1.1" class="ltx_p"><span id="S9.I4.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">DO NOT mention “L2 statement”, “L1 concept”, or similar technical metadata terms.</span></span>
+</span></span>
+<span id="S9.I4.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I4.i4.p1" class="ltx_para ltx_noindent">
+<span id="S9.I4.i4.p1.1" class="ltx_p"><span id="S9.I4.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Focus on explaining WHY the answer is correct using scientific/domain reasoning.</span></span>
+</span></span>
+<span id="S9.I4.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I4.i5.p1" class="ltx_para ltx_noindent">
+<span id="S9.I4.i5.p1.1" class="ltx_p"><span id="S9.I4.i5.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example BAD: “The answer is B because L2 statement (stmt-053) explicitly states…”</span></span>
+</span></span>
+<span id="S9.I4.i6" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I4.i6.p1" class="ltx_para">
+<span id="S9.I4.i6.p1.1" class="ltx_p"><span id="S9.I4.i6.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example GOOD: “The answer is B because emphysema destroys alveolar walls, reducing the surface area available for gas exchange. Option A describes the opposite effect…”</span></span>
+</span></span>
+</span>
+<span id="S9.SS1.p1.pic1.2.13" class="ltx_p"><span id="S9.SS1.p1.pic1.2.13.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output requirements (must be strictly followed)<span id="S9.SS1.p1.pic1.2.13.1.1" class="ltx_text"></span></span></span>
+<span id="S9.SS1.p1.pic1.2.14" class="ltx_p"><span id="S9.SS1.p1.pic1.2.14.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return <span id="S9.SS1.p1.pic1.2.14.1.1" class="ltx_text ltx_font_bold">only</span> a strict JSON array in the following format [cite: 18]; do not output any markdown fences or other text[cite: 19]:</span></span>
+<span id="S9.SS1.p1.pic1.2.15" class="ltx_p"><span id="S9.SS1.p1.pic1.2.15.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.1" class="ltx_text ltx_font_serif">  </span>{
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.2" class="ltx_text ltx_font_serif">   </span>&quot;question&quot;: &quot;Clear question stem (natural language)&quot;,
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.3" class="ltx_text ltx_font_serif">   </span>&quot;options&quot;: [&quot;Option A&quot;, &quot;Option B&quot;, &quot;Option C&quot;, &quot;Option D&quot;],
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.4" class="ltx_text ltx_font_serif">   </span>&quot;answer&quot;: &quot;A&quot;,
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.5" class="ltx_text ltx_font_serif">   </span>&quot;question_type&quot;: &quot;single_choice&quot;,
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.6" class="ltx_text ltx_font_serif">   </span>&quot;explanation&quot;: &quot;Detailed reasoning: why this answer is correct and why distractors are wrong&quot;,
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.7" class="ltx_text ltx_font_serif">   </span>&quot;l2_statement_ids&quot;: [&quot;stmt-001&quot;],
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.8" class="ltx_text ltx_font_serif">   </span>&quot;linked_concepts&quot;: [&quot;concept-A&quot;]
+<br class="ltx_break"><span id="S9.SS1.p1.pic1.2.15.1.9" class="ltx_text ltx_font_serif">  </span>}
+<br class="ltx_break">]<span id="S9.SS1.p1.pic1.2.15.1.10" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>
