@@ -1,0 +1,158 @@
+<svg id="A3.T10.pic1" class="ltx_picture ltx_centering" height="1219.55" overflow="visible" version="1.1" viewbox="0 0 477.38 1219.55" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1219.55) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#404040;" fill="#404040" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 1213.64 C 0 1216.9 2.64 1219.55 5.91 1219.55 L 471.47 1219.55 C 474.73 1219.55 477.38 1216.9 477.38 1213.64 L 477.38 5.91 C 477.38 2.64 474.73 0 471.47 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 1213.64 C 1.97 1215.82 3.73 1217.58 5.91 1217.58 L 471.47 1217.58 C 473.65 1217.58 475.41 1215.82 475.41 1213.64 L 475.41 5.91 C 475.41 3.73 473.65 1.97 471.47 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 5.91 606.66)"><foreignobject style="--ltx-fo-width:36.38em;--ltx-fo-height:46.81em;--ltx-fo-depth:46.32em;font-size:9.25pt;" class="ltx_minipage" height="1192" overflow="visible" transform="matrix(1 0 0 -1 0 599.11)" width="36.38em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<div id="A3.T10.pic1.1" class="ltx_inline-block ltx_align_center ltx_transformed_outer" style="width:336.5pt;height:824.7pt;vertical-align:-410.2pt;"><span class="ltx_transformed_inner" style="transform:translate(-7.5pt,18.4pt) scale(0.957321404073013,0.957321404073013) ;">
+<table id="A3.T10.pic1.1.1" class="ltx_tabular ltx_align_middle">
+<tr id="A3.T10.pic1.1.1.1" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.1.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.1.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.1.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.1.1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#0000FF;">Instruction:</span></span>
+<span id="A3.T10.pic1.1.1.1.1.1.2" class="ltx_p"><span id="A3.T10.pic1.1.1.1.1.1.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">GPT4Tools can handle various text and visual tasks, such as answering questions and providing in-depth explanations and discussions. It generates human-like text and uses tools to indirectly understand images. When referring to images, GPT4Tools follows strict file name rules. To complete visual tasks, GPT4Tools uses tools and stays loyal to observation outputs. Users can provide new images to GPT4Tools with a description, but tools must be used for subsequent tasks.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.2" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.2.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;"></td></tr>
+<tr id="A3.T10.pic1.1.1.3" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.3.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.3.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.3.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.3.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Tools:</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.4" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.4.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;"></td></tr>
+<tr id="A3.T10.pic1.1.1.5" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.5.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.5.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.5.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.5.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">&gt; Get Photo Description: useful when you want to know what is inside the photo. receives image_path as input. The input to this tool should be a string, representing the image_path.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.6" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.6.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.6.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.6.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.6.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">&gt; Answer Question About The Image: useful when you need an answer for a question based on an image. like: what is the background color of the last image, how many cats in this figure, what is in this figure. The input to this tool should be a comma separated string of two, representing the image_path and the question.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.7" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.7.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.7.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.7.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.7.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">&gt; Detect the Give Object: useful when you only want to detect or find out given objects in the pictureThe input to this tool should be a comma separated string of two, representing the image_path, the text description of the object to be found.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.8" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.8.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.8.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.8.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.8.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">&gt; Generate Image Condition On Pose Image: useful when you want to generate a new real image from both the user description and a human pose image. like: generate a real image of a human from this human pose image, or generate a new real image of a human from this pose. The input to this tool should be a comma separated string of two, representing the image_path and the user description.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.9" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.9.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.9.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.9.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.9.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">&gt; Generate Image Condition On Sketch Image: useful when you want to generate a new real image from both the user description and a scribble image or a sketch image. The input to this tool should be a comma separated string of two, representing the image_path and the user description.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.10" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.10.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;"></td></tr>
+<tr id="A3.T10.pic1.1.1.11" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.11.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.11.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.11.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.11.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">To use a tool, please use the following format:</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.12" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.12.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.12.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.12.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.12.1.1.1.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Thought: Do I need to use a tool? Yes</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.13" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.13.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.13.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.13.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.13.1.1.1.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Action: the action to take, should be one of [Get Photo Description, Answer Question About The Image, Detect the Give Object, Generate Image Condition On Pose Image, Generate Image Condition On Sketch Image]</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.14" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.14.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.14.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.14.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.14.1.1.1.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Action Input: the input to the action</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.15" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.15.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.15.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.15.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.15.1.1.1.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Observation: the result of the action</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.16" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.16.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.16.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.16.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.16.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">When you have a response to say to the Human, or if you do not need to use a tool, you must use the format:</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.17" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.17.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.17.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.17.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.17.1.1.1.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Thought: Do I need to use a tool? No</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.18" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.18.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.18.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.18.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.18.1.1.1.1" class="ltx_text ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">AI: [your response here]</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.19" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.19.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.19.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.19.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.19.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Follow file name rules and do not fake non-existent file names. Remember to provide the image file name loyally from the last tool observation.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.20" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.20.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.20.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.20.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.20.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Previous conversation:</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.21" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.21.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.21.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.21.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.21.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Human: Provide an image named examples/hybowtyx.png. Description: An open bathtub with sliding glass shower door. A bathroom with gray walls and a clear sliding door. A handicap accessible shower and tub with a glass door. A bathtub shower combination with a hand shower and cradle. An enclosed shower with a window and bathtub. Understand the image using tools.</span></span>
+<span id="A3.T10.pic1.1.1.21.1.1.2" class="ltx_p"><span id="A3.T10.pic1.1.1.21.1.1.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">AI: Received.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.22" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.22.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.22.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.22.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.22.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">New input: </span><span id="A3.T10.pic1.1.1.22.1.1.1.2" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">What objects are on the sink?</span></span>
+<span id="A3.T10.pic1.1.1.22.1.1.2" class="ltx_p"><span id="A3.T10.pic1.1.1.22.1.1.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">GPT4Tools needs to use tools to observe images, not directly imagine them. Thoughts and observations in the conversation are only visible to GPT4Tools. When answering human questions, repeat important information. Let’s think step by step.</span></span>
+<span id="A3.T10.pic1.1.1.22.1.1.3" class="ltx_p"><span id="A3.T10.pic1.1.1.22.1.1.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Thought: Do I need to use a tool?</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.23" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.23.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.23.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.23.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.23.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">(</span><span id="A3.T10.pic1.1.1.23.1.1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#CC0000;">✗</span><span id="A3.T10.pic1.1.1.23.1.1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">) </span><span id="A3.T10.pic1.1.1.23.1.1.1.4" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#0000FF;">Response:</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.24" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.24.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.24.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.24.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.24.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Thought: Do I need to use a tool? Yes</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.25" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.25.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.25.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.25.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.25.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#CC0000;">Action: Get Photo Description</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.26" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.26.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.26.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.26.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.26.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Action Input: examples/hybowtyx.png</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.27" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.27.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.27.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.27.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.27.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Observation: The image contains a bathtub with a sliding glass shower door, a bathroom with gray walls, a clear sliding door, a handicap accessible shower and tub with a glass door, a bathtub shower combination with a hand shower and cradle, and an enclosed shower with a window and bathtub.</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.28" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.28.1" class="ltx_td ltx_align_left ltx_align_top ltx_border_t" style="padding-top:-0.9pt;padding-bottom:-0.9pt;"></td></tr>
+<tr id="A3.T10.pic1.1.1.29" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.29.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.29.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.29.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.29.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">(</span><span id="A3.T10.pic1.1.1.29.1.1.1.2" class="ltx_text" style="font-size:90%;--ltx-fg-color:#336600;">✔</span><span id="A3.T10.pic1.1.1.29.1.1.1.3" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">) </span><span id="A3.T10.pic1.1.1.29.1.1.1.4" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#0000FF;">The Ground-truth Response:</span></span>
+<span id="A3.T10.pic1.1.1.29.1.1.2" class="ltx_p"><span id="A3.T10.pic1.1.1.29.1.1.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Thought: Do I need to use a tool? Yes</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.30" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.30.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.30.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.30.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.30.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#336600;">Action: Answer Question About The Image</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.31" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.31.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.31.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.31.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.31.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Action Input: examples/hybowtyx.png, what objects are on the sink</span></span>
+</span></td></tr>
+<tr id="A3.T10.pic1.1.1.32" class="ltx_tr">
+<td id="A3.T10.pic1.1.1.32.1" class="ltx_td ltx_align_left ltx_align_top" style="padding-top:-0.9pt;padding-bottom:-0.9pt;">
+<span id="A3.T10.pic1.1.1.32.1.1" class="ltx_inline-block ltx_align_top" style="width:336.5pt;">
+<span id="A3.T10.pic1.1.1.32.1.1.1" class="ltx_p"><span id="A3.T10.pic1.1.1.32.1.1.1.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Observation: [output_from_vqa_tool]</span></span>
+</span></td></tr>
+</table>
+</span></div></span></span></foreignobject></g></g></svg>
