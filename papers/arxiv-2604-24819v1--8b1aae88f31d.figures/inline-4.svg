@@ -1,0 +1,111 @@
+<svg id="S8.SS3.p1.pic1" class="ltx_picture" height="1383.38" overflow="visible" version="1.1" viewbox="0 0 613.78 1383.38" width="613.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1383.38) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B5D6ED;" fill="#B5D6ED" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 1378.76 C 0 1381.31 2.07 1383.38 4.63 1383.38 L 609.15 1383.38 C 611.71 1383.38 613.78 1381.31 613.78 1378.76 L 613.78 4.63 C 613.78 2.07 611.71 0 609.15 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F1F8FD;" fill="#F1F8FD" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 1365.37 L 613.09 1365.37 L 613.09 4.63 C 613.09 2.45 611.33 0.69 609.15 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 1370.98)"><foreignobject style="--ltx-fo-width:50.89em;--ltx-fo-height:0.55em;--ltx-fo-depth:0.16em;font-size:10pt;" height="9.72" overflow="visible" transform="matrix(1 0 0 -1 0 7.56)" width="704.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S8.SS3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:50.89em;">
+<span id="S8.SS3.p1.pic1.1.1" class="ltx_p"><span id="S8.SS3.p1.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#1B3A5C;">L1 Key Concept Extraction</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 6)"><foreignobject style="--ltx-fo-width:43.26em;--ltx-fo-height:97.94em;--ltx-fo-depth:0.08em;font-size:10pt;" height="1356.39" overflow="visible" transform="matrix(1 0 0 -1 0 1355.23)" width="598.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S8.SS3.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.26em;">
+<span id="S8.SS3.p1.pic1.2.1" class="ltx_p"><span id="S8.SS3.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role.<span id="S8.SS3.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You are a <em id="S8.SS3.p1.pic1.2.1.1.1.1" class="ltx_emph ltx_font_italic">Cross-Domain Ontologist and Terminologist</em>.
+Your task is to extract, standardize, and define the core concepts
+found in a set of atomic factual statements.</span></span></span>
+<span id="S8.SS3.p1.pic1.2.2" class="ltx_p"><span id="S8.SS3.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Goal<span id="S8.SS3.p1.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="S8.SS3.p1.pic1.2.3" class="ltx_p"><span id="S8.SS3.p1.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Create a <span id="S8.SS3.p1.pic1.2.3.1.1" class="ltx_text ltx_font_bold">Dictionary of Concepts</span> (L1 Knowledge)
+derived from the L2 statements.
+This ensures that all entities used in the knowledge base
+are clearly defined, categorized, and traceable
+to their source statements.</span></span>
+<span id="S8.SS3.p1.pic1.2.4" class="ltx_p"><span id="S8.SS3.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Extraction Procedure<span id="S8.SS3.p1.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S8.I8" class="ltx_enumerate">
+<span id="S8.I8.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S8.I8.i1.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i1.p1.1" class="ltx_p"><span id="S8.I8.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Term Collection.</span><span id="S8.I8.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+Scan all </span><span id="S8.I8.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">subject</span><span id="S8.I8.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and </span><span id="S8.I8.i1.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">object</span><span id="S8.I8.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> fields
+in the L2 statements.
+Collect every unique term.</span></span>
+</span></span>
+<span id="S8.I8.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S8.I8.i2.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i2.p1.1" class="ltx_p"><span id="S8.I8.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Deduplication and Canonicalization.</span><span id="S8.I8.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+Merge lexical variations into a single canonical entry
+(e.g., “The defendant” and “Defendant party”
+</span><math id="S8.I8.i2.p1.m1" class="ltx_Math" alttext="\rightarrow" display="inline" intent=":literal"><semantics><mo style="--ltx-fg-color:#000000;" mathcolor="#000000" stretchy="false">→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math><span id="S8.I8.i2.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> “Defendant”).
+Choose the most standard, professional name
+for the given domain.</span></span>
+</span></span>
+<span id="S8.I8.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S8.I8.i3.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i3.p1.1" class="ltx_p"><span id="S8.I8.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Context-Aware Definition.</span><span id="S8.I8.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+Provide a concise definition (1–2 sentences) for each concept.
+The definition must fit the context of the source statements.
+For example, if the domain is Law, define “Bond”
+as a financial instrument, not a chemical connection.
+Use the </span><span id="S8.I8.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">predicate</span><span id="S8.I8.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> and </span><span id="S8.I8.i3.p1.1.5" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">source_quote</span><span id="S8.I8.i3.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">
+fields in L2 as context clues.</span></span>
+</span></span>
+<span id="S8.I8.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="S8.I8.i4.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i4.p1.1" class="ltx_p"><span id="S8.I8.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Typing.</span><span id="S8.I8.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+Assign a category type relevant to the domain
+(e.g., Legal Entity, Chemical Element,
+Physiological Structure, Abstract Concept).</span></span>
+</span></span>
+<span id="S8.I8.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">5.</span> 
+<span id="S8.I8.i5.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i5.p1.1" class="ltx_p"><span id="S8.I8.i5.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Traceability Annotation.</span><span id="S8.I8.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">
+For each concept, record:</span></span>
+<span id="S8.I8.i5.I1" class="ltx_itemize">
+<span id="S8.I8.i5.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S8.I8.i5.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S8.I8.i5.I1.i1.p1.1" class="ltx_p"><span id="S8.I8.i5.I1.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">parent_statement_ids</span><span id="S8.I8.i5.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">:
+All </span><span id="S8.I8.i5.I1.i1.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">statement_id</span><span id="S8.I8.i5.I1.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> values from input statements
+where this term appears as subject or object.</span></span>
+</span></span>
+<span id="S8.I8.i5.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S8.I8.i5.I1.i2.p1" class="ltx_para">
+<span id="S8.I8.i5.I1.i2.p1.1" class="ltx_p"><span id="S8.I8.i5.I1.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CID</span><span id="S8.I8.i5.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">:
+All unique CID values from the corresponding
+source statements.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="S8.SS3.p1.pic1.2.5" class="ltx_p"><span id="S8.SS3.p1.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Key Constraints<span id="S8.SS3.p1.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S8.I9" class="ltx_itemize">
+<span id="S8.I9.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S8.I9.i1.p1" class="ltx_para ltx_noindent">
+<span id="S8.I9.i1.p1.1" class="ltx_p"><span id="S8.I9.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Relevance</span><span id="S8.I9.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Only define concepts that
+actually appear in the L2 statements.
+Do not introduce external terms.</span></span>
+</span></span>
+<span id="S8.I9.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S8.I9.i2.p1" class="ltx_para ltx_noindent">
+<span id="S8.I9.i2.p1.1" class="ltx_p"><span id="S8.I9.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Conciseness</span><span id="S8.I9.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Each definition must be
+1–2 sentences. Do not provide encyclopedic entries.</span></span>
+</span></span>
+<span id="S8.I9.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S8.I9.i3.p1" class="ltx_para">
+<span id="S8.I9.i3.p1.1" class="ltx_p"><span id="S8.I9.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Completeness</span><span id="S8.I9.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: </span><span id="S8.I9.i3.p1.1.3" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">parent_statement_ids</span><span id="S8.I9.i3.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">
+must contain </span><em id="S8.I9.i3.p1.1.5" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">all</em><span id="S8.I9.i3.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;"> statement IDs where the term appears.
+</span><span id="S8.I9.i3.p1.1.7" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CID</span><span id="S8.I9.i3.p1.1.8" class="ltx_text" style="--ltx-fg-color:#000000;"> must contain </span><em id="S8.I9.i3.p1.1.9" class="ltx_emph ltx_font_italic" style="--ltx-fg-color:#000000;">all</em><span id="S8.I9.i3.p1.1.10" class="ltx_text" style="--ltx-fg-color:#000000;"> unique CID values
+from those statements.
+If a concept appears in multiple statements,
+include every corresponding ID.</span></span>
+</span></span>
+</span>
+<span id="S8.SS3.p1.pic1.2.6" class="ltx_p"><span id="S8.SS3.p1.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input<span id="S8.SS3.p1.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="S8.SS3.p1.pic1.2.7" class="ltx_p"><span id="S8.SS3.p1.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">L2 Statements: <span id="S8.SS3.p1.pic1.2.7.1.1" class="ltx_text ltx_font_typewriter">{L2_STATEMENTS_INPUT}</span></span></span>
+<span id="S8.SS3.p1.pic1.2.8" class="ltx_p"><span id="S8.SS3.p1.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output requirements (must be strictly followed)<span id="S8.SS3.p1.pic1.2.8.1.1" class="ltx_text"></span></span></span>
+<span id="S8.SS3.p1.pic1.2.9" class="ltx_p"><span id="S8.SS3.p1.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return <span id="S8.SS3.p1.pic1.2.9.1.1" class="ltx_text ltx_font_bold">only</span> a valid JSON array;
+do not include markdown code blocks, explanations,
+or any text before or after the JSON.
+Start directly with <span id="S8.SS3.p1.pic1.2.9.1.2" class="ltx_text ltx_font_typewriter">[</span> and end with <span id="S8.SS3.p1.pic1.2.9.1.3" class="ltx_text ltx_font_typewriter">]</span>.</span></span>
+<span id="S8.SS3.p1.pic1.2.10" class="ltx_p"><span id="S8.SS3.p1.pic1.2.10.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">[
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.1" class="ltx_text ltx_font_serif">  </span>{
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.2" class="ltx_text ltx_font_serif">   </span>&quot;concept_id&quot;: &quot;concept-001&quot;,
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.3" class="ltx_text ltx_font_serif">   </span>&quot;term&quot;: &quot;String (Canonical Name)&quot;,
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.4" class="ltx_text ltx_font_serif">   </span>&quot;type&quot;: &quot;String (Category)&quot;,
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.5" class="ltx_text ltx_font_serif">   </span>&quot;definition&quot;: &quot;String (Context-aware definition)&quot;,
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.6" class="ltx_text ltx_font_serif">   </span>&quot;parent_statement_ids&quot;: [&quot;stmt-001&quot;, &quot;stmt-003&quot;],
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.7" class="ltx_text ltx_font_serif">   </span>&quot;CID&quot;: [&quot;cid-001&quot;, &quot;cid-002&quot;]
+<br class="ltx_break"><span id="S8.SS3.p1.pic1.2.10.1.8" class="ltx_text ltx_font_serif">  </span>}
+<br class="ltx_break">]<span id="S8.SS3.p1.pic1.2.10.1.9" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

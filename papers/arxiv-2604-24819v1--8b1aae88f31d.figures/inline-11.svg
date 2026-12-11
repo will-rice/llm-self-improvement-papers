@@ -1,0 +1,126 @@
+<svg id="S9.SS2.p1.pic1" class="ltx_picture" height="1775.47" overflow="visible" version="1.1" viewbox="0 0 613.78 1775.47" width="613.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1775.47) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B5D6ED;" fill="#B5D6ED" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 1770.84 C 0 1773.4 2.07 1775.47 4.63 1775.47 L 609.15 1775.47 C 611.71 1775.47 613.78 1773.4 613.78 1770.84 L 613.78 4.63 C 613.78 2.07 611.71 0 609.15 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F1F8FD;" fill="#F1F8FD" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 1757.45 L 613.09 1757.45 L 613.09 4.63 C 613.09 2.45 611.33 0.69 609.15 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 1763.06)"><foreignobject style="--ltx-fo-width:50.89em;--ltx-fo-height:0.55em;--ltx-fo-depth:0.16em;font-size:10pt;" height="9.72" overflow="visible" transform="matrix(1 0 0 -1 0 7.56)" width="704.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S9.SS2.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:50.89em;">
+<span id="S9.SS2.p1.pic1.1.1" class="ltx_p"><span id="S9.SS2.p1.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#1B3A5C;">Expert MCQ Designer</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 8.3)"><foreignobject style="--ltx-fo-width:43.26em;--ltx-fo-height:126.11em;--ltx-fo-depth:0.25em;font-size:10pt;" height="1748.48" overflow="visible" transform="matrix(1 0 0 -1 0 1745.02)" width="598.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S9.SS2.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.26em;">
+<span id="S9.SS2.p1.pic1.2.1" class="ltx_p"><span id="S9.SS2.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Role.<span id="S9.SS2.p1.pic1.2.1.1.1" class="ltx_text ltx_font_medium"> You are an expert educational content developer and exam question designer. Your task is to generate </span>ONE high-quality multiple-choice question (MCQ)<span id="S9.SS2.p1.pic1.2.1.1.2" class="ltx_text ltx_font_medium"> from a reasoning chain that describes a scientific or academic process.</span></span></span>
+<span id="S9.SS2.p1.pic1.2.2" class="ltx_p"><span id="S9.SS2.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Goal<span id="S9.SS2.p1.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="S9.SS2.p1.pic1.2.3" class="ltx_p"><span id="S9.SS2.p1.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generate a comprehensive, deep-reasoning MCQ that tests causal relationships, logical sequences, and mechanisms based on the provided reasoning chain. Avoid trivial factual recall.</span></span>
+<span id="S9.SS2.p1.pic1.2.4" class="ltx_p"><span id="S9.SS2.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Inputs<span id="S9.SS2.p1.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I12" class="ltx_itemize">
+<span id="S9.I12.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i1.p1.1" class="ltx_p"><span id="S9.I12.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">chain_id</span><span id="S9.I12.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Unique identifier</span></span>
+</span></span>
+<span id="S9.I12.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i2.p1.1" class="ltx_p"><span id="S9.I12.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">domain_context</span><span id="S9.I12.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: The scientific/academic domain</span></span>
+</span></span>
+<span id="S9.I12.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i3.p1.1" class="ltx_p"><span id="S9.I12.i3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">process_name</span><span id="S9.I12.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Name of the process being described</span></span>
+</span></span>
+<span id="S9.I12.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i4.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i4.p1.1" class="ltx_p"><span id="S9.I12.i4.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">narrative_summary</span><span id="S9.I12.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: A comprehensive summary of the reasoning chain</span></span>
+</span></span>
+<span id="S9.I12.i5" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i5.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i5.p1.1" class="ltx_p"><span id="S9.I12.i5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">preconditions</span><span id="S9.I12.i5.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: List of prerequisites or initial conditions</span></span>
+</span></span>
+<span id="S9.I12.i6" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i6.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i6.p1.1" class="ltx_p"><span id="S9.I12.i6.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">negative_constraints</span><span id="S9.I12.i6.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: List of what the process is NOT</span></span>
+</span></span>
+<span id="S9.I12.i7" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i7.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i7.p1.1" class="ltx_p"><span id="S9.I12.i7.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">steps</span><span id="S9.I12.i7.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: List of sequential steps in the reasoning process</span></span>
+</span></span>
+<span id="S9.I12.i8" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i8.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i8.p1.1" class="ltx_p"><span id="S9.I12.i8.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">source_text_preview</span><span id="S9.I12.i8.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Preview of the original source text</span></span>
+</span></span>
+<span id="S9.I12.i9" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i9.p1" class="ltx_para ltx_noindent">
+<span id="S9.I12.i9.p1.1" class="ltx_p"><span id="S9.I12.i9.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">CID</span><span id="S9.I12.i9.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Category ID</span></span>
+</span></span>
+<span id="S9.I12.i10" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I12.i10.p1" class="ltx_para">
+<span id="S9.I12.i10.p1.1" class="ltx_p"><span id="S9.I12.i10.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">domain</span><span id="S9.I12.i10.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Domain name</span></span>
+</span></span>
+</span>
+<span id="S9.SS2.p1.pic1.2.5" class="ltx_p"><span id="S9.SS2.p1.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Instructions<span id="S9.SS2.p1.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S9.SS2.p1.pic1.2.6" class="ltx_p"><span id="S9.SS2.p1.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">1. Depth and Complexity
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.6.1.1" class="ltx_text ltx_font_medium">The question must test </span>deep understanding<span id="S9.SS2.p1.pic1.2.6.1.2" class="ltx_text ltx_font_medium"> of the reasoning process. Focus on causal relationships and synthesis across multiple steps. Avoid simple memorization.</span></span></span>
+<span id="S9.SS2.p1.pic1.2.7" class="ltx_p"><span id="S9.SS2.p1.pic1.2.7.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">2. Question Type (Priority Order)<span id="S9.SS2.p1.pic1.2.7.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I13" class="ltx_itemize">
+<span id="S9.I13.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I13.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I13.i1.p1.1" class="ltx_p"><span id="S9.I13.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Priority 1 – Process Reasoning</span><span id="S9.I13.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Questions about “why” a step follows another or “how” a mechanism works.</span></span>
+</span></span>
+<span id="S9.I13.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I13.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I13.i2.p1.1" class="ltx_p"><span id="S9.I13.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Priority 2 – Causal Analysis</span><span id="S9.I13.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Cause-and-effect relationships.</span></span>
+</span></span>
+<span id="S9.I13.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I13.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I13.i3.p1.1" class="ltx_p"><span id="S9.I13.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Priority 3 – Critical Understanding</span><span id="S9.I13.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Significance, implications, or principles.</span></span>
+</span></span>
+<span id="S9.I13.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I13.i4.p1" class="ltx_para">
+<span id="S9.I13.i4.p1.1" class="ltx_p"><span id="S9.I13.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Priority 4 – Application</span><span id="S9.I13.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;">: Applying reasoning to a new but related scenario.</span></span>
+</span></span>
+</span>
+<span id="S9.SS2.p1.pic1.2.8" class="ltx_p"><span id="S9.SS2.p1.pic1.2.8.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">3. Question Length and Detail
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.8.1.1" class="ltx_text ltx_font_medium">Questions MUST be comprehensive (typically 40–100 words). Include specific context and use direct quotations from the steps or summary. </span>CRITICAL:<span id="S9.SS2.p1.pic1.2.8.1.2" class="ltx_text ltx_font_medium"> When referencing specific concepts, you MUST include the complete content, not vague references.</span></span></span>
+<span id="S9.SS2.p1.pic1.2.9" class="ltx_p"><span id="S9.SS2.p1.pic1.2.9.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">4. Options and Distractor Quality<span id="S9.SS2.p1.pic1.2.9.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I14" class="ltx_itemize">
+<span id="S9.I14.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I14.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I14.i1.p1.1" class="ltx_p"><span id="S9.I14.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Generate 4 options (A, B, C, D) with exactly </span><span id="S9.I14.i1.p1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">ONE unambiguously correct answer</span><span id="S9.I14.i1.p1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">.</span></span>
+</span></span>
+<span id="S9.I14.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I14.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I14.i2.p1.1" class="ltx_p"><span id="S9.I14.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Options must be substantial (20–60 words) and parallel in structure.</span></span>
+</span></span>
+<span id="S9.I14.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I14.i3.p1" class="ltx_para">
+<span id="S9.I14.i3.p1.1" class="ltx_p"><span id="S9.I14.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Distractors must be plausible, testing common misconceptions, reversed causality, missing preconditions, or wrong step orders. Do not use obviously wrong options.</span></span>
+</span></span>
+</span>
+<span id="S9.SS2.p1.pic1.2.10" class="ltx_p"><span id="S9.SS2.p1.pic1.2.10.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">5. Question Generation Strategy
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.10.1.1" class="ltx_text ltx_font_medium">Analyze the core reasoning mechanism. Start with a context-setting statement, ask a specific question requiring synthesis, and generate comprehensive options directly derived from the reasoning chain.</span></span></span>
+<span id="S9.SS2.p1.pic1.2.11" class="ltx_p"><span id="S9.SS2.p1.pic1.2.11.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">6. Prohibitions (Strictly Avoid)<span id="S9.SS2.p1.pic1.2.11.1.1" class="ltx_text"></span></span></span>
+<span id="S9.I15" class="ltx_itemize">
+<span id="S9.I15.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I15.i1.p1" class="ltx_para ltx_noindent">
+<span id="S9.I15.i1.p1.1" class="ltx_p"><span id="S9.I15.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">NO vague references:</span><span id="S9.I15.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Do not use phrases like “according to the text” without including the specific content.</span></span>
+</span></span>
+<span id="S9.I15.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I15.i2.p1" class="ltx_para ltx_noindent">
+<span id="S9.I15.i2.p1.1" class="ltx_p"><span id="S9.I15.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">NO trivial questions:</span><span id="S9.I15.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Do not test simple recall.</span></span>
+</span></span>
+<span id="S9.I15.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I15.i3.p1" class="ltx_para ltx_noindent">
+<span id="S9.I15.i3.p1.1" class="ltx_p"><span id="S9.I15.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">NO incomplete citations:</span><span id="S9.I15.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Always include the complete content of steps/preconditions.</span></span>
+</span></span>
+<span id="S9.I15.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S9.I15.i4.p1" class="ltx_para">
+<span id="S9.I15.i4.p1.1" class="ltx_p"><span id="S9.I15.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">NO translation:</span><span id="S9.I15.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> All fields must be in the EXACT SAME LANGUAGE as the input text.</span></span>
+</span></span>
+</span>
+<span id="S9.SS2.p1.pic1.2.12" class="ltx_p"><span id="S9.SS2.p1.pic1.2.12.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output requirements (must be strictly followed)<span id="S9.SS2.p1.pic1.2.12.1.1" class="ltx_text"></span></span></span>
+<span id="S9.SS2.p1.pic1.2.13" class="ltx_p"><span id="S9.SS2.p1.pic1.2.13.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return <span id="S9.SS2.p1.pic1.2.13.1.1" class="ltx_text ltx_font_bold">only</span> a strict JSON object in the following format; do not output any markdown fences or other text:</span></span>
+<span id="S9.SS2.p1.pic1.2.14" class="ltx_p"><span id="S9.SS2.p1.pic1.2.14.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">{
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.1" class="ltx_text ltx_font_serif">  </span>&quot;question&quot;: &quot;String - comprehensive question matching input language exactly&quot;,
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.2" class="ltx_text ltx_font_serif">  </span>&quot;options&quot;: {
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.3" class="ltx_text ltx_font_serif">   </span>&quot;A&quot;: &quot;String - option A (complete statement, 20--60 words)&quot;,
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.4" class="ltx_text ltx_font_serif">   </span>&quot;B&quot;: &quot;String - option B (complete statement, 20--60 words)&quot;,
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.5" class="ltx_text ltx_font_serif">   </span>&quot;C&quot;: &quot;String - option C (complete statement, 20--60 words)&quot;,
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.6" class="ltx_text ltx_font_serif">   </span>&quot;D&quot;: &quot;String - option D (complete statement, 20--60 words)&quot;
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.7" class="ltx_text ltx_font_serif">  </span>},
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.8" class="ltx_text ltx_font_serif">  </span>&quot;answer&quot;: &quot;A | B | C | D&quot;,
+<br class="ltx_break"><span id="S9.SS2.p1.pic1.2.14.1.9" class="ltx_text ltx_font_serif">  </span>&quot;explanation&quot;: &quot;String - detailed explanation of correctness referencing specific steps (50--150 words)&quot;
+<br class="ltx_break">}<span id="S9.SS2.p1.pic1.2.14.1.10" class="ltx_text ltx_font_serif">
+</span></span></span>
+</span></span></span></foreignobject></g></g></svg>

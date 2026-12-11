@@ -1,0 +1,38 @@
+<svg id="A2.SS2.p2.pic1" class="ltx_picture" height="258.1" overflow="visible" version="1.1" viewbox="0 0 650 258.1" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,258.1) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#4D4D4D;" fill="#4D4D4D" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 252.2 C 0 255.46 2.64 258.1 5.91 258.1 L 644.09 258.1 C 647.36 258.1 650 255.46 650 252.2 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FBF9F4;" fill="#FBF9F4" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 233.99 L 648.03 233.99 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 242.59)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="606.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.SS2.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.85em;">
+<span id="A2.SS2.p2.pic1.1.1" class="ltx_p"><span id="A2.SS2.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Grading Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.2)"><foreignobject style="--ltx-fo-width:43.85em;--ltx-fo-height:14.89em;--ltx-fo-depth:0.18em;font-size:10pt;" class="ltx_minipage" height="208.4" overflow="visible" transform="matrix(1 0 0 -1 0 205.98)" width="59.66em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><pre id="A2.SS2.p2.pic1.2" class="ltx_verbatim ltx_font_typewriter" style="font-size:70%;--ltx-fg-color:#000000;">Judge whether the following [response] to [question] is correct or not
+based on the precise and unambiguous [correct_answer] below.
+
+[question]: {QUESTION}
+
+[response]: {RESPONSE}
+
+[correct_answer]: {CORRECT_ANSWER}
+
+Your judgement must be in the format and criteria specified below:
+
+extracted_final_answer: The final exact answer extracted from the [response].
+
+correct_answer: Repeat the [correct_answer] given above.
+
+reasoning: Explain why the extracted_final_answer is correct or incorrect based on
+[correct_answer], in the context of this [question]. You should judge
+whether the extracted_final_answer is semantically equivalent to
+[correct_answer], allowing the extracted_final_answer to be string
+variations of [correct_answer]. You should also allow the
+extracted_final_answer to be more precise or verbose than
+[correct_answer], as long as its additional details are correct.
+Do not comment on any background to the problem, do not attempt to
+solve the problem, do not argue for any answer different than
+[correct_answer], focus only on whether the answers are
+semantically equivalent.
+
+correct: Answer ’yes’ if extracted_final_answer matches the [correct_answer]
+given above, or is within a small margin of error for numerical
+problems. Answer ’no’ otherwise, i.e. if there is any inconsistency,
+ambiguity, non-equivalency, or if the extracted answer is incorrect.
+
+confidence: The extracted confidence score between 0|%
+
+</pre></span></span></foreignobject></g></g></svg>

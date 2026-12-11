@@ -1,0 +1,120 @@
+<svg id="S10.SS5.p1.pic1" class="ltx_picture" height="1516.88" overflow="visible" version="1.1" viewbox="0 0 613.78 1516.88" width="613.78"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1516.88) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B5D6ED;" fill="#B5D6ED" fill-opacity="1.0"><path style="stroke:none" d="M 0 4.63 L 0 1512.25 C 0 1514.81 2.07 1516.88 4.63 1516.88 L 609.15 1516.88 C 611.71 1516.88 613.78 1514.81 613.78 1512.25 L 613.78 4.63 C 613.78 2.07 611.71 0 609.15 0 L 4.63 0 C 2.07 0 0 2.07 0 4.63 Z" /></g><g style="--ltx-fill-color:#F1F8FD;" fill="#F1F8FD" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 4.63 L 0.69 1497.51 L 613.09 1497.51 L 613.09 4.63 C 613.09 2.45 611.33 0.69 609.15 0.69 L 4.63 0.69 C 2.45 0.69 0.69 2.45 0.69 4.63 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 1503.74)"><foreignobject style="--ltx-fo-width:50.89em;--ltx-fo-height:0.6em;--ltx-fo-depth:0.2em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.3)" width="704.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S10.SS5.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:50.89em;">
+<span id="S10.SS5.p1.pic1.1.1" class="ltx_p"><span id="S10.SS5.p1.pic1.1.1.1" class="ltx_text" style="font-size:80%;--ltx-fg-color:#1B3A5C;">Evaluation Diagnostic Report (Qwen2.5-7B-SFT)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 7.61 47.05)"><foreignobject style="--ltx-fo-width:43.26em;--ltx-fo-height:104.53em;--ltx-fo-depth:3.05em;font-size:10pt;" height="1488.53" overflow="visible" transform="matrix(1 0 0 -1 0 1446.33)" width="598.6"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S10.SS5.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.26em;">
+<span id="S10.SS5.p1.pic1.2.1" class="ltx_p"><span id="S10.SS5.p1.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Global Evaluation Metrics<span id="S10.SS5.p1.pic1.2.1.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I18" class="ltx_itemize">
+<span id="S10.I18.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I18.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I18.i1.p1.1" class="ltx_p"><span id="S10.I18.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Model Name:</span><span id="S10.I18.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Qwen2.5-7B-SFT</span></span>
+</span></span>
+<span id="S10.I18.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I18.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I18.i2.p1.1" class="ltx_p"><span id="S10.I18.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Timestamp:</span><span id="S10.I18.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 20260210_220124</span></span>
+</span></span>
+<span id="S10.I18.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I18.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I18.i3.p1.1" class="ltx_p"><span id="S10.I18.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Overall Accuracy:</span><span id="S10.I18.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 65.86% (Correct: 9,268 / Total: 14,072)</span></span>
+</span></span>
+<span id="S10.I18.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I18.i4.p1" class="ltx_para">
+<span id="S10.I18.i4.p1.1" class="ltx_p"><span id="S10.I18.i4.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Error Samples Count:</span><span id="S10.I18.i4.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> 4,804</span></span>
+</span></span>
+</span>
+<span id="S10.SS5.p1.pic1.2.2" class="ltx_p"><span id="S10.SS5.p1.pic1.2.2.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Subject-wise Performance (Truncated)<span id="S10.SS5.p1.pic1.2.2.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I19" class="ltx_itemize">
+<span id="S10.I19.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I19.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I19.i1.p1.1" class="ltx_p"><span id="S10.I19.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Subject-001-en:</span><span id="S10.I19.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Accuracy 64.6% (Total: 1000, Error: 354)</span></span>
+</span></span>
+<span id="S10.I19.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I19.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I19.i2.p1.1" class="ltx_p"><span id="S10.I19.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Subject-002-en:</span><span id="S10.I19.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Accuracy 65.0% (Total: 1000, Error: 350)</span></span>
+</span></span>
+<span id="S10.I19.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I19.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I19.i3.p1.1" class="ltx_p"><span id="S10.I19.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Subject-003-en:</span><span id="S10.I19.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Accuracy 63.0% (Total: 1000, Error: 370)</span></span>
+</span></span>
+<span id="S10.I19.i4" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I19.i4.p1" class="ltx_para">
+<span id="S10.I19.i4.p1.1" class="ltx_p"><span id="S10.I19.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">…(Additional 13 subjects omitted for brevity) …</span></span>
+</span></span>
+</span>
+<span id="S10.SS5.p1.pic1.2.3" class="ltx_p"><span id="S10.SS5.p1.pic1.2.3.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Error Pattern Analysis<span id="S10.SS5.p1.pic1.2.3.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I20" class="ltx_itemize">
+<span id="S10.I20.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I20.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I20.i1.p1.1" class="ltx_p"><span id="S10.I20.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">By Issue Type:</span><span id="S10.I20.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> </span><span id="S10.I20.i1.p1.1.3" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">concept_gap</span><span id="S10.I20.i1.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;">: 1,509 samples; </span><span id="S10.I20.i1.p1.1.5" class="ltx_text ltx_font_italic" style="--ltx-fg-color:#000000;">capability_deficit</span><span id="S10.I20.i1.p1.1.6" class="ltx_text" style="--ltx-fg-color:#000000;">: 3,093 samples.</span></span>
+</span></span>
+<span id="S10.I20.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I20.i2.p1" class="ltx_para">
+<span id="S10.I20.i2.p1.1" class="ltx_p"><span id="S10.I20.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">By Question Type:</span><span id="S10.I20.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Multiple-choice: 4,787; Single-choice: 17.</span></span>
+</span></span>
+</span>
+<span id="S10.SS5.p1.pic1.2.4" class="ltx_p"><span id="S10.SS5.p1.pic1.2.4.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Representative Error Sample: Index 3 (Concept Gap)<span id="S10.SS5.p1.pic1.2.4.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I21" class="ltx_itemize">
+<span id="S10.I21.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I21.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I21.i1.p1.1" class="ltx_p"><span id="S10.I21.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="S10.I21.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> In the analysis method of Fresnel half-wave strips for single-slit Fraunhofer diffraction …(truncated)</span></span>
+</span></span>
+<span id="S10.I21.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I21.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I21.i2.p1.1" class="ltx_p"><span id="S10.I21.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Ground Truth:</span><span id="S10.I21.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> A,B,D  </span><span id="S10.I21.i2.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Model Prediction:</span><span id="S10.I21.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> A,B,C,D</span></span>
+</span></span>
+<span id="S10.I21.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I21.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I21.i3.p1.1" class="ltx_p"><span id="S10.I21.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Diagnosis:</span></span>
+<span id="S10.I21.i3.I1" class="ltx_itemize">
+<span id="S10.I21.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S10.I21.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="S10.I21.i3.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I21.i3.I1.i1.p1.1" class="ltx_p"><span id="S10.I21.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Key Concept:</span><span id="S10.I21.i3.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Interference in diffraction patterns</span></span>
+</span></span>
+<span id="S10.I21.i3.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item"><span id="S10.I21.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="S10.I21.i3.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I21.i3.I1.i2.p1.1" class="ltx_p"><span id="S10.I21.i3.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reasoning:</span><span id="S10.I21.i3.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The model incorrectly included option C, indicating a misunderstanding of the specific conditions required for the formation of bright and dark fringes.</span></span>
+</span></span>
+<span id="S10.I21.i3.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item"><span id="S10.I21.i3.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="S10.I21.i3.I1.i3.p1" class="ltx_para">
+<span id="S10.I21.i3.I1.i3.p1.1" class="ltx_p"><span id="S10.I21.i3.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Recommendation:</span><span id="S10.I21.i3.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Review the principles of diffraction and interference.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="S10.SS5.p1.pic1.2.5" class="ltx_p"><span id="S10.SS5.p1.pic1.2.5.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Representative Error Sample: Index 7 (Capability Deficit)<span id="S10.SS5.p1.pic1.2.5.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I22" class="ltx_itemize">
+<span id="S10.I22.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I22.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I22.i1.p1.1" class="ltx_p"><span id="S10.I22.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Question:</span><span id="S10.I22.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> According to the derivation mechanism of the equilibrium equations for a curved slender rod …(truncated)</span></span>
+</span></span>
+<span id="S10.I22.i2" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I22.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I22.i2.p1.1" class="ltx_p"><span id="S10.I22.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Ground Truth:</span><span id="S10.I22.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> A,B,C  </span><span id="S10.I22.i2.p1.1.3" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Model Prediction:</span><span id="S10.I22.i2.p1.1.4" class="ltx_text" style="--ltx-fg-color:#000000;"> A,B,C,D</span></span>
+</span></span>
+<span id="S10.I22.i3" class="ltx_item" style="list-style-type:none;padding-top:2.0pt;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I22.i3.p1" class="ltx_para ltx_noindent">
+<span id="S10.I22.i3.p1.1" class="ltx_p"><span id="S10.I22.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Diagnosis:</span></span>
+<span id="S10.I22.i3.I1" class="ltx_itemize">
+<span id="S10.I22.i3.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item"><span id="S10.I22.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="S10.I22.i3.I1.i1.p1" class="ltx_para ltx_noindent">
+<span id="S10.I22.i3.I1.i1.p1.1" class="ltx_p"><span id="S10.I22.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Key Concept:</span><span id="S10.I22.i3.I1.i1.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Equilibrium equations for curved slender rods</span></span>
+</span></span>
+<span id="S10.I22.i3.I1.i2" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item"><span id="S10.I22.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="S10.I22.i3.I1.i2.p1" class="ltx_para ltx_noindent">
+<span id="S10.I22.i3.I1.i2.p1.1" class="ltx_p"><span id="S10.I22.i3.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Reasoning:</span><span id="S10.I22.i3.I1.i2.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> The model incorrectly included option D, indicating a failure to accurately assess the prerequisites for the equilibrium equations.</span></span>
+</span></span>
+<span id="S10.I22.i3.I1.i3" class="ltx_item" style="list-style-type:none;padding-top:1.0pt;"><span class="ltx_tag ltx_tag_item"><span id="S10.I22.i3.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<span id="S10.I22.i3.I1.i3.p1" class="ltx_para">
+<span id="S10.I22.i3.I1.i3.p1.1" class="ltx_p"><span id="S10.I22.i3.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Recommendation:</span><span id="S10.I22.i3.I1.i3.p1.1.2" class="ltx_text" style="--ltx-fg-color:#000000;"> Enhance the model’s reasoning capabilities by training on multi-step problems.</span></span>
+</span></span>
+</span>
+</span></span>
+</span>
+<span id="S10.SS5.p1.pic1.2.6" class="ltx_p"><span id="S10.SS5.p1.pic1.2.6.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Other Samples<span id="S10.SS5.p1.pic1.2.6.1.1" class="ltx_text"></span></span></span>
+<span id="S10.I23" class="ltx_itemize">
+<span id="S10.I23.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S10.I23.i1.p1" class="ltx_para">
+<span id="S10.I23.i1.p1.1" class="ltx_p"><span id="S10.I23.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">…(Additional 4,802 error samples omitted) …</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
