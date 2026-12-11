@@ -1,0 +1,22 @@
+<svg id="S1.p8.pic1" class="ltx_picture" height="323.5" overflow="visible" version="1.1" viewbox="0 0 477.38 323.5" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,323.5) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#EBF5FF;" fill="#EBF5FF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 323.5 L 477.38 323.5 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#EBF5FF;" fill="#EBF5FF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 323.5 L 477.38 323.5 L 477.38 0 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 19.68 244.2)"><foreignobject style="--ltx-fo-width:31.66em;--ltx-fo-height:4.88em;--ltx-fo-depth:16.79em;font-size:10pt;" height="299.88" overflow="visible" transform="matrix(1 0 0 -1 0 67.49)" width="438.09"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S1.p8.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:31.66em;">
+<span id="S1.p8.pic1.1.1" class="ltx_p"><span id="S1.p8.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">To summarize, our <span id="S1.p8.pic1.1.1.1.1" class="ltx_text ltx_font_bold">main contributions</span> are:</span></span>
+<span id="S1.I1" class="ltx_enumerate">
+<span id="S1.I1.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="S1.I1.i1.p1" class="ltx_para">
+<span id="S1.I1.i1.p1.1" class="ltx_p"><span id="S1.I1.i1.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">We propose a self-distillation method that turns pretrained caption-conditioned video diffusion models into instruction-conditioned task solvers, without requiring paired task-execution videos.</span></span>
+</span></span>
+<span id="S1.I1.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="S1.I1.i2.p1" class="ltx_para">
+<span id="S1.I1.i2.p1.1" class="ltx_p"><span id="S1.I1.i2.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">We augment this distillation procedure with reinforcement learning from VLM feedback, allowing the task-executing model to surpass its teacher under our VLM-based evaluation and remain competitive with methods trained using curated task-specific supervision.</span></span>
+</span></span>
+<span id="S1.I1.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">3.</span> 
+<span id="S1.I1.i3.p1" class="ltx_para">
+<span id="S1.I1.i3.p1.1" class="ltx_p"><span id="S1.I1.i3.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">We provide a task-solution prompt dataset that leverages VLMs to derive tasks and detailed execution descriptions from unlabeled scene images.</span></span>
+</span></span>
+<span id="S1.I1.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">4.</span> 
+<span id="S1.I1.i4.p1" class="ltx_para">
+<span id="S1.I1.i4.p1.1" class="ltx_p"><span id="S1.I1.i4.p1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">We provide a benchmark for evaluating general task solving in generated videos.</span></span>
+</span></span>
+</span>
+</span></span></span></foreignobject></g></g></svg>
