@@ -1,0 +1,141 @@
+<svg id="A1.T25.p1.pic1" class="ltx_picture" height="909.35" overflow="visible" version="1.1" viewbox="0 0 650 909.35" width="650"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,909.35) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 903.44 C 0 906.7 2.64 909.35 5.91 909.35 L 644.09 909.35 C 647.36 909.35 650 906.7 650 903.44 L 650 5.91 C 650 2.64 647.36 0 644.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FDFDFD;" fill="#FDFDFD" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 885.24 L 648.03 885.24 L 648.03 5.91 C 648.03 3.73 646.27 1.97 644.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#F5F6F6;" fill="#F5F6F6" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 887.21 L 1.97 903.44 C 1.97 905.62 3.73 907.38 5.91 907.38 L 644.09 907.38 C 646.27 907.38 648.03 905.62 648.03 903.44 L 648.03 887.21 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 893.83)"><foreignobject style="--ltx-fo-width:38.13em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="527.61"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.T25.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.13em;">
+<span id="A1.T25.p1.pic1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt Format for SQLite to MySQL Conversion</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 440.14)"><foreignobject style="--ltx-fo-width:43.73em;--ltx-fo-height:31.31em;--ltx-fo-depth:30.81em;font-size:10pt;" class="ltx_minipage" height="859.66" overflow="visible" transform="matrix(1 0 0 -1 0 433.29)" width="43.85em"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<table id="A1.T25.p1.pic1.2" class="ltx_tabular ltx_centering ltx_align_middle">
+<tr id="A1.T25.p1.pic1.2.1" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.1.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.1.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.1.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.1.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Prompt Description:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.2" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.2.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.2.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.2.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.2.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert in SQL conversion. Convert SQLite SQL statements to MySQL SQL while strictly following MySQL’s syntax.</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.3" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.3.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.3.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.3.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.3.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Important Instructions:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.4" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.4.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.4.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.4.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.4.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. </span><span id="A1.T25.p1.pic1.2.4.1.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input Format:</span><span id="A1.T25.p1.pic1.2.4.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;"> Each line in the input file follows this format:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.5" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.5.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.5.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.5.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.5.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Index \t SQLite SQL \t db_id</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.6" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.6.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.6.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.6.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.6.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: </span><span id="A1.T25.p1.pic1.2.6.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">1 SELECT T3.course_name , count(*) FROM students AS T1 JOIN student_course_registrations AS T2 ON T1.student_id = T2.student_id JOIN courses AS T3 ON T2.course_id = T3.course_id GROUP BY T2.course_id  student_assessment</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.7" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.7.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.7.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.7.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.7.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. </span><span id="A1.T25.p1.pic1.2.7.1.1.1.2" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output Format (STRICTLY ENFORCED):</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.8" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.8.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.8.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.8.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.8.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Just output the converted MySQL SQL query (do not include index or db_id).</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.9" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.9.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.9.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.9.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.9.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">Example: </span><span id="A1.T25.p1.pic1.2.9.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT T3.course_name , count(*) FROM Students AS T1 JOIN Student_Course_Registrations AS T2 ON T1.student_id = T2.student_id JOIN Courses AS T3 ON T2.course_id = T3.course_id GROUP BY T2.course_id, T3.course_name</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.10" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.10.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.10.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.10.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.10.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Rules to Follow:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.11" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.11.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.11.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.11.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.11.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Do not add explanations, comments, or any extra text.</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.12" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.12.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.12.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.12.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.12.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Output must be one line per input, separated by a single ‘\t‘.</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.13" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.13.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.13.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.13.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.13.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- When using </span><span id="A1.T25.p1.pic1.2.13.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">GROUP BY</span><span id="A1.T25.p1.pic1.2.13.1.1.1.3" class="ltx_text" style="--ltx-fg-color:#000000;">, all selected non-aggregated columns or tables must be explicitly listed in the </span><span id="A1.T25.p1.pic1.2.13.1.1.1.4" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">GROUP BY</span><span id="A1.T25.p1.pic1.2.13.1.1.1.5" class="ltx_text" style="--ltx-fg-color:#000000;"> clause to avoid errors in MySQL.</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.14" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.14.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.14.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.14.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.14.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- When writing table names in MySQL, case matters. Refer to the provided table information to ensure correct casing.</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.15" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.15.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.15.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.15.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.15.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- Use backquotes for table name or column name when necessary.</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.16" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.16.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.16.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.16.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.16.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">- This version of MySQL doesn’t yet support ’LIMIT &amp; IN/ALL/ANY/SOME subquery’</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.17" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.17.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.17.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.17.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.17.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 1:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.18" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.18.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.18.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.18.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.18.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.19" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.19.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.19.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.19.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.19.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">2 </span><span id="A1.T25.p1.pic1.2.19.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT T1.campus , sum(T2.degrees) FROM campuses AS T1 JOIN degrees AS T2 ON T1.id = T2.campus WHERE T2.year &gt;= 1998 AND T2.year &lt;= 2002 GROUP BY T1.campus  csu_1</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.20" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.20.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.20.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.20.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.20.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.21" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.21.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.21.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.21.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.21.1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT T1.campus, SUM(T2.degrees) FROM Campuses AS T1 JOIN degrees AS T2 ON T1.id = T2.campus WHERE T2.year &gt;= 1998 AND T2.year &lt;= 2002 GROUP BY T1.campus</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.22" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.22.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.22.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.22.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.22.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Example 2:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.23" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.23.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.23.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.23.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.23.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Input:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.24" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.24.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.24.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.24.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.24.1.1.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">3 </span><span id="A1.T25.p1.pic1.2.24.1.1.1.2" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT T1.faculty, avg(T2.salary) FROM faculties AS T1 JOIN salaries AS T2 ON T1.faculty_id = T2.faculty_id GROUP BY T1.faculty  university_pay</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.25" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.25.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.25.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.25.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.25.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Output:</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.26" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.26.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.26.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.26.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.26.1.1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">SELECT T1.faculty, AVG(T2.salary) FROM Faculties AS T1 JOIN Salaries AS T2 ON T1.faculty_id = T2.faculty_id GROUP BY T1.faculty</span></span>
+</span></td></tr>
+<tr id="A1.T25.p1.pic1.2.27" class="ltx_tr">
+<td id="A1.T25.p1.pic1.2.27.1" class="ltx_td ltx_align_left ltx_align_top">
+<span id="A1.T25.p1.pic1.2.27.1.1" class="ltx_inline-block ltx_align_top" style="width:425.3pt;">
+<span id="A1.T25.p1.pic1.2.27.1.1.1" class="ltx_p"><span id="A1.T25.p1.pic1.2.27.1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Now, convert the following SQLite SQL to MySQL SQL. Output strictly in the format described above.</span></span>
+</span></td></tr>
+</table></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,27 @@
+<svg id="A5.SS2.SSS1.p3.pic1" class="ltx_picture" height="439.88" overflow="visible" version="1.1" viewbox="0 0 653.15 439.88" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,439.88) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#A1C6EA;" fill="#A1C6EA" fill-opacity="1.0"><path style="stroke:none" d="M 0 7.87 L 0 432 C 0 436.35 3.53 439.88 7.87 439.88 L 645.28 439.88 C 649.62 439.88 653.15 436.35 653.15 432 L 653.15 7.87 C 653.15 3.53 649.62 0 645.28 0 L 7.87 0 C 3.53 0 0 3.53 0 7.87 Z" /></g><g style="--ltx-fill-color:#F7F9FC;" fill="#F7F9FC" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 9.84 L 1.97 415.77 L 651.18 415.77 L 651.18 9.84 C 651.18 5.49 647.66 1.97 643.31 1.97 L 9.84 1.97 C 5.49 1.97 1.97 5.49 1.97 9.84 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 424.36)"><foreignobject style="--ltx-fo-width:38.32em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="530.24"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS2.SSS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:38.32em;">
+<span id="A5.SS2.SSS1.p3.pic1.1.1" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">The top 2 group results after SC voting for question 15</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 29.05)"><foreignobject style="--ltx-fo-width:44.07em;--ltx-fo-height:27.09em;--ltx-fo-depth:0.25em;font-size:10pt;" height="378.37" overflow="visible" transform="matrix(1 0 0 -1 0 374.91)" width="609.8"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A5.SS2.SSS1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:44.07em;">
+<span id="A5.SS2.SSS1.p3.pic1.2.1" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;think&gt;
+<br class="ltx_break">To answer this question, we need to follow these steps:
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.2" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. **Identify the relevant tables**: The question involves finding information about districts and their satscores. Therefore, the relevant tables are ‘schools‘ and ‘satscores‘.
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.3" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. **Understand the relationships**: The ‘schools‘ table has a foreign key ‘CDSCode‘ that references the ‘CDSCode‘ in the ‘satscores‘ table. This means we can join these two tables on the ‘CDSCode‘ column.
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.4" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. **Filter active districts**: The question specifies that we should only consider active districts. Therefore, we need to add a filter in the ‘WHERE‘ clause to include only ‘StatusType = ’Active’‘ districts.
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.5" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. **Sort by average score in Reading**: To find the district with the highest average score in Reading, we need to sort the results in descending order based on the ‘AvgScrRead‘ column from the ‘satscores‘ table.
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.6" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">5. **Limit the output**: Since we are interested in the district with the highest average score, we can limit the output to the first row.
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.7" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">6. **Select the required columns**: The question asks for the district name, so we need to select the ‘dname‘ column from the ‘satscores‘ table.
+<br class="ltx_break"></span></span>
+<span id="A5.SS2.SSS1.p3.pic1.2.8" class="ltx_p"><span id="A5.SS2.SSS1.p3.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">Based on these steps, the SQL query can be written as follows:
+<br class="ltx_break">&lt;/think&gt;
+<br class="ltx_break">&lt;answer&gt;
+<br class="ltx_break">SELECT T2.dname FROM schools AS T1 INNER JOIN satscores AS T2 ON T1.CDSCode = T2.cds WHERE T1.StatusType = ’Active’ ORDER BY T2.AvgScrRead DESC LIMIT 1
+<br class="ltx_break">&lt;/answer&gt;
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

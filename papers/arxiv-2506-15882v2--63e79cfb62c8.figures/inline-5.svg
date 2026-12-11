@@ -1,0 +1,28 @@
+<svg id="A2.pic5" class="ltx_picture" height="446.87" overflow="visible" version="1.1" viewbox="0 0 477.38 446.87" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,446.87) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#3434AD;" fill="#3434AD" fill-opacity="1.0"><path style="stroke:none" d="M 0 2.77 L 0 444.11 C 0 445.64 1.24 446.87 2.77 446.87 L 474.61 446.87 C 476.14 446.87 477.38 445.64 477.38 444.11 L 477.38 2.77 C 477.38 1.24 476.14 0 474.61 0 L 2.77 0 C 1.24 0 0 1.24 0 2.77 Z" /></g><g style="--ltx-fill-color:#F0F8FF;" fill="#F0F8FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.38 2.77 L 1.38 409.25 L 475.99 409.25 L 475.99 2.77 C 475.99 2 475.37 1.38 474.61 1.38 L 2.77 1.38 C 2 1.38 1.38 2 1.38 2.77 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.24 414.57)"><foreignobject style="--ltx-fo-width:28.46em;--ltx-fo-height:1.95em;--ltx-fo-depth:0em;font-size:10pt;" height="26.98" overflow="visible" transform="matrix(1 0 0 -1 0 26.98)" width="393.81"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.pic5.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:28.46em;">
+<span id="A2.pic5.1.1" class="ltx_p"><span id="A2.pic5.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Example 2: Slow-thinking generation (GSM8k; Llama-3-8b) <math id="A2.pic5.m1" class="ltx_Math" alttext="\alpha" display="inline" intent=":literal"><semantics><mi style="--ltx-fg-color:#FFFFFF;" mathcolor="#FFFFFF">α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> is set to 0.11</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.24 14.66)"><foreignobject style="--ltx-fo-width:35.38em;--ltx-fo-height:27.73em;--ltx-fo-depth:0.18em;font-size:10pt;" height="386.16" overflow="visible" transform="matrix(1 0 0 -1 0 383.74)" width="489.56"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.pic5.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:35.38em;">
+<span id="A2.pic5.2.1" class="ltx_p"><span id="A2.pic5.2.1.1" class="ltx_text ltx_font_bold ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Query<span id="A2.pic5.2.1.1.1" class="ltx_text ltx_font_medium">: Melanie is a door-to-door saleswoman. She sold a third of her vacuum cleaners at the green house, 2 more to the red house, and half of what was left at the orange house. If Melanie has 5 vacuum cleaners left, how many did she start with?
+<br class="ltx_break"></span><span id="A2.pic5.2.1.1.2" class="ltx_text ltx_font_upright">Answer:<span id="A2.pic5.2.1.1.2.1" class="ltx_text ltx_font_medium"> Let’s break this problem down step by step!
+<br class="ltx_break"></span></span></span></span>
+<span id="A2.pic5.2.2" class="ltx_p"><span id="A2.pic5.2.2.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Let’s say Melanie starts with x vacuum cleaners initially.
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.3" class="ltx_p"><span id="A2.pic5.2.3.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">At the green house, she sells a third of her vacuum cleaners, which is x/3. So, she has x - x/3 = 2x/3 vacuum cleaners left after selling at the green house.
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.4" class="ltx_p"><span id="A2.pic5.2.4.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Next, she sells 2 more vacuum cleaners at the red house, leaving her with 2x/3 - 2 vacuum cleaners.
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.5" class="ltx_p"><span id="A2.pic5.2.5.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Finally, she sells half of what’s left at the orange house. Since she has 2x/3 - 2 vacuum cleaners left, half of this amount is (2x/3 - 2)/2 = x/3 - 1 vacuum cleaners.
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.6" class="ltx_p"><span id="A2.pic5.2.6.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">Now, we’re told that Melanie has 5 vacuum cleaners left after all these sales. We can set up an equation using the information above:
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.7" class="ltx_p"><span id="A2.pic5.2.7.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">x/3 - 1 = 5
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.8" class="ltx_p"><span id="A2.pic5.2.8.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">To solve for x, we can multiply both sides of the equation by 3 to get rid of the fraction:
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.9" class="ltx_p"><span id="A2.pic5.2.9.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">x - 3 = 15. Then, add 3 to both sides to isolate x:
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.10" class="ltx_p"><span id="A2.pic5.2.10.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">x = 18
+<br class="ltx_break"></span></span>
+<span id="A2.pic5.2.11" class="ltx_p"><span id="A2.pic5.2.11.1" class="ltx_text" style="font-size:90%;--ltx-fg-color:#000000;">So, <span id="A2.pic5.2.11.1.1" class="ltx_text" style="--ltx-fg-color:#228B22;"> Melanie started with 18 vacuum cleaners initially</span>.</span></span>
+</span></span></span></foreignobject></g></g></svg>

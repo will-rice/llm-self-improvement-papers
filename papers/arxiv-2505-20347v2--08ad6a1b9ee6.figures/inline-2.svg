@@ -1,0 +1,28 @@
+<svg id="A3.SS5.pic1" class="ltx_picture" height="581.78" overflow="visible" version="1.1" viewbox="0 0 477.38 581.78" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,581.78) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#0000BF;" fill="#0000BF" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.98 L 0 572.8 C 0 577.76 4.02 581.78 8.98 581.78 L 468.4 581.78 C 473.36 581.78 477.38 577.76 477.38 572.8 L 477.38 8.98 C 477.38 4.02 473.36 0 468.4 0 L 8.98 0 C 4.02 0 0 4.02 0 8.98 Z" /></g><g style="--ltx-fill-color:#F2F2FF;" fill="#F2F2FF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 8.98 L 1.11 559.39 L 476.27 559.39 L 476.27 8.98 C 476.27 4.63 472.74 1.11 468.4 1.11 L 8.98 1.11 C 4.63 1.11 1.11 4.63 1.11 8.98 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.79 567.12)"><foreignobject style="--ltx-fo-width:27.39em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="379"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS5.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:27.39em;">
+<span id="A3.SS5.pic1.1.1" class="ltx_p"><span id="A3.SS5.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Box C.2: Reward estimation prompt in mathematical tasks</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.79 15.69)"><foreignobject style="--ltx-fo-width:33.33em;--ltx-fo-height:38.44em;--ltx-fo-depth:0.2em;font-size:10pt;" height="534.67" overflow="visible" transform="matrix(1 0 0 -1 0 531.9)" width="461.19"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS5.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.33em;">
+<span id="A3.SS5.pic1.2.1" class="ltx_p"><span id="A3.SS5.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Review the user’s math question and the corresponding response using the additive 5-point scoring system described below. Points are accumulated based on the satisfaction of each criterion:
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.2" class="ltx_p"><span id="A3.SS5.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- Add 1 point if the response understands the problem and introduces at least one relevant mathematical concept or formula, even if the derivation is incomplete or has gaps.
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.3" class="ltx_p"><span id="A3.SS5.pic1.2.3.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- Add another point if the response provides the main idea or a key result addressing a substantial part of the problem, yet still contains calculation mistakes, skipped steps, or loose rigor.
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.4" class="ltx_p"><span id="A3.SS5.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- Award a third point if core computations are broadly correct and the logic is mostly coherent; only minor slips or omissions remain, and the overall workflow can be followed and reproduced.
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.5" class="ltx_p"><span id="A3.SS5.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- Grant a fourth point if all calculations are accurate and the reasoning is rigorous, step-by-step, with each step contributing meaningfully to the final answer and no irrelevant or redundant content.
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.6" class="ltx_p"><span id="A3.SS5.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">- Bestow a fifth point if, in addition to the above, the solution is expertly presented: clearly structured and well-formatted, cites necessary theorems or justifies key steps, proactively verifies the result (e.g., substitution, extrema check), and possibly offers alternative insights or elegant shortcuts—without extra fluff.
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.7" class="ltx_p"><span id="A3.SS5.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">User: <span id="A3.SS5.pic1.2.7.1.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">&lt;QUESTION&gt;
+<br class="ltx_break">
+<br class="ltx_break"></span>&lt;response&gt;<span id="A3.SS5.pic1.2.7.1.2" class="ltx_text" style="--ltx-fg-color:#FF0000;">&lt;RESPONSE&gt;</span>&lt;/response&gt;
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.8" class="ltx_p"><span id="A3.SS5.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">After examining the user’s instruction and the response:
+<br class="ltx_break">- Briefly justify your total score (up to 100 words).
+<br class="ltx_break">- Conclude with the score using the format: “Score: &lt;total points&gt;”.
+<br class="ltx_break"></span></span>
+<span id="A3.SS5.pic1.2.9" class="ltx_p"><span id="A3.SS5.pic1.2.9.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Remember: assess strictly from a math-correctness perspective; logical soundness and computational accuracy are paramount, while clarity and expert insight elevate higher scores.
+</span></span>
+</span></span></span></foreignobject></g></g></svg>
