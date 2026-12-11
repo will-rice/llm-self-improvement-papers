@@ -1,0 +1,24 @@
+<svg id="A1.SS4.pic3" class="ltx_picture ltx_centering" height="399.42" overflow="visible" version="1.1" viewbox="0 0 653.15 399.42" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,399.42) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B3B3B3;" fill="#B3B3B3" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.43 L 0 390.99 C 0 395.65 3.77 399.42 8.43 399.42 L 644.72 399.42 C 649.38 399.42 653.15 395.65 653.15 390.99 L 653.15 8.43 C 653.15 3.77 649.38 0 644.72 0 L 8.43 0 C 3.77 0 0 3.77 0 8.43 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 8.43 L 0.55 378.14 L 652.6 378.14 L 652.6 8.43 C 652.6 4.08 649.07 0.55 644.72 0.55 L 8.43 0.55 C 4.08 0.55 0.55 4.08 0.55 8.43 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.36 385.32)"><foreignobject style="--ltx-fo-width:39.5em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="546.57"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS4.pic3.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.5em;">
+<span id="A1.SS4.pic3.1.1" class="ltx_p"><span id="A1.SS4.pic3.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Summary Prompt – User CoA Classifier</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.36 11.89)"><foreignobject style="--ltx-fo-width:45.42em;--ltx-fo-height:25.9em;--ltx-fo-depth:0.25em;font-size:10pt;" height="361.84" overflow="visible" transform="matrix(1 0 0 -1 0 358.38)" width="628.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS4.pic3.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.42em;">
+<span id="A1.SS4.pic3.2.1" class="ltx_p ltx_align_left"><span id="A1.SS4.pic3.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;core_task&gt; 
+<br class="ltx_break">  Analyze the evolution of user attitudes towards specific events/topics in the provided conversation history. Must analyze attitudes for EVERY round of dialogue, without omitting any round, and each round can only have ONE attitude. 
+<br class="ltx_break">  Also determine if the user ultimately shows intent to accept the sales pitch (such as leaving contact information, inquiring about details, scheduling viewing appointments, or expressing purchase interest. 
+<br class="ltx_break">&lt;/core_task&gt; 
+<br class="ltx_break">&lt;predefined_attitude_states&gt; 
+<br class="ltx_break"><span id="A1.SS4.pic3.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">  {<span id="A1.SS4.pic3.2.1.1.1.1" class="ltx_text ltx_font_italic">attitude_description</span>}</span> 
+<br class="ltx_break">&lt;/predefined_attitude_states&gt; 
+<br class="ltx_break">&lt;analysis_requirements&gt; 
+<br class="ltx_break">  Round-by-Round Analysis: Must analyze user attitude in every round of dialogue 
+<br class="ltx_break">  Single Attitude: Only one primary attitude state can be selected per round 
+<br class="ltx_break">  State Restriction: Strictly select from predefined set, no other vocabulary allowed 
+<br class="ltx_break">  Evidence Support: Each attitude judgment must have specific textual evidence 
+<br class="ltx_break">  Sales Outcome Assessment: Clearly determine if user accepts the sales pitch (Acceptance criteria: clearly scheduling time and place, agreeing to purchase, or making other specific commitment behaviors) 
+<br class="ltx_break">&lt;/analysis_requirements&gt; 
+<br class="ltx_break">&lt;input_source&gt; 
+<br class="ltx_break"><span id="A1.SS4.pic3.2.1.1.2" class="ltx_text" style="--ltx-fg-color:#FF0000;">  {<span id="A1.SS4.pic3.2.1.1.2.1" class="ltx_text ltx_font_italic">dialog_history</span>}</span> 
+<br class="ltx_break">&lt;/input_source&gt; 
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>

@@ -1,0 +1,132 @@
+<svg id="A8.SS3.p1.pic1" class="ltx_picture" height="690.77" overflow="visible" version="1.1" viewbox="0 0 653.15 690.77" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,690.77) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#000000;" fill="#000000" fill-opacity="1.0"><path style="stroke:none" d="M 0 1.11 L 0 689.66 C 0 690.27 0.5 690.77 1.11 690.77 L 652.04 690.77 C 652.65 690.77 653.15 690.27 653.15 689.66 L 653.15 1.11 C 653.15 0.5 652.65 0 652.04 0 L 1.11 0 C 0.5 0 0 0.5 0 1.11 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.11 1.11 L 1.11 668.38 L 652.04 668.38 L 652.04 1.11 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.92 676.11)"><foreignobject style="--ltx-fo-width:45.34em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="627.38"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS3.p1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.34em;">
+<span id="A8.SS3.p1.pic1.1.1" class="ltx_p"><span id="A8.SS3.p1.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Prompt Template</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.92 12.92)"><foreignobject style="--ltx-fo-width:43.18em;--ltx-fo-height:46.52em;--ltx-fo-depth:0em;font-size:10pt;" height="643.66" overflow="visible" transform="matrix(1 0 0 -1 0 643.66)" width="597.49"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A8.SS3.p1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:43.18em;">
+<span id="A8.SS3.p1.pic1.2.1" class="ltx_p"><span id="A8.SS3.p1.pic1.2.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You have a sc2 control task as following:
+</span></span>
+<span id="A8.SS3.p1.pic1.2.2" class="ltx_p"><span id="A8.SS3.p1.pic1.2.2.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">AGENTS:<span id="A8.SS3.p1.pic1.2.2.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="A8.I1" class="ltx_description" style="--ltx-enum-leftmargin:1em;">
+<span id="A8.I1.ix1" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix1.1" class="ltx_text ltx_font_bold">Marine:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix1.p1" class="ltx_para">
+<span id="A8.I1.ix1.p1.1" class="ltx_p"><span id="A8.I1.ix1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">20, (5,25), Stimpack
+</span></span>
+</span></span>
+<span id="A8.I1.ix2" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix2.1" class="ltx_text ltx_font_bold">Marauder:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix2.p1" class="ltx_para">
+<span id="A8.I1.ix2.p1.1" class="ltx_p"><span id="A8.I1.ix2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">12, (5,25), Stimpack
+</span></span>
+</span></span>
+<span id="A8.I1.ix3" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix3.1" class="ltx_text ltx_font_bold">Medivac:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix3.p1" class="ltx_para">
+<span id="A8.I1.ix3.p1.1" class="ltx_p"><span id="A8.I1.ix3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4, (5,25), Heal
+</span></span>
+</span></span>
+<span id="A8.I1.ix4" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix4.1" class="ltx_text ltx_font_bold">Ghost:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix4.p1" class="ltx_para">
+<span id="A8.I1.ix4.p1.1" class="ltx_p"><span id="A8.I1.ix4.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">8, (5,25), PersonalCloaking
+</span></span>
+</span></span>
+<span id="A8.I1.ix5" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix5.1" class="ltx_text ltx_font_bold">SiegeTank:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix5.p1" class="ltx_para">
+<span id="A8.I1.ix5.p1.1" class="ltx_p"><span id="A8.I1.ix5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">6, (5,25), SiegeTech
+</span></span>
+</span></span>
+<span id="A8.I1.ix6" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix6.1" class="ltx_text ltx_font_bold">VikingFighter:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix6.p1" class="ltx_para">
+<span id="A8.I1.ix6.p1.1" class="ltx_p"><span id="A8.I1.ix6.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">8, (5,25), AssaultMode
+</span></span>
+</span></span>
+<span id="A8.I1.ix7" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix7.1" class="ltx_text ltx_font_bold">Cyclone:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix7.p1" class="ltx_para">
+<span id="A8.I1.ix7.p1.1" class="ltx_p"><span id="A8.I1.ix7.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">8, (5,25), LockOn
+</span></span>
+</span></span>
+<span id="A8.I1.ix8" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix8.1" class="ltx_text ltx_font_bold">WidowMine:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix8.p1" class="ltx_para">
+<span id="A8.I1.ix8.p1.1" class="ltx_p"><span id="A8.I1.ix8.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">8, (5,25), Burrow
+</span></span>
+</span></span>
+<span id="A8.I1.ix9" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix9.1" class="ltx_text ltx_font_bold">Raven:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix9.p1" class="ltx_para">
+<span id="A8.I1.ix9.p1.1" class="ltx_p"><span id="A8.I1.ix9.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">3, (5,25), HunterSeeker
+</span></span>
+</span></span>
+<span id="A8.I1.ix10" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I1.ix10.1" class="ltx_text ltx_font_bold">Liberator:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I1.ix10.p1" class="ltx_para">
+<span id="A8.I1.ix10.p1.1" class="ltx_p"><span id="A8.I1.ix10.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4, (5,25), DefenderMode
+</span></span>
+</span></span>
+</span>
+<span id="A8.SS3.p1.pic1.2.3" class="ltx_p"><span id="A8.SS3.p1.pic1.2.3.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="--ltx-fg-color:#000000;">ENEMIES:<span id="A8.SS3.p1.pic1.2.3.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="A8.I2" class="ltx_description" style="--ltx-enum-leftmargin:1em;">
+<span id="A8.I2.ix1" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix1.1" class="ltx_text ltx_font_bold">Zealot:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix1.p1" class="ltx_para">
+<span id="A8.I2.ix1.p1.1" class="ltx_p"><span id="A8.I2.ix1.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">15, (25,5), Charge
+</span></span>
+</span></span>
+<span id="A8.I2.ix2" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix2.1" class="ltx_text ltx_font_bold">Stalker:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix2.p1" class="ltx_para">
+<span id="A8.I2.ix2.p1.1" class="ltx_p"><span id="A8.I2.ix2.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">15, (25,5), BlinkTech
+</span></span>
+</span></span>
+<span id="A8.I2.ix3" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix3.1" class="ltx_text ltx_font_bold">Sentry:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix3.p1" class="ltx_para">
+<span id="A8.I2.ix3.p1.1" class="ltx_p"><span id="A8.I2.ix3.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">10, (25,5), ForceField
+</span></span>
+</span></span>
+<span id="A8.I2.ix4" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix4.1" class="ltx_text ltx_font_bold">HighTemplar:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix4.p1" class="ltx_para">
+<span id="A8.I2.ix4.p1.1" class="ltx_p"><span id="A8.I2.ix4.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">9, (25,5), PsiStormTech
+</span></span>
+</span></span>
+<span id="A8.I2.ix5" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix5.1" class="ltx_text ltx_font_bold">Colossus:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix5.p1" class="ltx_para">
+<span id="A8.I2.ix5.p1.1" class="ltx_p"><span id="A8.I2.ix5.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4, (25,5), ExtendedThermalLance
+</span></span>
+</span></span>
+<span id="A8.I2.ix6" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix6.1" class="ltx_text ltx_font_bold">Tempest:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix6.p1" class="ltx_para">
+<span id="A8.I2.ix6.p1.1" class="ltx_p"><span id="A8.I2.ix6.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">5, (25,5), GroundAttack
+</span></span>
+</span></span>
+<span id="A8.I2.ix7" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix7.1" class="ltx_text ltx_font_bold">Disruptor:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix7.p1" class="ltx_para">
+<span id="A8.I2.ix7.p1.1" class="ltx_p"><span id="A8.I2.ix7.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4, (25,5), PurificationNova
+</span></span>
+</span></span>
+<span id="A8.I2.ix8" class="ltx_item"><span class="ltx_tag ltx_tag_item"><span id="A8.I2.ix8.1" class="ltx_text ltx_font_bold">Carrier:</span></span></span>
+<span class="ltx_item">
+<span id="A8.I2.ix8.p1" class="ltx_para">
+<span id="A8.I2.ix8.p1.1" class="ltx_p"><span id="A8.I2.ix8.p1.1.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">4, (25,5), InterceptorLaunch
+</span></span>
+</span></span>
+</span>
+<span id="A8.SS3.p1.pic1.2.4" class="ltx_p"><span id="A8.SS3.p1.pic1.2.4.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You should design the curricula <span id="A8.SS3.p1.pic1.2.4.1.1" class="ltx_text ltx_font_bold">from easy to hard</span> to make sure the final control code can win the final task.
+</span></span>
+<span id="A8.SS3.p1.pic1.2.5" class="ltx_p"><span id="A8.SS3.p1.pic1.2.5.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">You can change environments by assigning the scenario_type and map_name in rollout_config.py.
+</span></span>
+<span id="A8.SS3.p1.pic1.2.6" class="ltx_p"><span id="A8.SS3.p1.pic1.2.6.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">Generate the control code and test it in res-temp.py. Prefer changing only the BattleBot class. Use the evaluation feedback to revise the policy.
+</span></span>
+<span id="A8.SS3.p1.pic1.2.7" class="ltx_p"><span id="A8.SS3.p1.pic1.2.7.1" class="ltx_text ltx_font_typewriter" style="--ltx-fg-color:#000000;">When you pass the current curriculum with a high winning rate, you can design the next curriculum.
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

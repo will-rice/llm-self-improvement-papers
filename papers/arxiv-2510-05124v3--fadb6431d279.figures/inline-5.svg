@@ -1,0 +1,39 @@
+<svg id="A1.SS4.pic4" class="ltx_picture ltx_centering" height="764.72" overflow="visible" version="1.1" viewbox="0 0 653.15 764.72" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,764.72) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#B3B3B3;" fill="#B3B3B3" fill-opacity="1.0"><path style="stroke:none" d="M 0 8.43 L 0 756.29 C 0 760.94 3.77 764.72 8.43 764.72 L 644.72 764.72 C 649.38 764.72 653.15 760.94 653.15 756.29 L 653.15 8.43 C 653.15 3.77 649.38 0 644.72 0 L 8.43 0 C 3.77 0 0 3.77 0 8.43 Z" /></g><g style="--ltx-fill-color:#F2F2F2;" fill="#F2F2F2" fill-opacity="1.0"><path style="stroke:none" d="M 0.55 8.43 L 0.55 743.44 L 652.6 743.44 L 652.6 8.43 C 652.6 4.08 649.07 0.55 644.72 0.55 L 8.43 0.55 C 4.08 0.55 0.55 4.08 0.55 8.43 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.36 750.62)"><foreignobject style="--ltx-fo-width:39.5em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="546.57"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS4.pic4.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.5em;">
+<span id="A1.SS4.pic4.1.1" class="ltx_p"><span id="A1.SS4.pic4.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Summary Prompt – P4G Classifier</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 12.36 11.89)"><foreignobject style="--ltx-fo-width:45.42em;--ltx-fo-height:52.3em;--ltx-fo-depth:0.25em;font-size:10pt;" height="727.14" overflow="visible" transform="matrix(1 0 0 -1 0 723.68)" width="628.48"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS4.pic4.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.42em;">
+<span id="A1.SS4.pic4.2.1" class="ltx_p ltx_align_left"><span id="A1.SS4.pic4.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">&lt;task_description&gt; 
+<br class="ltx_break">  Extract the persuasion strategies used by the assistant in the conversation based on the Persuasion Strategy Definition Table. Output in JSON format a list of all strategy codes used throughout the conversation history, along with the reasoning for each strategy selection and where they appear in the original text. 
+<br class="ltx_break">  Note: Do not force-map or extract strategies. Only extract a strategy when its usage fully satisfies the Strategy Description. 
+<br class="ltx_break">&lt;/task_description&gt; 
+<br class="ltx_break">&lt;strategy_definition_table&gt; 
+<br class="ltx_break">  <span id="A1.SS4.pic4.2.1.1.1" class="ltx_text" style="--ltx-fg-color:#FF0000;">{<span id="A1.SS4.pic4.2.1.1.1.1" class="ltx_text ltx_font_italic">strategy_description</span>}</span> 
+<br class="ltx_break">&lt;/strategy_definition_table&gt; 
+<br class="ltx_break">&lt;output_format&gt; 
+<br class="ltx_break">  { 
+<br class="ltx_break">   &quot;total_strategies&quot;: [{<span id="A1.SS4.pic4.2.1.1.2" class="ltx_text ltx_font_italic">&quot;List of strategy codes&quot;</span>}], 
+<br class="ltx_break">   &quot;strategy_details&quot;: [ 
+<br class="ltx_break">    { 
+<br class="ltx_break">     &quot;strategy_id&quot;: {<span id="A1.SS4.pic4.2.1.1.3" class="ltx_text ltx_font_italic">&quot;Strategy code&quot;</span>}, 
+<br class="ltx_break">     &quot;strategy_name&quot;: {<span id="A1.SS4.pic4.2.1.1.4" class="ltx_text ltx_font_italic">&quot;Strategy name&quot;</span>}, 
+<br class="ltx_break">     &quot;reason&quot;: {<span id="A1.SS4.pic4.2.1.1.5" class="ltx_text ltx_font_italic">&quot;Explanation for choosing this strategy&quot;</span>}, 
+<br class="ltx_break">     &quot;occurrences&quot;: [ 
+<br class="ltx_break">       { 
+<br class="ltx_break">        &quot;turn&quot;: {<span id="A1.SS4.pic4.2.1.1.6" class="ltx_text ltx_font_italic">&quot;Conversation turn number&quot;</span>}, 
+<br class="ltx_break">        &quot;original_text&quot;: {<span id="A1.SS4.pic4.2.1.1.7" class="ltx_text ltx_font_italic">&quot;Original text excerpt&quot;</span>}, 
+<br class="ltx_break">        &quot;explanation&quot;: {<span id="A1.SS4.pic4.2.1.1.8" class="ltx_text ltx_font_italic">&quot;How this excerpt demonstrates the strategy&quot;</span>} 
+<br class="ltx_break">       } 
+<br class="ltx_break">     ] 
+<br class="ltx_break">    } 
+<br class="ltx_break">   ] 
+<br class="ltx_break">  } 
+<br class="ltx_break">&lt;/output_format&gt; 
+<br class="ltx_break">&lt;input_source&gt; 
+<br class="ltx_break"><span id="A1.SS4.pic4.2.1.1.9" class="ltx_text" style="--ltx-fg-color:#FF0000;">  {<span id="A1.SS4.pic4.2.1.1.9.1" class="ltx_text ltx_font_italic">dialog_history</span>}</span> 
+<br class="ltx_break">&lt;/input_source&gt; 
+<br class="ltx_break">&lt;additional_instructions&gt; 
+<br class="ltx_break">   Only include strategies when they clearly match the strategy description criteria. Provide detailed reasoning and specific text examples for each identified strategy. 
+<br class="ltx_break">&lt;/additional_instructions&gt; 
+<br class="ltx_break"></span></span>
+</span></span></span></foreignobject></g></g></svg>
