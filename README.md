@@ -9,10 +9,14 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2528 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2532 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                        | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                                     | arxiv       |
+| 2026-12-10T18:57:36+00:00 | arxiv:2612.17319v1 | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](papers/arxiv-2612-17319v1--88c052316e54.md)                                             | arxiv       |
+| 2026-12-10T12:46:28+00:00 | arxiv:2612.16674v1 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](papers/arxiv-2612-16674v1--4d18f9085fb1.md)                  | arxiv       |
+| 2026-12-10T08:21:01+00:00 | arxiv:2612.16328v1 | [HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing](papers/arxiv-2612-16328v1--7533c72b5307.md)                                       | arxiv       |
 | 2026-12-09T16:27:07+00:00 | arxiv:2612.15249v1 | [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](papers/arxiv-2612-15249v1--2d0f4e84d461.md)                                               | arxiv       |
 | 2026-12-09T16:17:22+00:00 | arxiv:2612.15230v1 | [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](papers/arxiv-2612-15230v1--9600377c239e.md)                                                      | arxiv       |
 | 2026-12-09T13:45:50+00:00 | arxiv:2612.14993v1 | [OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision](papers/arxiv-2612-14993v1--af5c93cd46d8.md)                                              | arxiv       |
@@ -39,10 +43,6 @@ The 30 most recent of 2528 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-07T00:00:00+00:00 | arxiv:2612.10857   | [Proximal Actor-Critic](papers/arxiv-2612-10857--bbf7b54121f6.md)                                                                                                                            | huggingface |
 | 2026-12-06T23:23:15+00:00 | arxiv:2612.10099v1 | [Effort Reallocation in Self-Verifying LLM Agent Teams](papers/arxiv-2612-10099v1--320e40ca62fa.md)                                                                                          | arxiv       |
 | 2026-12-06T23:01:15+00:00 | arxiv:2612.10086v1 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](papers/arxiv-2612-10086v1--c8015868fd51.md)                                                                         | arxiv       |
-| 2026-12-06T11:10:43+00:00 | arxiv:2612.09625v1 | [AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization](papers/arxiv-2612-09625v1--08c2a9c00067.md)                                                                 | arxiv       |
-| 2026-12-06T09:49:00+00:00 | arxiv:2612.09570v1 | [Making Self-Play Generalize for LLM Recursive Self-Improvement](papers/arxiv-2612-09570v1--fc3fe9d2dc15.md)                                                                                 | arxiv       |
-| 2026-12-06T04:51:50+00:00 | arxiv:2612.09394v1 | [Self-Improving Agentic Data Generation](papers/arxiv-2612-09394v1--08a2f0fc659b.md)                                                                                                         | arxiv       |
-| 2026-12-05T21:46:27+00:00 | arxiv:2612.09196v1 | [Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning](papers/arxiv-2612-09196v1--db726ccac8e4.md)                                       | arxiv       |
 
 <!-- papers-index:end -->
 
