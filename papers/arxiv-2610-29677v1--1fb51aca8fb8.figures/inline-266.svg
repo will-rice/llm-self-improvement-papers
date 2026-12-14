@@ -1,0 +1,27 @@
+<svg id="S4.SS3.SSS5.Px1.p2.pic1" class="ltx_picture" height="315.48" overflow="visible" version="1.1" viewbox="0 0 668.9 315.48" width="668.9"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,315.48) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 315.48 L 668.9 315.48 L 668.9 0 Z" /></g><g style="--ltx-stroke-color:#C97A16;--ltx-fill-color:#C97A16;--ltx-fg-color:#C97A16;" color="#C97A16" fill="#C97A16" stroke="#C97A16" stroke-width="1.6pt"><path style="fill:none" d="M 1.11 315.48 L 1.11 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.22 251.49)"><foreignobject style="--ltx-fo-width:51.07em;--ltx-fo-height:4.43em;--ltx-fo-depth:17.98em;font-size:10pt;" height="309.95" overflow="visible" transform="matrix(1 0 0 -1 0 61.23)" width="706.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S4.SS3.SSS5.Px1.p2.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:51.07em;">
+<span id="S4.SS3.SSS5.Px1.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="S4.SS3.SSS5.Px1.p2.pic1.p1.1" class="ltx_p"><span id="S4.SS3.SSS5.Px1.p2.pic1.p1.1.1" class="ltx_text ltx_font_sansserif" style="font-size:90%;--ltx-fg-color:#AB6713;">Synthesis</span></span>
+</span>
+<span id="S4.SS3.SSS5.Px1.p2.pic1.p3" class="ltx_para">
+<span id="S4.SS3.SSS5.Px1.p2.pic1.p3.1" class="ltx_p"><span id="S4.SS3.SSS5.Px1.p2.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;">Keep the ability to learn safe, not only the current behavior</span></span>
+</span>
+<span id="S4.SS3.SSS5.Px1.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="S4.I3" class="ltx_itemize">
+<span id="S4.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I3.i1.p1" class="ltx_para">
+<span id="S4.I3.i1.p1.1" class="ltx_p"><span id="S4.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Safety spans the whole loop.</span><span id="S4.I3.i1.p1.1.2" class="ltx_text" style="font-size:90%;"> Exploration, resets, candidate testing, and execution after an update each create their own risk; securing the deployed policy covers only the last of them.</span></span>
+</span></span>
+<span id="S4.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I3.i2.p1" class="ltx_para">
+<span id="S4.I3.i2.p1.1" class="ltx_p"><span id="S4.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Protect the evidence that judges change.</span><span id="S4.I3.i2.p1.1.2" class="ltx_text" style="font-size:90%;"> One saved verifier in SEAR was wrong on 91% of the later rollouts it passed; a revisable evaluator needs a success evaluation that the candidate cannot rewrite.</span></span>
+</span></span>
+<span id="S4.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I3.i3.p1" class="ltx_para">
+<span id="S4.I3.i3.p1.1" class="ltx_p"><span id="S4.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Separate authority and plan for irreversibility.</span><span id="S4.I3.i3.p1.1.2" class="ltx_text" style="font-size:90%;"> No mutable component should both propose and judge a change, and because rollback restores only computational state, trial limits must precede admission.</span></span>
+</span></span>
+<span id="S4.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I3.i4.p1" class="ltx_para">
+<span id="S4.I3.i4.p1.1" class="ltx_p"><span id="S4.I3.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Safeguards that keep pace with self-modification.</span><span id="S4.I3.i4.p1.1.2" class="ltx_text" style="font-size:90%;"> The reviewed gates, shields, and monitors are each validated in narrow settings, and ENPIRE’s safety and verification services are built once and then held fixed; the next step revalidates such safeguards across generations of a robot that revises its own learning procedure.</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>

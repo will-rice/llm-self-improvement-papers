@@ -1,0 +1,23 @@
+<svg id="S4.SS4.SSS0.Px7.p3.pic1" class="ltx_picture" height="221.39" overflow="visible" version="1.1" viewbox="0 0 668.9 221.39" width="668.9"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,221.39) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 221.39 L 668.9 221.39 L 668.9 0 Z" /></g><g style="--ltx-stroke-color:#C95F2D;--ltx-fill-color:#C95F2D;--ltx-fg-color:#C95F2D;" color="#C95F2D" fill="#C95F2D" stroke="#C95F2D" stroke-width="1.6pt"><path style="fill:none" d="M 1.11 221.39 L 1.11 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.22 157.4)"><foreignobject style="--ltx-fo-width:51.07em;--ltx-fo-height:4.43em;--ltx-fo-depth:11.18em;font-size:10pt;" height="215.86" overflow="visible" transform="matrix(1 0 0 -1 0 61.23)" width="706.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S4.SS4.SSS0.Px7.p3.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:51.07em;">
+<span id="S4.SS4.SSS0.Px7.p3.pic1.p1" class="ltx_para ltx_noindent">
+<span id="S4.SS4.SSS0.Px7.p3.pic1.p1.1" class="ltx_p"><span id="S4.SS4.SSS0.Px7.p3.pic1.p1.1.1" class="ltx_text ltx_font_sansserif" style="font-size:90%;--ltx-fg-color:#AB5026;">Synthesis</span></span>
+</span>
+<span id="S4.SS4.SSS0.Px7.p3.pic1.p3" class="ltx_para">
+<span id="S4.SS4.SSS0.Px7.p3.pic1.p3.1" class="ltx_p"><span id="S4.SS4.SSS0.Px7.p3.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;">The recursive target is knowledge about improving the learning procedure</span></span>
+</span>
+<span id="S4.SS4.SSS0.Px7.p3.pic1.p2" class="ltx_para ltx_noindent">
+<span id="S4.I5" class="ltx_itemize">
+<span id="S4.I5.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I5.i1.p1" class="ltx_para">
+<span id="S4.I5.i1.p1.1" class="ltx_p"><span id="S4.I5.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Test procedures, not controllers.</span><span id="S4.I5.i1.p1.1.2" class="ltx_text" style="font-size:90%;"> Both versions of the improver must produce learning procedures, judged through matched learners.</span></span>
+</span></span>
+<span id="S4.I5.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I5.i2.p1" class="ltx_para">
+<span id="S4.I5.i2.p1.1" class="ltx_p"><span id="S4.I5.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Freeze the knowledge, not the resources.</span><span id="S4.I5.i2.p1.1.2" class="ltx_text" style="font-size:90%;"> The control keeps model, tools, and budget and withholds only the acquired repair knowledge, on held-out failure families.</span></span>
+</span></span>
+<span id="S4.I5.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I5.i3.p1" class="ltx_para">
+<span id="S4.I5.i3.p1.1" class="ltx_p"><span id="S4.I5.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Where to start.</span><span id="S4.I5.i3.p1.1.2" class="ltx_text" style="font-size:90%;"> Reward construction and skill-library editing yield inspectable revisions that simulation can screen, leaving four hardware-trained learners per seed when one candidate per improver survives.</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>

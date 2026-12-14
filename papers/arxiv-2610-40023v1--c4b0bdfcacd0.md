@@ -1928,7 +1928,17 @@ reference operations. The chromosome representation, interface
 contracts, and problem-specific decoding and feasibility safeguards
 remain fixed.
 
-[TABLE]
+|          |                                                           |                                                                                                                           |
+| -------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Task     | Chromosome representation                                 | Design targets in execution order                                                                                         |
+| Bi-TSP   | City permutation                                          | tsp_oropt $`\rightarrow`$ tsp_2opt $`\rightarrow`$ tsp_3opt                                                               |
+| Tri-TSP  | City permutation                                          | tsp_oropt $`\rightarrow`$ tsp_2opt $`\rightarrow`$ tsp_3opt                                                               |
+| Bi-CVRP  | Customer permutation (giant tour)                         | vrp_oropt $`\rightarrow`$ vrp_swap $`\rightarrow`$ vrp_2opt                                                               |
+| Bi-SPDP  | Signed node permutation                                   | vrp_oropt $`\rightarrow`$ vrp_swap $`\rightarrow`$ vrp_2opt                                                               |
+| Bi-KP    | Binary item-selection vector                              | kp_bitflip $`\rightarrow`$ kp_crossover $`\rightarrow`$ kp_repair_mutation                                                |
+| Bi-MDKP  | Binary item-selection vector                              | kp_bitflip $`\rightarrow`$ kp_crossover $`\rightarrow`$ kp_repair_mutation                                                |
+| Bi-FJSP  | Operation-priority random keys and machine-option indices | operation_crossover $`\rightarrow`$ operation_mutation $`\rightarrow`$ machine_crossover $`\rightarrow`$ machine_mutation |
+| Tri-FJSP | Operation-priority random keys and machine-option indices | operation_crossover $`\rightarrow`$ operation_mutation $`\rightarrow`$ machine_crossover $`\rightarrow`$ machine_mutation |
 
 TABLE X: NSGA-II operator design targets and default execution order
 across the eight tasks. Every named operator is a design target. Arrows
