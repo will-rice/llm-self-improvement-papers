@@ -1,0 +1,27 @@
+<svg id="S3.SS1.SSS3.Px4.p2.pic1" class="ltx_picture" height="349.73" overflow="visible" version="1.1" viewbox="0 0 668.9 349.73" width="668.9"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,349.73) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 349.73 L 668.9 349.73 L 668.9 0 Z" /></g><g style="--ltx-stroke-color:#6A4CC2;--ltx-fill-color:#6A4CC2;--ltx-fg-color:#6A4CC2;" color="#6A4CC2" fill="#6A4CC2" stroke="#6A4CC2" stroke-width="1.6pt"><path style="fill:none" d="M 1.11 349.73 L 1.11 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.22 285.73)"><foreignobject style="--ltx-fo-width:51.07em;--ltx-fo-height:4.43em;--ltx-fo-depth:20.45em;font-size:10pt;" height="344.2" overflow="visible" transform="matrix(1 0 0 -1 0 61.23)" width="706.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S3.SS1.SSS3.Px4.p2.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:51.07em;">
+<span id="S3.SS1.SSS3.Px4.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="S3.SS1.SSS3.Px4.p2.pic1.p1.1" class="ltx_p"><span id="S3.SS1.SSS3.Px4.p2.pic1.p1.1.1" class="ltx_text ltx_font_sansserif" style="font-size:90%;--ltx-fg-color:#5A40A5;">Synthesis</span></span>
+</span>
+<span id="S3.SS1.SSS3.Px4.p2.pic1.p3" class="ltx_para">
+<span id="S3.SS1.SSS3.Px4.p2.pic1.p3.1" class="ltx_p"><span id="S3.SS1.SSS3.Px4.p2.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;">Reuse depends on the conditions saved with a repair</span></span>
+</span>
+<span id="S3.SS1.SSS3.Px4.p2.pic1.p2" class="ltx_para ltx_noindent">
+<span id="S3.I3" class="ltx_itemize">
+<span id="S3.I3.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I3.i1.p1" class="ltx_para">
+<span id="S3.I3.i1.p1.1" class="ltx_p"><span id="S3.I3.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Avoid rediscovering execution knowledge.</span><span id="S3.I3.i1.p1.1.2" class="ltx_text" style="font-size:90%;"> Saved experience helps when the limitation is a recurring failure, a missing recovery or applicability condition, or runtime logic that defeats an adequate skill.</span></span>
+</span></span>
+<span id="S3.I3.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I3.i2.p1" class="ltx_para">
+<span id="S3.I3.i2.p1.1" class="ltx_p"><span id="S3.I3.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Reuse requires retrieval and realization.</span><span id="S3.I3.i2.p1.1.2" class="ltx_text" style="font-size:90%;"> A reusable artifact should therefore state its required observations, action semantics, preconditions, effects, and validation evidence, which later changes can make stale.</span></span>
+</span></span>
+<span id="S3.I3.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I3.i3.p1" class="ltx_para">
+<span id="S3.I3.i3.p1.1" class="ltx_p"><span id="S3.I3.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Reuse by later learners is tested only in part.</span><span id="S3.I3.i3.p1.1.2" class="ltx_text" style="font-size:90%;"> Most reported gains are behavioral improvements, often of integrated packages or in simulation, and Zeva’s memory benefit is episode-local. ASPIRE and the code-transfer study report benefits to later learning: a retained artifact helps a coding agent construct controllers for new tasks, on a second robot in ASPIRE’s case; RATs and EmbodiedEvo pass frozen libraries to other agents.</span></span>
+</span></span>
+<span id="S3.I3.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S3.I3.i4.p1" class="ltx_para">
+<span id="S3.I3.i4.p1.1" class="ltx_p"><span id="S3.I3.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Aging and revalidation.</span><span id="S3.I3.i4.p1.1.2" class="ltx_text" style="font-size:90%;"> The open comparisons concern when a stored repair becomes stale, how to revalidate it after a change in object, tool, or robot, and whether accumulated repair knowledge improves the rule used on a later failure (Sections </span><a href="#S3.SS3.SSS0.Px2" title="Learning from repair histories. ‣ 3.3 Improving the Improver ‣ 3 Mechanisms toward Physical RSI ‣ Toward Recursive Self-Improvement in Physical AI" class="ltx_ref" style="font-size:90%;"><span class="ltx_text ltx_ref_tag">3.3</span></a><span id="S3.I3.i4.p1.1.3" class="ltx_text" style="font-size:90%;"> and </span><a href="#S4.SS4.SSS0.Px3" title="Transferring repair knowledge. ‣ 4.4 Making Improvement Recursive ‣ 4 Challenges and Future Directions for Physical RSI ‣ Toward Recursive Self-Improvement in Physical AI" class="ltx_ref" style="font-size:90%;"><span class="ltx_text ltx_ref_tag">4.4</span></a><span id="S3.I3.i4.p1.1.4" class="ltx_text" style="font-size:90%;">).</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>

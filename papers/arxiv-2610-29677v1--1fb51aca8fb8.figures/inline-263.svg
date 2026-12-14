@@ -1,0 +1,31 @@
+<svg id="S4.SS2.SSS0.Px5.SPx1.p4.pic1" class="ltx_picture" height="344.2" overflow="visible" version="1.1" viewbox="0 0 668.9 344.2" width="668.9"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,344.2) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 344.2 L 668.9 344.2 L 668.9 0 Z" /></g><g style="--ltx-stroke-color:#2F8A55;--ltx-fill-color:#2F8A55;--ltx-fg-color:#2F8A55;" color="#2F8A55" fill="#2F8A55" stroke="#2F8A55" stroke-width="1.6pt"><path style="fill:none" d="M 1.11 344.2 L 1.11 0" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 15.22 280.2)"><foreignobject style="--ltx-fo-width:51.07em;--ltx-fo-height:4.43em;--ltx-fo-depth:20.05em;font-size:10pt;" height="338.66" overflow="visible" transform="matrix(1 0 0 -1 0 61.23)" width="706.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.1" class="ltx_inline-logical-block ltx_minipage ltx_align_bottom" style="width:51.07em;">
+<span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p1" class="ltx_para ltx_noindent">
+<span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p1.1" class="ltx_p"><span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p1.1.1" class="ltx_text ltx_font_sansserif" style="font-size:90%;--ltx-fg-color:#287648;">Synthesis</span></span>
+</span>
+<span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p3" class="ltx_para">
+<span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p3.1" class="ltx_p"><span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p3.1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="font-size:90%;">Diagnose the next broken connection, not only the current score</span></span>
+</span>
+<span id="S4.SS2.SSS0.Px5.SPx1.p4.pic1.p2" class="ltx_para ltx_noindent">
+<span id="S4.I2" class="ltx_itemize">
+<span id="S4.I2.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I2.i1.p1" class="ltx_para">
+<span id="S4.I2.i1.p1.1" class="ltx_p"><span id="S4.I2.i1.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Each fix changes the next round’s problem.</span><span id="S4.I2.i1.p1.1.2" class="ltx_text" style="font-size:90%;"> Once kept data reflect what the policy already does, successes stop teaching and the next signal must distinguish a remaining failure; a repair changes what the next component receives, so the receiver needs retesting too.</span></span>
+</span></span>
+<span id="S4.I2.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I2.i2.p1" class="ltx_para">
+<span id="S4.I2.i2.p1.1" class="ltx_p"><span id="S4.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Models and judges fall behind.</span><span id="S4.I2.i2.p1.1.2" class="ltx_text" style="font-size:90%;"> Freeze feedback during an update, then test, refresh, and relabel as behavior shifts.</span></span>
+</span></span>
+<span id="S4.I2.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I2.i3.p1" class="ltx_para">
+<span id="S4.I2.i3.p1.1" class="ltx_p"><span id="S4.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Infrastructure must repay its cost.</span><span id="S4.I2.i3.p1.1.2" class="ltx_text" style="font-size:90%;"> Savings net of maintenance must exceed setup cost before the task, scene, or robot changes.</span></span>
+</span></span>
+<span id="S4.I2.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I2.i4.p1" class="ltx_para">
+<span id="S4.I2.i4.p1.1" class="ltx_p"><span id="S4.I2.i4.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Each failure appears in bounded tests.</span><span id="S4.I2.i4.p1.1.2" class="ltx_text" style="font-size:90%;"> Table </span><a href="#S4.T14" title="Table 14 ‣ 4.2 Accumulating Improvement ‣ 4 Challenges and Future Directions for Physical RSI ‣ Toward Recursive Self-Improvement in Physical AI" class="ltx_ref" style="font-size:90%;"><span class="ltx_text ltx_ref_tag">14</span></a><span id="S4.I2.i4.p1.1.3" class="ltx_text" style="font-size:90%;">’s comparisons expose each failure within a few rounds, tasks, or configurations; none yet tracks interacting failures over a long deployment.</span></span>
+</span></span>
+<span id="S4.I2.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="S4.I2.i5.p1" class="ltx_para">
+<span id="S4.I2.i5.p1.1" class="ltx_p"><span id="S4.I2.i5.p1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;">Open question: can this diagnosis become part of learning?</span><span id="S4.I2.i5.p1.1.2" class="ltx_text" style="font-size:90%;"> In the reviewed studies, researchers diagnose these failures after the fact. A direct test would inject one failure of each kind during a long deployment and score whether the system identifies it and schedules the right next experiment (Section </span><a href="#S4.SS4" title="4.4 Making Improvement Recursive ‣ 4 Challenges and Future Directions for Physical RSI ‣ Toward Recursive Self-Improvement in Physical AI" class="ltx_ref" style="font-size:90%;"><span class="ltx_text ltx_ref_tag">4.4</span></a><span id="S4.I2.i5.p1.1.3" class="ltx_text" style="font-size:90%;">).</span></span>
+</span></span>
+</span>
+</span></span></span></span></foreignobject></g></g></svg>
