@@ -346,7 +346,14 @@ make a small number of semantically meaningful changes, such as
 replacing .\* with .+, tightening an alternation, or adding a missing
 character-class constraint.
 
-[TABLE]
+|                                                                   |                                                                 |
+| ----------------------------------------------------------------- | --------------------------------------------------------------- |
+| \topruleTask description                                          | Repair                                                          |
+| \midruleLetter preceded by a number (turn 4)                      | Base: \[ˆa-zA-Z\]\*\[0-9\].\*\[a-zA-Z\].\* Hardened: \[0-9\].\* |
+| \midruleLower-case letter, letter, or character (turn 2)          | Base: . Hardened: \w                                            |
+| \midruleContains ‘dog’, a character, or a numeral (turn 2)        | Base: .\*dog.\*\|\S Hardened: dog\|\[A-Za-z0-9\_\]              |
+| \midruleLower-case letter or letter, seven or more times (turn 2) | Base: .\*\[a-zA-Z\]{7,}.\* Hardened: \[a-zA-Z\]{7,}             |
+| \botrule                                                          |                                                                 |
 
 Table 4: Representative hardening examples
 

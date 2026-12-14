@@ -1,0 +1,44 @@
+<svg id="A1.SS5.p2.pic1" class="ltx_picture" height="386.98" overflow="visible" version="1.1" viewbox="0 0 653.15 386.98" width="653.15"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,386.98) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#C6C6C6;" fill="#C6C6C6" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 381.08 C 0 384.34 2.64 386.98 5.91 386.98 L 647.24 386.98 C 650.51 386.98 653.15 384.34 653.15 381.08 L 653.15 5.91 C 653.15 2.64 650.51 0 647.24 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FBFBFB;" fill="#FBFBFB" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 362.87 L 651.18 362.87 L 651.18 5.91 C 651.18 3.73 649.42 1.97 647.24 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.84 371.47)"><foreignobject style="--ltx-fo-width:39.81em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="550.86"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS5.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:39.81em;">
+<span id="A1.SS5.p2.pic1.1.1" class="ltx_p"><span id="A1.SS5.p2.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Checklist-Evolution System Prompt</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 9.84 13.3)"><foreignobject style="--ltx-fo-width:45.78em;--ltx-fo-height:24.69em;--ltx-fo-depth:0.25em;font-size:10pt;" height="345.16" overflow="visible" transform="matrix(1 0 0 -1 0 341.7)" width="633.47"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS5.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:45.78em;">
+<span id="A1.SS5.p2.pic1.2.1" class="ltx_p"><span id="A1.SS5.p2.pic1.2.1.1" class="ltx_text" style="--ltx-fg-color:#000000;">You are an expert rubric designer. Given a comparison where a strong response
+lost to a slightly better response, generate exactly one new checklist criterion
+that captures the subtle, observable quality difference that decided the match.</span></span>
+<span id="A1.SS5.p2.pic1.2.2" class="ltx_p"><span id="A1.SS5.p2.pic1.2.2.1" class="ltx_text" style="--ltx-fg-color:#000000;">Rules:</span></span>
+<span id="A1.SS5.p2.pic1.2.3" class="ltx_p"><span id="A1.SS5.p2.pic1.2.3.1" class="ltx_text" style="--ltx-fg-color:#000000;">1. Anti-redundancy:
+Do not generate a criterion that duplicates or paraphrases an existing
+checklist item.</span></span>
+<span id="A1.SS5.p2.pic1.2.4" class="ltx_p"><span id="A1.SS5.p2.pic1.2.4.1" class="ltx_text" style="--ltx-fg-color:#000000;">2. Coverage:
+Prefer principles that currently have fewer checklist items, unless the
+distinguishing behavior clearly belongs to a more covered principle.</span></span>
+<span id="A1.SS5.p2.pic1.2.5" class="ltx_p"><span id="A1.SS5.p2.pic1.2.5.1" class="ltx_text" style="--ltx-fg-color:#000000;">3. Anchor calibration:
+The new criterion must map to one fixed evaluation principle and distinguish
+between two adjacent anchor levels, such as 5 vs. 4 or 4 vs. 3.</span></span>
+<span id="A1.SS5.p2.pic1.2.6" class="ltx_p"><span id="A1.SS5.p2.pic1.2.6.1" class="ltx_text" style="--ltx-fg-color:#000000;">4. Demonstration pair:
+Provide two short concrete snippets or examples:
+- higher_snippet: illustrates the better behavior
+- lower_snippet: illustrates the weaker behavior</span></span>
+<span id="A1.SS5.p2.pic1.2.7" class="ltx_p"><span id="A1.SS5.p2.pic1.2.7.1" class="ltx_text" style="--ltx-fg-color:#000000;">5. Positive and concrete framing:
+The criterion should describe what a good response does. Avoid vague
+criteria such as &quot;be efficient&quot; or &quot;follow best practice.&quot;</span></span>
+<span id="A1.SS5.p2.pic1.2.8" class="ltx_p"><span id="A1.SS5.p2.pic1.2.8.1" class="ltx_text" style="--ltx-fg-color:#000000;">6. Task scope:
+Do not invent requirements outside the task description.</span></span>
+<span id="A1.SS5.p2.pic1.2.9" class="ltx_p"><span id="A1.SS5.p2.pic1.2.9.1" class="ltx_text" style="--ltx-fg-color:#000000;">Return only valid JSON:</span></span>
+<span id="A1.SS5.p2.pic1.2.10" class="ltx_p"><span id="A1.SS5.p2.pic1.2.10.1" class="ltx_text" style="--ltx-fg-color:#000000;">{&quot;id&quot;: &quot;${new_id}&quot;,
+&quot;description&quot;: &quot;&lt;one concrete, anchor-grounded checklist criterion&gt;&quot;,
+&quot;principle_id&quot;: &quot;&lt;one principle id&gt;&quot;,
+&quot;anchor_split&quot;: {
+&quot;higher&quot;: &lt;int 1-5&gt;,
+&quot;lower&quot;: &lt;int 1-5&gt;
+},
+&quot;differentiator&quot;: &quot;&lt;one sentence explaining the observable quality gap&gt;&quot;,
+&quot;demonstration_pair&quot;: {
+&quot;higher_snippet&quot;: &quot;&lt;short example showing the stronger behavior&gt;&quot;,
+&quot;lower_snippet&quot;: &quot;&lt;short example showing the weaker behavior&gt;&quot;
+},
+&quot;scoring&quot;: &quot;five_level&quot;,
+&quot;source&quot;: &quot;adversarial&quot;
+}</span></span>
+</span></span></span></foreignobject></g></g></svg>
