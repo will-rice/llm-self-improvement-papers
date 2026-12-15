@@ -9,10 +9,19 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2532 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2541 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                        | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-11T21:39:41+00:00 | arxiv:2612.19424v1 | [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](papers/arxiv-2612-19424v1--6554144412e8.md)                                             | arxiv       |
+| 2026-12-11T16:19:19+00:00 | arxiv:2612.18769v1 | [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](papers/arxiv-2612-18769v1--f2686b590f3d.md)                      | arxiv       |
+| 2026-12-11T09:27:16+00:00 | arxiv:2612.18215v1 | [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](papers/arxiv-2612-18215v1--108b7203cd5f.md)               | arxiv       |
+| 2026-12-11T08:44:55+00:00 | arxiv:2612.18163v1 | [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](papers/arxiv-2612-18163v1--092be822a550.md)                              | arxiv       |
+| 2026-12-11T08:11:54+00:00 | arxiv:2612.18128v1 | [VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents](papers/arxiv-2612-18128v1--0d22fd82cee1.md)                                                                      | arxiv       |
+| 2026-12-11T06:19:46+00:00 | arxiv:2612.19209v1 | [Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification](papers/arxiv-2612-19209v1--e586ea6dc21a.md)                            | arxiv       |
+| 2026-12-11T03:45:24+00:00 | arxiv:2612.17933v1 | [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](papers/arxiv-2612-17933v1--b99330da917f.md)                          | arxiv       |
+| 2026-12-11T02:32:07+00:00 | arxiv:2612.17878v1 | [HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents](papers/arxiv-2612-17878v1--7c995598a935.md)                                               | arxiv       |
+| 2026-12-11T00:39:35+00:00 | arxiv:2612.19200v1 | [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](papers/arxiv-2612-19200v1--3ed29cbb62c1.md)                        | arxiv       |
 | 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                                     | arxiv       |
 | 2026-12-10T18:57:36+00:00 | arxiv:2612.17319v1 | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](papers/arxiv-2612-17319v1--88c052316e54.md)                                             | arxiv       |
 | 2026-12-10T12:46:28+00:00 | arxiv:2612.16674v1 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](papers/arxiv-2612-16674v1--4d18f9085fb1.md)                  | arxiv       |
@@ -34,15 +43,6 @@ The 30 most recent of 2532 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-07T17:48:31+00:00 | arxiv:2612.11567v1 | [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](papers/arxiv-2612-11567v1--48f41de5ae61.md)                                                                              | arxiv       |
 | 2026-12-07T16:32:40+00:00 | arxiv:2612.11426v2 | [Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration](papers/arxiv-2612-11426v2--6caa13b365c3.md)                                                                     | arxiv       |
 | 2026-12-07T13:16:02+00:00 | arxiv:2612.11029v1 | [DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing](papers/arxiv-2612-11029v1--ee8d60a2315f.md) | arxiv       |
-| 2026-12-07T12:43:37+00:00 | arxiv:2612.10980v1 | [Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts](papers/arxiv-2612-10980v1--f95c031567b8.md)                                                               | arxiv       |
-| 2026-12-07T12:21:53+00:00 | arxiv:2612.11856v1 | [Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization](papers/arxiv-2612-11856v1--3aa80b00077f.md)                        | arxiv       |
-| 2026-12-07T11:44:52+00:00 | arxiv:2612.10884v1 | [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](papers/arxiv-2612-10884v1--752ac2f74723.md)                                                                         | arxiv       |
-| 2026-12-07T10:28:59+00:00 | arxiv:2612.10785v1 | [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](papers/arxiv-2612-10785v1--40aee0a061ec.md)                                                                               | arxiv       |
-| 2026-12-07T07:33:59+00:00 | arxiv:2612.10515v1 | [BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine](papers/arxiv-2612-10515v1--d3d83d9803a2.md)                                            | arxiv       |
-| 2026-12-07T06:45:57+00:00 | arxiv:2612.10445v1 | [Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure](papers/arxiv-2612-10445v1--27a271b28ca8.md)    | arxiv       |
-| 2026-12-07T00:00:00+00:00 | arxiv:2612.10857   | [Proximal Actor-Critic](papers/arxiv-2612-10857--bbf7b54121f6.md)                                                                                                                            | huggingface |
-| 2026-12-06T23:23:15+00:00 | arxiv:2612.10099v1 | [Effort Reallocation in Self-Verifying LLM Agent Teams](papers/arxiv-2612-10099v1--320e40ca62fa.md)                                                                                          | arxiv       |
-| 2026-12-06T23:01:15+00:00 | arxiv:2612.10086v1 | [Sample-Efficient Self-Training and Self-Play for Large Language Models](papers/arxiv-2612-10086v1--c8015868fd51.md)                                                                         | arxiv       |
 
 <!-- papers-index:end -->
 
