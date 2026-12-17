@@ -9,10 +9,19 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2551 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2560 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-16T01:21:59+00:00 | arxiv:2612.25716v1 | [PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis](papers/arxiv-2612-25716v1--2ac2625b86cf.md)                                          | arxiv  |
+| 2026-12-16T00:13:04+00:00 | arxiv:2612.25663v1 | [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](papers/arxiv-2612-25663v1--082d7b3f36db.md)                                                 | arxiv  |
+| 2026-12-15T20:45:58+00:00 | arxiv:2612.25461v1 | [SkipStop: Self-Distilling Whether and How Long to Think without a Verifier](papers/arxiv-2612-25461v1--7b3574094a98.md)                                                       | arxiv  |
+| 2026-12-15T18:31:32+00:00 | arxiv:2612.25282v1 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](papers/arxiv-2612-25282v1--7d64e008fc79.md)                                 | arxiv  |
+| 2026-12-15T17:38:39+00:00 | arxiv:2612.24958v1 | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](papers/arxiv-2612-24958v1--196297aaf19f.md)                                                                      | arxiv  |
+| 2026-12-15T16:22:24+00:00 | arxiv:2612.24800v1 | [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](papers/arxiv-2612-24800v1--9f0bad85ac4c.md)                                                    | arxiv  |
+| 2026-12-15T14:52:03+00:00 | arxiv:2612.24603v1 | [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](papers/arxiv-2612-24603v1--4d9b476adbc3.md)            | arxiv  |
+| 2026-12-15T07:53:00+00:00 | arxiv:2612.23954v1 | [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](papers/arxiv-2612-23954v1--ee3eb0298152.md)                                                     | arxiv  |
+| 2026-12-15T04:25:12+00:00 | arxiv:2612.23707v1 | [Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety](papers/arxiv-2612-23707v1--210a3b6e3019.md)                                                               | arxiv  |
 | 2026-12-15T02:55:24+00:00 | arxiv:2612.23623v1 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](papers/arxiv-2612-23623v1--b8e65fc48a7c.md)                                                  | arxiv  |
 | 2026-12-14T23:55:22+00:00 | arxiv:2612.23467v1 | [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](papers/arxiv-2612-23467v1--b8aa2712fb7b.md)                                                            | arxiv  |
 | 2026-12-14T19:22:34+00:00 | arxiv:2612.23219v1 | [CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](papers/arxiv-2612-23219v1--a018f6aa08c6.md)                              | arxiv  |
@@ -34,15 +43,6 @@ The 30 most recent of 2551 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-11T00:39:35+00:00 | arxiv:2612.19200v1 | [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](papers/arxiv-2612-19200v1--3ed29cbb62c1.md)          | arxiv  |
 | 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                       | arxiv  |
 | 2026-12-10T18:57:36+00:00 | arxiv:2612.17319v1 | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](papers/arxiv-2612-17319v1--88c052316e54.md)                               | arxiv  |
-| 2026-12-10T12:46:28+00:00 | arxiv:2612.16674v1 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](papers/arxiv-2612-16674v1--4d18f9085fb1.md)    | arxiv  |
-| 2026-12-10T08:21:01+00:00 | arxiv:2612.16328v1 | [HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing](papers/arxiv-2612-16328v1--7533c72b5307.md)                         | arxiv  |
-| 2026-12-09T16:27:07+00:00 | arxiv:2612.15249v1 | [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](papers/arxiv-2612-15249v1--2d0f4e84d461.md)                                 | arxiv  |
-| 2026-12-09T16:17:22+00:00 | arxiv:2612.15230v1 | [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](papers/arxiv-2612-15230v1--9600377c239e.md)                                        | arxiv  |
-| 2026-12-09T13:45:50+00:00 | arxiv:2612.14993v1 | [OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision](papers/arxiv-2612-14993v1--af5c93cd46d8.md)                                | arxiv  |
-| 2026-12-09T12:10:15+00:00 | arxiv:2612.14864v1 | [Recursive Self-Improvement of Large Language Models: A Meta-Analysis](papers/arxiv-2612-14864v1--74f6f8a1fce0.md)                                                             | arxiv  |
-| 2026-12-09T07:18:21+00:00 | arxiv:2612.14480v1 | [Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation](papers/arxiv-2612-14480v1--89b4139a7733.md)                                                           | arxiv  |
-| 2026-12-09T00:15:44+00:00 | arxiv:2612.14114v1 | [Preserving Task Principles in Recursive Self-Play](papers/arxiv-2612-14114v1--476706319568.md)                                                                                | arxiv  |
-| 2026-12-08T17:45:43+00:00 | arxiv:2612.13587v1 | [Reference-Free Skill-Based Self-Evolution for Professional Work](papers/arxiv-2612-13587v1--4b33e89fa7e2.md)                                                                  | arxiv  |
 
 <!-- papers-index:end -->
 
