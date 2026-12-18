@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2560 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2561 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-16T14:52:08+00:00 | arxiv:2612.26709v1 | [AuraWorld: An Agent Harness for Self-Evolving Code to World](papers/arxiv-2612-26709v1--80aa36b04ce5.md)                                                                      | arxiv  |
 | 2026-12-16T01:21:59+00:00 | arxiv:2612.25716v1 | [PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis](papers/arxiv-2612-25716v1--2ac2625b86cf.md)                                          | arxiv  |
 | 2026-12-16T00:13:04+00:00 | arxiv:2612.25663v1 | [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](papers/arxiv-2612-25663v1--082d7b3f36db.md)                                                 | arxiv  |
 | 2026-12-15T20:45:58+00:00 | arxiv:2612.25461v1 | [SkipStop: Self-Distilling Whether and How Long to Think without a Verifier](papers/arxiv-2612-25461v1--7b3574094a98.md)                                                       | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 2560 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-11T02:32:07+00:00 | arxiv:2612.17878v1 | [HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents](papers/arxiv-2612-17878v1--7c995598a935.md)                                 | arxiv  |
 | 2026-12-11T00:39:35+00:00 | arxiv:2612.19200v1 | [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](papers/arxiv-2612-19200v1--3ed29cbb62c1.md)          | arxiv  |
 | 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                       | arxiv  |
-| 2026-12-10T18:57:36+00:00 | arxiv:2612.17319v1 | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](papers/arxiv-2612-17319v1--88c052316e54.md)                               | arxiv  |
 
 <!-- papers-index:end -->
 
