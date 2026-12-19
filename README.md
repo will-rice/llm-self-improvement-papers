@@ -9,10 +9,14 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2561 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2566 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                          | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-17T16:56:37+00:00 | arxiv:2612.29132v1 | [Recurva: Explicit Recursive Self-Improvement via Nested Loops](papers/arxiv-2612-29132v1--19bc358564b3.md)                                                                    | arxiv  |
+| 2026-12-17T16:56:28+00:00 | arxiv:2612.29131v1 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](papers/arxiv-2612-29131v1--a098ac92b625.md)                                              | arxiv  |
+| 2026-12-17T15:13:11+00:00 | arxiv:2612.28888v1 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](papers/arxiv-2612-28888v1--d9acc7815a7d.md)                                                            | arxiv  |
+| 2026-12-17T09:52:55+00:00 | arxiv:2612.28290v1 | [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](papers/arxiv-2612-28290v1--fee91e7d016f.md)                               | arxiv  |
 | 2026-12-16T14:52:08+00:00 | arxiv:2612.26709v1 | [AuraWorld: An Agent Harness for Self-Evolving Code to World](papers/arxiv-2612-26709v1--80aa36b04ce5.md)                                                                      | arxiv  |
 | 2026-12-16T01:21:59+00:00 | arxiv:2612.25716v1 | [PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis](papers/arxiv-2612-25716v1--2ac2625b86cf.md)                                          | arxiv  |
 | 2026-12-16T00:13:04+00:00 | arxiv:2612.25663v1 | [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](papers/arxiv-2612-25663v1--082d7b3f36db.md)                                                 | arxiv  |
@@ -39,10 +43,6 @@ The 30 most recent of 2561 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-11T08:44:55+00:00 | arxiv:2612.18163v1 | [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](papers/arxiv-2612-18163v1--092be822a550.md)                | arxiv  |
 | 2026-12-11T08:11:54+00:00 | arxiv:2612.18128v1 | [VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents](papers/arxiv-2612-18128v1--0d22fd82cee1.md)                                                        | arxiv  |
 | 2026-12-11T06:19:46+00:00 | arxiv:2612.19209v1 | [Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification](papers/arxiv-2612-19209v1--e586ea6dc21a.md)              | arxiv  |
-| 2026-12-11T03:45:24+00:00 | arxiv:2612.17933v1 | [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](papers/arxiv-2612-17933v1--b99330da917f.md)            | arxiv  |
-| 2026-12-11T02:32:07+00:00 | arxiv:2612.17878v1 | [HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents](papers/arxiv-2612-17878v1--7c995598a935.md)                                 | arxiv  |
-| 2026-12-11T00:39:35+00:00 | arxiv:2612.19200v1 | [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](papers/arxiv-2612-19200v1--3ed29cbb62c1.md)          | arxiv  |
-| 2026-12-10T18:59:30+00:00 | arxiv:2612.17333v1 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/arxiv-2612-17333v1--4e9425d2f04b.md)                                       | arxiv  |
 
 <!-- papers-index:end -->
 
