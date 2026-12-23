@@ -9,40 +9,40 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2574 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2594 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
-| Published                 | Identifier         | Title                                                                                                                                                               | Source |
-| ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| 2026-12-19T01:26:16+00:00 | arxiv:2612.31822v1 | [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](papers/arxiv-2612-31822v1--c81d5f548017.md)                             | arxiv  |
-| 2026-12-19T01:23:24+00:00 | arxiv:2612.31820v1 | [Stronger, Yet Not Better: Demystifying Self-Distillation Initialization](papers/arxiv-2612-31820v1--47d8e73fdb76.md)                                               | arxiv  |
-| 2026-12-18T16:21:46+00:00 | arxiv:2612.31084v1 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](papers/arxiv-2612-31084v1--ef172e8ab3bc.md)                             | arxiv  |
-| 2026-12-18T13:14:19+00:00 | arxiv:2612.30693v1 | [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](papers/arxiv-2612-30693v1--326bd6633186.md)                                                       | arxiv  |
-| 2026-12-18T09:33:41+00:00 | arxiv:2612.30384v1 | [MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks](papers/arxiv-2612-30384v1--6f02913a7aa8.md)             | arxiv  |
-| 2026-12-18T09:24:50+00:00 | arxiv:2612.30374v1 | [COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation](papers/arxiv-2612-30374v1--10b4d5cef902.md)          | arxiv  |
-| 2026-12-18T07:10:42+00:00 | arxiv:2612.30186v1 | [Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts](papers/arxiv-2612-30186v1--953ee580526d.md)                        | arxiv  |
-| 2026-12-18T06:20:27+00:00 | arxiv:2612.30126v1 | [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](papers/arxiv-2612-30126v1--89111cb15251.md)                           | arxiv  |
-| 2026-12-17T16:56:37+00:00 | arxiv:2612.29132v1 | [Recurva: Explicit Recursive Self-Improvement via Nested Loops](papers/arxiv-2612-29132v1--19bc358564b3.md)                                                         | arxiv  |
-| 2026-12-17T16:56:28+00:00 | arxiv:2612.29131v1 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](papers/arxiv-2612-29131v1--a098ac92b625.md)                                   | arxiv  |
-| 2026-12-17T15:13:11+00:00 | arxiv:2612.28888v1 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](papers/arxiv-2612-28888v1--d9acc7815a7d.md)                                                 | arxiv  |
-| 2026-12-17T09:52:55+00:00 | arxiv:2612.28290v1 | [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](papers/arxiv-2612-28290v1--fee91e7d016f.md)                    | arxiv  |
-| 2026-12-16T14:52:08+00:00 | arxiv:2612.26709v1 | [AuraWorld: An Agent Harness for Self-Evolving Code to World](papers/arxiv-2612-26709v1--80aa36b04ce5.md)                                                           | arxiv  |
-| 2026-12-16T01:21:59+00:00 | arxiv:2612.25716v1 | [PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis](papers/arxiv-2612-25716v1--2ac2625b86cf.md)                               | arxiv  |
-| 2026-12-16T00:13:04+00:00 | arxiv:2612.25663v1 | [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](papers/arxiv-2612-25663v1--082d7b3f36db.md)                                      | arxiv  |
-| 2026-12-15T20:45:58+00:00 | arxiv:2612.25461v1 | [SkipStop: Self-Distilling Whether and How Long to Think without a Verifier](papers/arxiv-2612-25461v1--7b3574094a98.md)                                            | arxiv  |
-| 2026-12-15T18:31:32+00:00 | arxiv:2612.25282v1 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](papers/arxiv-2612-25282v1--7d64e008fc79.md)                      | arxiv  |
-| 2026-12-15T17:38:39+00:00 | arxiv:2612.24958v1 | [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](papers/arxiv-2612-24958v1--196297aaf19f.md)                                                           | arxiv  |
-| 2026-12-15T16:22:24+00:00 | arxiv:2612.24800v1 | [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](papers/arxiv-2612-24800v1--9f0bad85ac4c.md)                                         | arxiv  |
-| 2026-12-15T14:52:03+00:00 | arxiv:2612.24603v1 | [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](papers/arxiv-2612-24603v1--4d9b476adbc3.md) | arxiv  |
-| 2026-12-15T07:53:00+00:00 | arxiv:2612.23954v1 | [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](papers/arxiv-2612-23954v1--ee3eb0298152.md)                                          | arxiv  |
-| 2026-12-15T04:25:12+00:00 | arxiv:2612.23707v1 | [Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety](papers/arxiv-2612-23707v1--210a3b6e3019.md)                                                    | arxiv  |
-| 2026-12-15T02:55:24+00:00 | arxiv:2612.23623v1 | [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](papers/arxiv-2612-23623v1--b8e65fc48a7c.md)                                       | arxiv  |
-| 2026-12-14T23:55:22+00:00 | arxiv:2612.23467v1 | [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](papers/arxiv-2612-23467v1--b8aa2712fb7b.md)                                                 | arxiv  |
-| 2026-12-14T19:22:34+00:00 | arxiv:2612.23219v1 | [CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](papers/arxiv-2612-23219v1--a018f6aa08c6.md)                   | arxiv  |
-| 2026-12-14T18:57:06+00:00 | arxiv:2612.22933v1 | [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](papers/arxiv-2612-22933v1--1e27ce9d45ad.md)                                     | arxiv  |
-| 2026-12-14T16:59:41+00:00 | arxiv:2612.22689v1 | [Evaluating Recursive Self-Improvement for Agent Token Efficiency](papers/arxiv-2612-22689v1--2b88d34b03ed.md)                                                      | arxiv  |
-| 2026-12-14T16:49:03+00:00 | arxiv:2612.22670v1 | [RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](papers/arxiv-2612-22670v1--ffbd91a9fbba.md)                       | arxiv  |
-| 2026-12-14T08:45:36+00:00 | arxiv:2612.21771v1 | [RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](papers/arxiv-2612-21771v1--c45cc223bd7f.md)                 | arxiv  |
-| 2026-12-14T08:29:30+00:00 | arxiv:2612.21750v1 | [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](papers/arxiv-2612-21750v1--e2a80763bc5f.md)                                         | arxiv  |
+| Published                 | Identifier         | Title                                                                                                                                                        | Source |
+| ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-21T18:22:07+00:00 | arxiv:2612.35406v1 | [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](papers/arxiv-2612-35406v1--86047d0bb725.md)                                 | arxiv  |
+| 2026-12-21T16:34:38+00:00 | arxiv:2612.35155v1 | [The Winner's Curse in Recursive Self-Improvement](papers/arxiv-2612-35155v1--d3f596ab8d53.md)                                                               | arxiv  |
+| 2026-12-21T16:33:39+00:00 | arxiv:2612.35151v1 | [Contrastive Self-Distillation from User Feedback](papers/arxiv-2612-35151v1--14921c16b77a.md)                                                               | arxiv  |
+| 2026-12-21T16:18:36+00:00 | arxiv:2612.35114v1 | [CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents](papers/arxiv-2612-35114v1--60415a21a916.md)                                    | arxiv  |
+| 2026-12-21T13:34:25+00:00 | arxiv:2612.34776v1 | [AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving](papers/arxiv-2612-34776v1--05e08b887f16.md)                                          | arxiv  |
+| 2026-12-21T09:12:10+00:00 | arxiv:2612.34353v1 | [ImmuneCoT: Learning Reasoning Immunity via Privileged On-Policy Self-Distillation](papers/arxiv-2612-34353v1--b904bfccff47.md)                              | arxiv  |
+| 2026-12-21T08:35:31+00:00 | arxiv:2612.34288v1 | [Isothermal Policy Gradients: Eliminating Cross-Task Mode-Sharpening Collapse in Continual LLM Self-Improvement](papers/arxiv-2612-34288v1--7775f78ec940.md) | arxiv  |
+| 2026-12-21T02:45:52+00:00 | arxiv:2612.33875v1 | [EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement](papers/arxiv-2612-33875v1--0d6788a2cd97.md)         | arxiv  |
+| 2026-12-20T23:39:19+00:00 | arxiv:2612.33746v1 | [Recursive Autonomous Science through Self-Improving Agent Harnessing](papers/arxiv-2612-33746v1--6d3bc5c66851.md)                                           | arxiv  |
+| 2026-12-20T13:04:15+00:00 | arxiv:2612.33228v1 | [How should experience act? Adaptive experience binding for agent self-evolution](papers/arxiv-2612-33228v1--5b3fd3c2f0ba.md)                                | arxiv  |
+| 2026-12-20T09:51:21+00:00 | arxiv:2612.33075v1 | [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](papers/arxiv-2612-33075v1--a249e31952f6.md)        | arxiv  |
+| 2026-12-20T09:22:23+00:00 | arxiv:2612.33056v1 | [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](papers/arxiv-2612-33056v1--1326dfd89603.md)                            | arxiv  |
+| 2026-12-20T09:15:14+00:00 | arxiv:2612.33053v1 | [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](papers/arxiv-2612-33053v1--575edd4b60ff.md)                               | arxiv  |
+| 2026-12-20T01:54:21+00:00 | arxiv:2612.32725v1 | [WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control](papers/arxiv-2612-32725v1--da18d41da807.md)                                       | arxiv  |
+| 2026-12-19T15:59:21+00:00 | arxiv:2612.32345v1 | [MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis](papers/arxiv-2612-32345v1--b351e1e6ee62.md)                              | arxiv  |
+| 2026-12-19T14:33:36+00:00 | arxiv:2612.32220v1 | [Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development](papers/arxiv-2612-32220v1--5183a979156d.md)                     | arxiv  |
+| 2026-12-19T10:58:23+00:00 | arxiv:2612.32082v1 | [Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](papers/arxiv-2612-32082v1--3c737e77938c.md)                                         | arxiv  |
+| 2026-12-19T07:06:18+00:00 | arxiv:2612.32032v1 | [WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR](papers/arxiv-2612-32032v1--a07b5c8293ea.md)                 | arxiv  |
+| 2026-12-19T05:36:15+00:00 | arxiv:2612.31967v1 | [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](papers/arxiv-2612-31967v1--4f79b9e28636.md)                                      | arxiv  |
+| 2026-12-19T01:26:16+00:00 | arxiv:2612.31822v1 | [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](papers/arxiv-2612-31822v1--c81d5f548017.md)                      | arxiv  |
+| 2026-12-19T01:23:24+00:00 | arxiv:2612.31820v1 | [Stronger, Yet Not Better: Demystifying Self-Distillation Initialization](papers/arxiv-2612-31820v1--47d8e73fdb76.md)                                        | arxiv  |
+| 2026-12-18T16:21:46+00:00 | arxiv:2612.31084v1 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](papers/arxiv-2612-31084v1--ef172e8ab3bc.md)                      | arxiv  |
+| 2026-12-18T13:14:19+00:00 | arxiv:2612.30693v1 | [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](papers/arxiv-2612-30693v1--326bd6633186.md)                                                | arxiv  |
+| 2026-12-18T09:33:41+00:00 | arxiv:2612.30384v1 | [MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks](papers/arxiv-2612-30384v1--6f02913a7aa8.md)      | arxiv  |
+| 2026-12-18T09:24:50+00:00 | arxiv:2612.30374v1 | [COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation](papers/arxiv-2612-30374v1--10b4d5cef902.md)   | arxiv  |
+| 2026-12-18T07:10:42+00:00 | arxiv:2612.30186v1 | [Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts](papers/arxiv-2612-30186v1--953ee580526d.md)                 | arxiv  |
+| 2026-12-18T06:20:27+00:00 | arxiv:2612.30126v1 | [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](papers/arxiv-2612-30126v1--89111cb15251.md)                    | arxiv  |
+| 2026-12-17T16:56:37+00:00 | arxiv:2612.29132v1 | [Recurva: Explicit Recursive Self-Improvement via Nested Loops](papers/arxiv-2612-29132v1--19bc358564b3.md)                                                  | arxiv  |
+| 2026-12-17T16:56:28+00:00 | arxiv:2612.29131v1 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](papers/arxiv-2612-29131v1--a098ac92b625.md)                            | arxiv  |
+| 2026-12-17T15:13:11+00:00 | arxiv:2612.28888v1 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](papers/arxiv-2612-28888v1--d9acc7815a7d.md)                                          | arxiv  |
 
 <!-- papers-index:end -->
 

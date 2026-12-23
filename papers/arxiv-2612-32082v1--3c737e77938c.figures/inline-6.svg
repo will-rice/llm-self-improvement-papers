@@ -1,0 +1,43 @@
+<svg id="A2.F10.pic1" class="ltx_picture ltx_centering" height="458.97" overflow="visible" version="1.1" viewbox="0 0 550 458.97" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,458.97) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 453.06 C 0 456.32 2.64 458.97 5.91 458.97 L 544.09 458.97 C 547.36 458.97 550 456.32 550 453.06 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 434.86 L 548.03 434.86 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g style="--ltx-fill-color:#606060;" fill="#606060" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 436.83 L 1.97 453.06 C 1.97 455.24 3.73 457 5.91 457 L 544.09 457 C 546.27 457 548.03 455.24 548.03 453.06 L 548.03 436.83 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.78 443.45)"><foreignobject style="--ltx-fo-width:32.84em;--ltx-fo-height:0.69em;--ltx-fo-depth:0.19em;font-size:10pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="454.41"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F10.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:32.84em;">
+<span id="A2.F10.pic1.1.1" class="ltx_p"><span id="A2.F10.pic1.1.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Example of an Extracted Skill: Code Review</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.78 14.93)"><foreignobject style="--ltx-fo-width:35.96em;--ltx-fo-height:29.49em;--ltx-fo-depth:0.08em;font-size:10pt;" height="409.27" overflow="visible" transform="matrix(1 0 0 -1 0 408.12)" width="497.59"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A2.F10.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:35.96em;">
+<span id="A2.F10.pic1.2.1" class="ltx_p"><span id="A2.F10.pic1.2.1.1" class="ltx_text ltx_font_bold" style="--ltx-fg-color:#000000;">Extracted Skill:<span id="A2.F10.pic1.2.1.1.1" class="ltx_text"></span></span></span><pre id="A2.F10.pic1.2.2" class="ltx_verbatim ltx_font_typewriter" style="--ltx-fg-color:#000000;">
+¯¯¯¯&lt;skill&gt;
+¯¯¯¯Name: Review Agent
+¯¯¯¯
+¯¯¯¯Purpose: Perform a read-only, defect-first review of a specified code
+¯¯¯¯change and report every actionable issue that the author would likely
+¯¯¯¯fix.
+¯¯¯¯
+¯¯¯¯When to use: Review uncommitted changes, a base-branch diff, a commit,
+¯¯¯¯or a target specified by custom review instructions.
+¯¯¯¯
+¯¯¯¯Procedure:
+¯¯¯¯1. Read all applicable AGENTS.md instructions.
+¯¯¯¯2. Determine the actual change to be merged. For a base-branch review,
+¯¯¯¯resolve the upstream comparison reference when available, compute
+¯¯¯¯‘git merge-base HEAD &lt;comparison-ref&gt;‘, and inspect the diff from
+¯¯¯¯that merge base.
+¯¯¯¯3. Inspect every changed hunk together with sufficient surrounding
+¯¯¯¯code, call sites, and relevant tests.
+¯¯¯¯4. Continue reviewing the complete diff after finding an issue.
+¯¯¯¯5. Report an issue only if it is newly introduced, demonstrable from a
+¯¯¯¯concrete execution path, materially affects correctness, security,
+¯¯¯¯performance, or maintainability, and is actionable.
+¯¯¯¯
+¯¯¯¯Do not report speculative concerns, style nits, intentional changes,
+¯¯¯¯or pre-existing issues. Do not modify files, create commits, push
+¯¯¯¯branches, post comments, or delegate the review.
+¯¯¯¯
+¯¯¯¯Output: Present findings first in severity order as
+¯¯¯¯[P0--P3] Imperative finding title --- path/to/file:line.
+¯¯¯¯For each finding, cite the smallest changed line range and explain the
+¯¯¯¯affected scenario. If no qualifying issue exists, output &quot;No findings.&quot;
+¯¯¯¯Then summarize the overall assessment and any material test gaps or
+¯¯¯¯residual risks.
+¯¯¯¯&lt;/skill&gt;
+¯¯¯
+</pre>
+</span></span></span></foreignobject></g></g></svg>
