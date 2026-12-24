@@ -9,10 +9,16 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2594 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2602 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                        | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-23T15:31:58+00:00 | arxiv:2612.39353v1 | [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](papers/arxiv-2612-39353v1--16c7b6cc083b.md)                         | arxiv  |
+| 2026-12-23T00:26:22+00:00 | arxiv:2612.38087v1 | [Self-Distillation for Multi-Objective Alignment](papers/arxiv-2612-38087v1--ccc11d5640cb.md)                                                                | arxiv  |
+| 2026-12-22T15:39:06+00:00 | arxiv:2612.37318v1 | [Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve](papers/arxiv-2612-37318v1--7cba621d298e.md)                                  | arxiv  |
+| 2026-12-22T13:19:52+00:00 | arxiv:2612.37014v1 | [One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement](papers/arxiv-2612-37014v1--40d8c29554a6.md)              | arxiv  |
+| 2026-12-22T08:58:50+00:00 | arxiv:2612.36580v1 | [OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning](papers/arxiv-2612-36580v1--9a0aaf62de26.md)              | arxiv  |
+| 2026-12-22T03:47:21+00:00 | arxiv:2612.36225v1 | [ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution](papers/arxiv-2612-36225v1--989262312dfd.md)                                | arxiv  |
 | 2026-12-21T18:22:07+00:00 | arxiv:2612.35406v1 | [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](papers/arxiv-2612-35406v1--86047d0bb725.md)                                 | arxiv  |
 | 2026-12-21T16:34:38+00:00 | arxiv:2612.35155v1 | [The Winner's Curse in Recursive Self-Improvement](papers/arxiv-2612-35155v1--d3f596ab8d53.md)                                                               | arxiv  |
 | 2026-12-21T16:33:39+00:00 | arxiv:2612.35151v1 | [Contrastive Self-Distillation from User Feedback](papers/arxiv-2612-35151v1--14921c16b77a.md)                                                               | arxiv  |
@@ -37,12 +43,6 @@ The 30 most recent of 2594 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-18T16:21:46+00:00 | arxiv:2612.31084v1 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](papers/arxiv-2612-31084v1--ef172e8ab3bc.md)                      | arxiv  |
 | 2026-12-18T13:14:19+00:00 | arxiv:2612.30693v1 | [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](papers/arxiv-2612-30693v1--326bd6633186.md)                                                | arxiv  |
 | 2026-12-18T09:33:41+00:00 | arxiv:2612.30384v1 | [MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks](papers/arxiv-2612-30384v1--6f02913a7aa8.md)      | arxiv  |
-| 2026-12-18T09:24:50+00:00 | arxiv:2612.30374v1 | [COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation](papers/arxiv-2612-30374v1--10b4d5cef902.md)   | arxiv  |
-| 2026-12-18T07:10:42+00:00 | arxiv:2612.30186v1 | [Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts](papers/arxiv-2612-30186v1--953ee580526d.md)                 | arxiv  |
-| 2026-12-18T06:20:27+00:00 | arxiv:2612.30126v1 | [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](papers/arxiv-2612-30126v1--89111cb15251.md)                    | arxiv  |
-| 2026-12-17T16:56:37+00:00 | arxiv:2612.29132v1 | [Recurva: Explicit Recursive Self-Improvement via Nested Loops](papers/arxiv-2612-29132v1--19bc358564b3.md)                                                  | arxiv  |
-| 2026-12-17T16:56:28+00:00 | arxiv:2612.29131v1 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](papers/arxiv-2612-29131v1--a098ac92b625.md)                            | arxiv  |
-| 2026-12-17T15:13:11+00:00 | arxiv:2612.28888v1 | [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](papers/arxiv-2612-28888v1--d9acc7815a7d.md)                                          | arxiv  |
 
 <!-- papers-index:end -->
 
