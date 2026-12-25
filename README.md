@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2602 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2603 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                        | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-24T03:07:29+00:00 | arxiv:2612.40227v1 | [Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution](papers/arxiv-2612-40227v1--dc8a275fe653.md)                                          | arxiv  |
 | 2026-12-23T15:31:58+00:00 | arxiv:2612.39353v1 | [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](papers/arxiv-2612-39353v1--16c7b6cc083b.md)                         | arxiv  |
 | 2026-12-23T00:26:22+00:00 | arxiv:2612.38087v1 | [Self-Distillation for Multi-Objective Alignment](papers/arxiv-2612-38087v1--ccc11d5640cb.md)                                                                | arxiv  |
 | 2026-12-22T15:39:06+00:00 | arxiv:2612.37318v1 | [Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve](papers/arxiv-2612-37318v1--7cba621d298e.md)                                  | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 2602 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-19T01:23:24+00:00 | arxiv:2612.31820v1 | [Stronger, Yet Not Better: Demystifying Self-Distillation Initialization](papers/arxiv-2612-31820v1--47d8e73fdb76.md)                                        | arxiv  |
 | 2026-12-18T16:21:46+00:00 | arxiv:2612.31084v1 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](papers/arxiv-2612-31084v1--ef172e8ab3bc.md)                      | arxiv  |
 | 2026-12-18T13:14:19+00:00 | arxiv:2612.30693v1 | [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](papers/arxiv-2612-30693v1--326bd6633186.md)                                                | arxiv  |
-| 2026-12-18T09:33:41+00:00 | arxiv:2612.30384v1 | [MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks](papers/arxiv-2612-30384v1--6f02913a7aa8.md)      | arxiv  |
 
 <!-- papers-index:end -->
 
