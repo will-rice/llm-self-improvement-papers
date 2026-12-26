@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2603 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2606 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                        | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-24T17:11:27+00:00 | arxiv:2612.41273v1 | [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](papers/arxiv-2612-41273v1--3a4e798a39f6.md)                          | arxiv  |
+| 2026-12-24T10:51:30+00:00 | arxiv:2612.40749v1 | [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](papers/arxiv-2612-40749v1--b0c62dbc6646.md)                     | arxiv  |
+| 2026-12-24T05:22:22+00:00 | arxiv:2612.40340v1 | [Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design](papers/arxiv-2612-40340v1--ea06e33a12f7.md)                      | arxiv  |
 | 2026-12-24T03:07:29+00:00 | arxiv:2612.40227v1 | [Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution](papers/arxiv-2612-40227v1--dc8a275fe653.md)                                          | arxiv  |
 | 2026-12-23T15:31:58+00:00 | arxiv:2612.39353v1 | [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](papers/arxiv-2612-39353v1--16c7b6cc083b.md)                         | arxiv  |
 | 2026-12-23T00:26:22+00:00 | arxiv:2612.38087v1 | [Self-Distillation for Multi-Objective Alignment](papers/arxiv-2612-38087v1--ccc11d5640cb.md)                                                                | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 2603 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-19T07:06:18+00:00 | arxiv:2612.32032v1 | [WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR](papers/arxiv-2612-32032v1--a07b5c8293ea.md)                 | arxiv  |
 | 2026-12-19T05:36:15+00:00 | arxiv:2612.31967v1 | [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](papers/arxiv-2612-31967v1--4f79b9e28636.md)                                      | arxiv  |
 | 2026-12-19T01:26:16+00:00 | arxiv:2612.31822v1 | [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](papers/arxiv-2612-31822v1--c81d5f548017.md)                      | arxiv  |
-| 2026-12-19T01:23:24+00:00 | arxiv:2612.31820v1 | [Stronger, Yet Not Better: Demystifying Self-Distillation Initialization](papers/arxiv-2612-31820v1--47d8e73fdb76.md)                                        | arxiv  |
-| 2026-12-18T16:21:46+00:00 | arxiv:2612.31084v1 | [One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes](papers/arxiv-2612-31084v1--ef172e8ab3bc.md)                      | arxiv  |
-| 2026-12-18T13:14:19+00:00 | arxiv:2612.30693v1 | [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](papers/arxiv-2612-30693v1--326bd6633186.md)                                                | arxiv  |
 
 <!-- papers-index:end -->
 
