@@ -57,8 +57,10 @@ GATE_PAPERS = json.loads(
         ),
         (
             "RLCD: Reinforcement Learning from Contrastive Distillation",
-            "Aligns language models without using human feedback, from"
-            " self-generated preference pairs.",
+            (
+                "Aligns language models without using human feedback, from"
+                " self-generated preference pairs."
+            ),
             TopicDecision(True, "accepted by abstract"),
         ),
         (
@@ -80,38 +82,52 @@ def test_keyword_decision_applies_self_improvement_rule(
     ("title", "decision"),
     [
         (
-            "World to Code: Multi-modal Data Generation via Self-Instructed"
-            " Compositional Captioning and Filtering",
+            (
+                "World to Code: Multi-modal Data Generation via Self-Instructed"
+                " Compositional Captioning and Filtering"
+            ),
             TopicDecision(False, "title matched excluded term: multi-modal"),
         ),
         (
-            "First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM"
-            " Reasoning via Unsupervised Post-Training",
+            (
+                "First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM"
+                " Reasoning via Unsupervised Post-Training"
+            ),
             TopicDecision(False, "title matched excluded term: multi-modal"),
         ),
         (
-            "Evolving Contextual Safety in Multi-Modal Large Language Models via"
-            " Inference-Time Self-Reflective Memory",
+            (
+                "Evolving Contextual Safety in Multi-Modal Large Language Models via"
+                " Inference-Time Self-Reflective Memory"
+            ),
             TopicDecision(False, "title matched excluded term: multi-modal"),
         ),
         (
-            "SVR-R1: Bootstrapping Multi-modal Reasoning with Self-verification in"
-            " Reinforcement Learning",
+            (
+                "SVR-R1: Bootstrapping Multi-modal Reasoning with Self-verification in"
+                " Reinforcement Learning"
+            ),
             TopicDecision(False, "title matched excluded term: multi-modal"),
         ),
         (
-            "EvolvingBrain: An Adaptive Skill System for Multi-modal Agents"
-            " Self-Evolution in Open Worlds",
+            (
+                "EvolvingBrain: An Adaptive Skill System for Multi-modal Agents"
+                " Self-Evolution in Open Worlds"
+            ),
             TopicDecision(False, "title matched excluded term: multi-modal"),
         ),
         (
-            "Reels-RSI: Program-Level Self-Improvement for Code-Rendered Explainer"
-            " Videos",
+            (
+                "Reels-RSI: Program-Level Self-Improvement for Code-Rendered Explainer"
+                " Videos"
+            ),
             TopicDecision(False, "title matched excluded term: videos"),
         ),
         (
-            "PrivMeSA: Privacy-Aware Self-Evolving Multi-Agent System for Medicine"
-            " via Local-Remote LLM Collaboration",
+            (
+                "PrivMeSA: Privacy-Aware Self-Evolving Multi-Agent System for Medicine"
+                " via Local-Remote LLM Collaboration"
+            ),
             TopicDecision(False, "applied agent for one domain"),
         ),
     ],
