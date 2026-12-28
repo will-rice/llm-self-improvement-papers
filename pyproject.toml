@@ -3,7 +3,6 @@ name = "llm-self-improvement-papers"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-  "fastembed>=0.9.1,<0.10",
   "httpx>=0.28,<0.29",
   "httpx2>=2.5,<3",
   "mcp>=2.2,<3",
@@ -11,6 +10,9 @@ dependencies = [
   "psutil>=7.2,<8",
   "pydantic>=2.11,<3",
   "PyYAML>=6.0,<7",
+
+  # This repository's own, from extra_dependencies in .copier-answers.yml.
+  "fastembed>=0.9.1,<0.10",
 ]
 
 [project.optional-dependencies]
