@@ -1,8 +1,8 @@
-_commit: v0.14.0
+_commit: v0.15.0
 _src_path: gh:will-rice/papers-template
 alphaxiv_folder_id: 01a0d966-30ad-7eb1-8f22-cbcd7f934253
 extra_dependencies:
--   fastembed>=0.9.1,<0.10
+- fastembed>=0.9.1,<0.10
 project_name: LLM Self-Improvement Papers
 project_slug: llm-self-improvement-papers
 template_version: 0.1.0
