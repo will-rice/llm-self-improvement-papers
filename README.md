@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2606 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2607 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                        | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-25T09:11:00+00:00 | arxiv:2612.41976v1 | [Real-Time Computer Use Agents with Asymmetric Self-Play](papers/arxiv-2612-41976v1--bbb663734867.md)                                                        | arxiv  |
 | 2026-12-24T17:11:27+00:00 | arxiv:2612.41273v1 | [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](papers/arxiv-2612-41273v1--3a4e798a39f6.md)                          | arxiv  |
 | 2026-12-24T10:51:30+00:00 | arxiv:2612.40749v1 | [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](papers/arxiv-2612-40749v1--b0c62dbc6646.md)                     | arxiv  |
 | 2026-12-24T05:22:22+00:00 | arxiv:2612.40340v1 | [Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design](papers/arxiv-2612-40340v1--ea06e33a12f7.md)                      | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 2606 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-19T10:58:23+00:00 | arxiv:2612.32082v1 | [Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](papers/arxiv-2612-32082v1--3c737e77938c.md)                                         | arxiv  |
 | 2026-12-19T07:06:18+00:00 | arxiv:2612.32032v1 | [WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR](papers/arxiv-2612-32032v1--a07b5c8293ea.md)                 | arxiv  |
 | 2026-12-19T05:36:15+00:00 | arxiv:2612.31967v1 | [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](papers/arxiv-2612-31967v1--4f79b9e28636.md)                                      | arxiv  |
-| 2026-12-19T01:26:16+00:00 | arxiv:2612.31822v1 | [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](papers/arxiv-2612-31822v1--c81d5f548017.md)                      | arxiv  |
 
 <!-- papers-index:end -->
 
