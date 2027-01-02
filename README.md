@@ -9,10 +9,15 @@ https://www.alphaxiv.org/shared/folder/01a0d966-30ad-7eb1-8f22-cbcd7f934253
 
 # Papers
 
-The 30 most recent of 2645 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 2652 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                             | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-31T17:40:15+00:00 | arxiv:2612.50976v1 | [Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement](papers/arxiv-2612-50976v1--d9d419cf57dd.md)                                                | arxiv       |
+| 2026-12-31T17:39:32+00:00 | arxiv:2612.50975v1 | [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](papers/arxiv-2612-50975v1--76185de7accb.md)                                                   | arxiv       |
+| 2026-12-31T17:38:41+00:00 | arxiv:2612.50973v1 | [Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents](papers/arxiv-2612-50973v1--2ae11005f458.md)                                                        | arxiv       |
+| 2026-12-31T10:01:43+00:00 | arxiv:2612.50163v1 | [EvoCost: Cost-Effective Agents via Harness Self-Evolution](papers/arxiv-2612-50163v1--878f8ddc3715.md)                                                                           | arxiv       |
+| 2026-12-31T05:14:45+00:00 | arxiv:2612.49813v1 | [Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation](papers/arxiv-2612-49813v1--68f038c95b32.md)                                   | arxiv       |
 | 2026-12-31T03:10:54+00:00 | arxiv:2612.49660v1 | [A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference](papers/arxiv-2612-49660v1--03627e717282.md)                                 | arxiv       |
 | 2026-12-31T02:25:22+00:00 | arxiv:2612.49604v1 | [Information-Constrained Memory Evolution for Self-Improving Language Agents](papers/arxiv-2612-49604v1--55c19a91470a.md)                                                         | arxiv       |
 | 2026-12-30T18:29:12+00:00 | arxiv:2612.49047v1 | [Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench](papers/arxiv-2612-49047v1--45adca94ed41.md)                     | arxiv       |
@@ -33,16 +38,11 @@ The 30 most recent of 2645 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-29T06:48:41+00:00 | arxiv:2612.46053v1 | [Cadence: bounded two-tempo recursive self-improvement in language-model agents](papers/arxiv-2612-46053v1--b123b4b3d4bb.md)                                                      | arxiv       |
 | 2026-12-29T03:47:59+00:00 | arxiv:2612.45872v1 | [CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation](papers/arxiv-2612-45872v1--db9539dee05d.md)                                                            | arxiv       |
 | 2026-12-29T01:06:27+00:00 | arxiv:2612.45732v1 | [Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog](papers/arxiv-2612-45732v1--f837c0c91d82.md)                                                | arxiv       |
+| 2026-12-29T00:00:00+00:00 | arxiv:2612.44359   | [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](papers/arxiv-2612-44359--a957d6399352.md)                              | huggingface |
 | 2026-12-28T18:43:47+00:00 | arxiv:2612.45343v1 | [Constant Share: Compute-Optimal Recursive Self-Improvement](papers/arxiv-2612-45343v1--582e601a796e.md)                                                                          | arxiv       |
 | 2026-12-28T15:59:24+00:00 | arxiv:2612.45062v1 | [ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus](papers/arxiv-2612-45062v1--5e98d1210912.md)                                                         | arxiv       |
 | 2026-12-28T12:23:10+00:00 | arxiv:2612.44748v1 | [ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis](papers/arxiv-2612-44748v1--6fd70788553e.md)                                                   | arxiv       |
 | 2026-12-28T09:27:25+00:00 | arxiv:2612.44536v1 | [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](papers/arxiv-2612-44536v1--0f393d7b840e.md)                                                          | arxiv       |
-| 2026-12-28T07:34:03+00:00 | arxiv:2612.44407v1 | [SEAMS: Harness Self-Evolution with Adaptive Modification Scope](papers/arxiv-2612-44407v1--75b9c958f56b.md)                                                                      | arxiv       |
-| 2026-12-28T05:43:20+00:00 | arxiv:2612.44287v1 | [SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents](papers/arxiv-2612-44287v1--c930e0eeb3ef.md)                                                                       | arxiv       |
-| 2026-12-28T04:11:18+00:00 | arxiv:2612.44208v1 | [MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training](papers/arxiv-2612-44208v1--05814d7ad30e.md)                                                        | arxiv       |
-| 2026-12-27T22:26:31+00:00 | arxiv:2612.43997v1 | [Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone](papers/arxiv-2612-43997v1--b271ceb5023d.md)                                               | arxiv       |
-| 2026-12-27T16:53:04+00:00 | arxiv:2612.43788v1 | [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](papers/arxiv-2612-43788v1--d91bb438641e.md)                                                           | arxiv       |
-| 2026-12-27T13:37:12+00:00 | arxiv:2612.43552v1 | [CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning](papers/arxiv-2612-43552v1--edd9705e5114.md)                                                                | arxiv       |
 
 <!-- papers-index:end -->
 
